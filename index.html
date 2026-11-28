@@ -15,6 +15,49 @@
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="900">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "name": "GWAM",
+ "slogan": "Excellent quality",
+ "url": "https://gwamholdingstz.com/",
+ "image": "https://gwamholdingstz.com/images/hero-rice-field.jpg",
+ "logo": "https://gwamholdingstz.com/images/sewing/gwam-tailoring-logo.png",
+ "description": "Sewing machines and tailoring supplies, farm services, GPS surveying and engineering, and machinery rentals with operator.",
+ "telephone": "+255679801826",
+ "email": "gwamtanzania@gmail.com",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Dar es Salaam",
+  "addressCountry": "TZ"
+ },
+ "areaServed": {
+  "@type": "Country",
+  "name": "Tanzania"
+ },
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+   ],
+   "opens": "08:00",
+   "closes": "18:00"
+  }
+ ],
+ "sameAs": [
+  "https://www.instagram.com/gwam_tailoring/",
+  "https://www.instagram.com/gwam_farmservice/",
+  "https://www.instagram.com/gnss.gps/"
+ ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232e1a0e'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='%23c39347' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
 <style>
   :root {
@@ -52,7 +95,7 @@
   .logo { line-height: 1.1; }
   .nav-links { display: flex; gap: 20px; }
   .nav-links a { text-decoration: none; font-size: .95rem; opacity: .9; }
-  .nav-links a:hover { opacity: 1; color: var(--gold); }
+  .nav-links a:hover, .nav-links a.current { opacity: 1; color: var(--gold); }
   @media (max-width: 720px) { .nav-links { display: none; } }
 
   /* Buttons */
@@ -99,6 +142,19 @@
 
   /* Sections */
   section.block { padding: 72px 0; }
+
+  /* One business at a time */
+  section, .divisions { scroll-margin-top: 70px; }
+  .biz { display: none; }
+  body.biz-view main > * { display: none; }
+  body.biz-view main > .biz.active { display: block; padding-top: 40px; }
+  .back {
+    display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px;
+    font-weight: 700; color: var(--brown); text-decoration: none;
+  }
+  .back:hover { text-decoration: underline; }
+  .card .more { display: inline-block; margin-top: 14px; font-weight: 700; color: var(--brown); font-size: .95rem; }
+  .card:hover .more { text-decoration: underline; }
   section.block:nth-of-type(even) { background: #fff; }
   .eyebrow { color: var(--brown); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; }
   h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin: 6px 0 12px; line-height: 1.2; }
@@ -131,6 +187,27 @@
   }
   .social a:hover { background: rgba(255,255,255,.08); }
   .social svg { width: 18px; height: 18px; }
+
+  /* Photo viewer */
+  .gallery img { cursor: zoom-in; }
+  .gallery figcaption { pointer-events: none; }
+  .viewer {
+    position: fixed; inset: 0; z-index: 50; display: none;
+    background: rgba(20,12,6,.94); color: #fff;
+    align-items: center; justify-content: center; flex-direction: column; padding: 56px 16px 24px;
+  }
+  .viewer.open { display: flex; }
+  .viewer img { max-width: 100%; max-height: calc(100vh - 140px); object-fit: contain; border-radius: 8px; }
+  .viewer p { margin: 14px 0 0; text-align: center; font-weight: 600; }
+  .viewer button {
+    position: absolute; background: rgba(255,255,255,.12); color: #fff; border: none;
+    width: 48px; height: 48px; border-radius: 50%; font-size: 1.6rem; line-height: 1; cursor: pointer;
+  }
+  .viewer button:hover, .viewer button:focus-visible { background: rgba(255,255,255,.25); outline: none; }
+  .viewer .v-close { top: 12px; right: 12px; }
+  .viewer .v-prev { left: 12px; top: 50%; transform: translateY(-50%); }
+  .viewer .v-next { right: 12px; top: 50%; transform: translateY(-50%); }
+  @media (max-width: 560px) { .viewer .v-prev, .viewer .v-next { top: auto; bottom: 16px; transform: none; } }
 
   /* Section with logo */
   .section-head { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
@@ -253,27 +330,32 @@
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16"/><path d="M6 18V8a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v3h-6v7"/><path d="M15 11v3"/></svg></div>
         <h3>Sewing &amp; Tailoring Supplies</h3>
         <p>Sewing machines, threads, zippers, needles and everything a tailor needs.</p>
+        <span class="more">View details &rarr;</span>
       </a>
       <a class="card" href="#farming">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="3"/><circle cx="18" cy="18" r="2"/><path d="M10 17h6"/><path d="M4 14V8h6l2 5h6v3"/><path d="M8 8V5"/></svg></div>
         <h3>Farm Services</h3>
         <p>Tractor work, rice planting, harvesting, drone spraying, and soil and moisture testing.</p>
+        <span class="more">View details &rarr;</span>
       </a>
       <a class="card" href="#surveying">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 6l-6 16"/><path d="M12 6l6 16"/><path d="M12 6v16"/><circle cx="12" cy="4" r="2"/></svg></div>
         <h3>Surveying &amp; Engineering</h3>
         <p>GPS land surveys, topographic surveys, engineering and environmental impact assessments.</p>
+        <span class="more">View details &rarr;</span>
       </a>
       <a class="card" href="#rentals">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="15" width="12" height="4" rx="2"/><path d="M5 15v-4h6l2 4"/><path d="M13 11l4-5 4 3-2 3"/><path d="M19 12v3h-2"/></svg></div>
         <h3>Machinery &amp; Equipment Rentals</h3>
         <p>Tractors, wheel loaders, harvesters, spray drones and GNSS survey equipment for hire, with operator.</p>
+        <span class="more">View details &rarr;</span>
       </a>
     </div>
   </div>
 
-  <section class="block" id="sewing">
+  <section class="block biz" id="sewing">
     <div class="wrap">
+      <a class="back" href="#services">&larr; All services</a>
       <div class="section-head">
         <div>
           <div class="eyebrow">Sewing &amp; Tailoring Supplies</div>
@@ -322,8 +404,9 @@
     </div>
   </section>
 
-  <section class="block" id="farming">
+  <section class="block biz" id="farming">
     <div class="wrap">
+      <a class="back" href="#services">&larr; All services</a>
       <div class="eyebrow">Farm Services</div>
       <h2>We bring the machines and the team to your farm.</h2>
       <p class="lead">From testing the soil to harvest day, hire our tractor, planting, drone spraying and testing services when you need them.</p>
@@ -349,8 +432,9 @@
     </div>
   </section>
 
-  <section class="block" id="surveying">
+  <section class="block biz" id="surveying">
     <div class="wrap">
+      <a class="back" href="#services">&larr; All services</a>
       <div class="eyebrow">Surveying &amp; Engineering</div>
       <h2>Know your land before you build, buy or farm.</h2>
       <p class="lead">With GPS survey equipment, we map your land accurately and support your project from survey to engineering and environmental assessment.</p>
@@ -369,8 +453,9 @@
       <div class="section-cta"><a class="btn btn-gold" data-wa data-msg="Hello GWAM, I'd like a quote for a survey." href="#contact">Request a survey quote</a><a class="ig-link" href="https://www.instagram.com/gnss.gps/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@gnss.gps</a></div>
     </div>
   </section>
-  <section class="block" id="rentals">
+  <section class="block biz" id="rentals">
     <div class="wrap">
+      <a class="back" href="#services">&larr; All services</a>
       <div class="eyebrow">Machinery &amp; Equipment Rentals</div>
       <h2>Hire the machine you need, for as long as you need it.</h2>
       <p class="lead">Don't buy a machine for one season or one project. Rent it from GWAM.</p>
@@ -498,6 +583,14 @@
   </div>
 </footer>
 
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="v-close" type="button" aria-label="Close">&times;</button>
+  <button class="v-prev" type="button" aria-label="Previous photo">&#8249;</button>
+  <img alt="">
+  <p></p>
+  <button class="v-next" type="button" aria-label="Next photo">&#8250;</button>
+</div>
+
 <a class="wa-float" data-wa href="#contact" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.3-.9 2.1.1.9.4 1.8 1 2.6 1.1 1.6 2.5 2.9 4.2 3.7.5.2.9.4 1.4.5.5.2 1.1.2 1.6.1.6-.1 1.2-.5 1.5-1 .2-.4.2-.8.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
 </a>
@@ -559,6 +652,66 @@
     const url = "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(lines.join("\n"));
     window.open(url, "_blank", "noopener");
   });
+
+  // Show one business section at a time
+  (() => {
+    const BIZ = ["sewing", "farming", "surveying", "rentals"];
+    const route = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      const on = BIZ.includes(id);
+      document.body.classList.toggle("biz-view", on);
+      BIZ.forEach(b => document.getElementById(b).classList.toggle("active", b === id));
+      document.querySelectorAll(".nav-links a").forEach(a => a.classList.toggle("current", a.getAttribute("href") === "#" + id));
+      if (on) { window.scrollTo(0, 0); return; }
+      const el = id && document.getElementById(id);
+      if (el) el.scrollIntoView();
+    };
+    window.addEventListener("hashchange", route);
+    route();
+  })();
+
+  // Photo viewer: tap a photo to see it full size
+  (() => {
+    const v = document.getElementById("viewer");
+    const vImg = v.querySelector("img"), vCap = v.querySelector("p");
+    let list = [], idx = 0, lastFocus = null;
+    const show = i => {
+      idx = (i + list.length) % list.length;
+      const img = list[idx];
+      vImg.src = img.currentSrc || img.src; vImg.alt = img.alt;
+      const cap = img.closest("figure").querySelector("figcaption");
+      vCap.textContent = cap ? cap.textContent : "";
+      const many = list.length > 1;
+      v.querySelector(".v-prev").hidden = !many; v.querySelector(".v-next").hidden = !many;
+    };
+    const close = () => { v.classList.remove("open"); document.body.style.overflow = ""; if (lastFocus) lastFocus.focus(); };
+    document.querySelectorAll(".gallery").forEach(g => {
+      const imgs = [...g.querySelectorAll("img")];
+      imgs.forEach((img, i) => {
+        img.tabIndex = 0; img.setAttribute("role", "button");
+        const open = () => { list = imgs; lastFocus = img; show(i); v.classList.add("open"); document.body.style.overflow = "hidden"; v.querySelector(".v-close").focus(); };
+        img.addEventListener("click", open);
+        img.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+      });
+    });
+    v.querySelector(".v-close").addEventListener("click", close);
+    v.querySelector(".v-prev").addEventListener("click", () => show(idx - 1));
+    v.querySelector(".v-next").addEventListener("click", () => show(idx + 1));
+    v.addEventListener("click", e => { if (e.target === v) close(); });
+    document.addEventListener("keydown", e => {
+      if (!v.classList.contains("open")) return;
+      if (e.key === "Escape") close();
+      if (e.key === "ArrowLeft") show(idx - 1);
+      if (e.key === "ArrowRight") show(idx + 1);
+    });
+    let x0 = null;
+    v.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+    v.addEventListener("touchend", e => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
+    });
+  })();
 
   document.getElementById("year").textContent = new Date().getFullYear();
 </script>
