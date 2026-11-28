@@ -28,7 +28,6 @@
     "View details &rarr;": "Angalia zaidi &rarr;",
     "Tractor work, rice planting, harvesting, drone spraying, and soil and moisture testing.": "Kazi za trekta, kupanda mpunga, kuvuna, kunyunyizia kwa droni, na kupima udongo na unyevu.",
     "GPS land surveys, topographic surveys, engineering and environmental impact assessments.": "Upimaji ardhi kwa GPS, upimaji wa topografia, uhandisi na tathmini ya athari kwa mazingira.",
-    "Tractors, wheel loaders, harvesters, spray drones and GNSS survey equipment for hire, with operator.": "Matrekta, wheel loader, mashine za kuvunia, droni za kunyunyizia na vifaa vya upimaji vya GNSS vya kukodisha, pamoja na mwendeshaji.",
     "&larr; All services": "&larr; Huduma zote",
     "Everything your workshop needs, from the machine to the last needle.": "Kila kitu karakana yako inachohitaji, kuanzia cherehani hadi sindano ya mwisho.",
     "Whether you run one machine or a full tailoring workshop, we stock the machines and accessories that keep you sewing.": "Iwe una cherehani moja au karakana kamili ya ushonaji, tuna cherehani na vifaa vinavyokuwezesha kuendelea kushona.",
@@ -200,7 +199,6 @@
     "Open the quote form": "Fungua fomu ya bei",
     "Do rentals come with an operator?": "Mitambo inakuja na mwendeshaji?",
     "Yes. Every machine is rented with our operator, and the operator's cost is paid by the customer.": "Ndiyo. Kila mtambo unakodishwa pamoja na mwendeshaji wetu, na gharama za mwendeshaji hulipwa na mteja.",
-    "We rent out tractors, wheel loaders, harvesters, spray drones and GNSS survey equipment, anywhere in Tanzania.": "Tunakodisha matrekta, wheel loader, mashine za kuvunia, droni za kunyunyizia na vifaa vya upimaji vya GNSS, popote Tanzania.",
     "See our rentals": "Tazama ukodishaji wetu",
     "Which sewing machines do you sell?": "Mnauza cherehani gani?",
     "We sell industrial and domestic sewing machines from many brands, including JUKE and Kingafire.": "Tunauza cherehani za viwandani na za nyumbani za aina nyingi, zikiwemo JUKE na Kingafire.",
@@ -297,10 +295,25 @@
     "Tractor with disc plough": "Trekta na plau ya diski",
     "Tractor with rotavator": "Trekta na rotavata",
     "Treadle sewing machine with stand": "Cherehani ya kukanyaga na meza yake",
-    "JCB 4CX backhoe loader": "Backhoe loader JCB 4CX"
+    "JCB 4CX backhoe loader": "Backhoe loader JCB 4CX",
+    "Tractors, wheel loaders, backhoe loaders, excavators, harvesters, spray drones and GNSS survey equipment for hire, with operator.": "Matrekta, wheel loader, backhoe loader, ekskaveta, mashine za kuvunia, droni za kunyunyizia na vifaa vya upimaji vya GNSS vya kukodisha, pamoja na mwendeshaji.",
+    "We rent out tractors, wheel loaders, backhoe loaders, excavators, harvesters, spray drones and GNSS survey equipment, anywhere in Tanzania.": "Tunakodisha matrekta, wheel loader, backhoe loader, ekskaveta, mashine za kuvunia, droni za kunyunyizia na vifaa vya upimaji vya GNSS, popote Tanzania.",
+    "Backhoe loaders": "Backhoe loader",
+    "Backhoe loaders for digging trenches and foundations, and loading.": "Backhoe loader za kuchimba mitaro na misingi, na kupakia.",
+    "Excavators": "Ekskaveta",
+    "Excavators for digging, earthworks and site clearing.": "Ekskaveta za kuchimba, kazi za udongo na kusafisha eneo.",
+    "Rent a backhoe loader": "Kodisha backhoe loader",
+    "Rent an excavator": "Kodisha ekskaveta",
+    "GWAM tailor's chalk": "Chaki ya fundi ya GWAM",
+    "Our own brand of tailor's chalk for marking fabric.": "Chaki ya fundi ya chapa yetu wenyewe, kwa kuchora alama kwenye kitambaa.",
+    "Dustless school chalk": "Chaki zisizo na vumbi kwa shule",
+    "We also make dustless chalk for schools. Ask us about orders.": "Pia tunatengeneza chaki zisizo na vumbi kwa ajili ya shule. Tuulize kuhusu oda.",
+    "Tailor's chalk or school chalk": "Chaki ya fundi au chaki ya shule",
+    "Do you sell chalk?": "Mnauza chaki?",
+    "Yes. We make our own GWAM brand of tailor's chalk for marking fabric.": "Ndiyo. Tunatengeneza chaki ya fundi ya chapa yetu ya GWAM, kwa kuchora alama kwenye kitambaa.",
+    "We also make dustless chalk for schools. Send us the quantity you need on WhatsApp and we'll give you a price.": "Pia tunatengeneza chaki zisizo na vumbi kwa ajili ya shule. Tutumie idadi unayohitaji kwa WhatsApp nasi tutakupa bei."
   },
   "attr": {
-    "GWAM, Dar es Salaam: sewing machines and tailoring supplies, tractor services, drone spraying, soil testing, GPS land and topographic surveying, and rental of tractors, wheel loaders, harvesters, spray drones and GNSS equipment across Tanzania.": "GWAM, Dar es Salaam: cherehani na vifaa vya ushonaji, huduma za trekta, kunyunyizia kwa droni, kupima udongo, upimaji ardhi kwa GPS na topografia, na ukodishaji wa matrekta, wheel loader, mashine za kuvunia, droni na vifaa vya GNSS kote Tanzania.",
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
     "Based in Dar es Salaam, working across Tanzania. Sewing machines and tailoring supplies, tractor and drone farm services, GPS surveying, and machinery rentals with operator.": "Tuko Dar es Salaam, tunafanya kazi kote Tanzania. Cherehani na vifaa vya ushonaji, huduma za kilimo kwa trekta na droni, upimaji ardhi kwa GPS, na ukodishaji wa mitambo pamoja na mwendeshaji.",
     "Open menu": "Fungua menyu",
@@ -363,7 +376,8 @@
     "Swaraj 855 FE 4x4 tractor with a disc plough in the field": "Trekta la Swaraj 855 FE 4x4 na plau ya diski shambani",
     "Blue tractor with a red rotavator on a field": "Trekta la bluu na rotavata nyekundu shambani",
     "Treadle sewing machine on its stand in the GWAM Tailoring shop, with shelves of buttons behind": "Cherehani ya kukanyaga na meza yake dukani GWAM Tailoring, na rafu za vifungo nyuma",
-    "JCB 4CX backhoe loader on site": "Backhoe loader JCB 4CX kwenye eneo la kazi"
+    "JCB 4CX backhoe loader on site": "Backhoe loader JCB 4CX kwenye eneo la kazi",
+    "GWAM, Dar es Salaam: sewing machines and tailoring supplies, tractor services, drone spraying, soil testing, GPS land and topographic surveying, and rental of tractors, wheel loaders, backhoe loaders, excavators, harvesters, spray drones and GNSS equipment across Tanzania.": "GWAM, Dar es Salaam: cherehani na vifaa vya ushonaji, huduma za trekta, kunyunyizia kwa droni, kupima udongo, upimaji ardhi kwa GPS na topografia, na ukodishaji wa matrekta, wheel loader, backhoe loader, ekskaveta, mashine za kuvunia, droni na vifaa vya GNSS kote Tanzania."
   },
   "raw": [
     [
