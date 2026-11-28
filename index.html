@@ -15,17 +15,17 @@
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="900">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23143d27'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='%23e0a526' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232e1a0e'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='%23d4a72c' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
 <style>
   :root {
-    --green: #1f5a3a;
-    --green-dark: #143d27;
-    --gold: #e0a526;
-    --cream: #faf7f0;
-    --ink: #1c2420;
-    --muted: #5b6660;
+    --brown: #5a3820;
+    --brown-dark: #2e1a0e;
+    --gold: #d4a72c;
+    --cream: #fbf6ec;
+    --ink: #2b1d14;
+    --muted: #6b5a4c;
     --card: #ffffff;
-    --line: #e4e0d4;
+    --line: #e8dcc8;
     --radius: 14px;
   }
   * { box-sizing: border-box; }
@@ -43,7 +43,7 @@
   /* Header */
   header {
     position: sticky; top: 0; z-index: 10;
-    background: var(--green-dark); color: #fff;
+    background: var(--brown-dark); color: #fff;
   }
   .nav { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
   .logo { font-weight: 800; font-size: 1.4rem; letter-spacing: .04em; text-decoration: none; }
@@ -61,7 +61,7 @@
     padding: 12px 20px; border-radius: 999px;
     font-weight: 700; text-decoration: none; border: 2px solid transparent;
   }
-  .btn-gold { background: var(--gold); color: var(--green-dark); }
+  .btn-gold { background: var(--gold); color: var(--brown-dark); }
   .btn-gold:hover { filter: brightness(1.05); }
   .btn-outline { border-color: #fff; color: #fff; }
   .btn-outline:hover { background: rgba(255,255,255,.1); }
@@ -69,7 +69,7 @@
 
   /* Hero */
   .hero {
-    background: linear-gradient(135deg, var(--green-dark), var(--green));
+    background: linear-gradient(135deg, var(--brown-dark), var(--brown));
     color: #fff; padding: 72px 0 80px;
   }
   .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin: 0 0 16px; }
@@ -90,14 +90,14 @@
   .card p { margin: 0; color: var(--muted); font-size: .95rem; }
   .icon {
     width: 48px; height: 48px; border-radius: 12px;
-    display: grid; place-items: center; background: #eef4ef; color: var(--green);
+    display: grid; place-items: center; background: #f6ead3; color: var(--brown);
   }
   .icon svg { width: 26px; height: 26px; }
 
   /* Sections */
   section.block { padding: 72px 0; }
   section.block:nth-of-type(even) { background: #fff; }
-  .eyebrow { color: var(--green); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; }
+  .eyebrow { color: var(--brown); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; }
   h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin: 6px 0 12px; line-height: 1.2; }
   .lead { color: var(--muted); max-width: 680px; margin: 0 0 32px; font-size: 1.05rem; }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
@@ -112,14 +112,14 @@
   /* Instagram + notes */
   .ig-link {
     display: inline-flex; align-items: center; gap: 8px; margin-left: 12px;
-    font-weight: 600; color: var(--green); text-decoration: none;
+    font-weight: 600; color: var(--brown); text-decoration: none;
   }
   .ig-link svg { width: 20px; height: 20px; }
   .ig-link:hover { text-decoration: underline; }
   @media (max-width: 560px) { .ig-link { margin: 14px 0 0; display: flex; } }
   .note {
     margin-top: 20px; padding: 14px 16px; border-left: 4px solid var(--gold);
-    background: #fff8e6; border-radius: 8px; color: var(--ink); font-size: .95rem; max-width: 760px;
+    background: #fdf3dc; border-radius: 8px; color: var(--ink); font-size: .95rem; max-width: 760px;
   }
   .social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
   .social a {
@@ -147,7 +147,7 @@
     padding: 24px 12px 10px; color: #fff; font-size: .9rem; font-weight: 600;
     background: linear-gradient(transparent, rgba(0,0,0,.65));
   }
-  .section-cta .btn-gold { background: var(--green); color: #fff; }
+  .section-cta .btn-gold { background: var(--brown); color: #fff; }
 
   /* About */
   .about p { font-size: 1.1rem; max-width: 720px; margin: 0 0 14px; }
@@ -158,7 +158,7 @@
   .step::before {
     counter-increment: step; content: counter(step);
     display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
-    background: var(--gold); color: var(--green-dark); font-weight: 800; margin-bottom: 10px;
+    background: var(--gold); color: var(--brown-dark); font-weight: 800; margin-bottom: 10px;
   }
   .step h4 { margin: 0 0 4px; font-size: 1.05rem; }
   .step p { margin: 0; color: var(--muted); font-size: .93rem; }
@@ -170,16 +170,16 @@
   }
   .quote-form label { display: grid; gap: 6px; font-weight: 600; font-size: .95rem; }
   .quote-form input, .quote-form select, .quote-form textarea {
-    font: inherit; padding: 12px; border: 1px solid #cfcabb; border-radius: 10px; background: var(--cream); color: var(--ink); width: 100%;
+    font: inherit; padding: 12px; border: 1px solid #d6c7b0; border-radius: 10px; background: var(--cream); color: var(--ink); width: 100%;
   }
-  .quote-form input:focus, .quote-form select:focus, .quote-form textarea:focus { outline: 2px solid var(--green); border-color: var(--green); }
+  .quote-form input:focus, .quote-form select:focus, .quote-form textarea:focus { outline: 2px solid var(--brown); border-color: var(--brown); }
   .quote-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   @media (max-width: 560px) { .quote-form .row { grid-template-columns: 1fr; } }
-  .quote-form button { justify-self: start; cursor: pointer; border: none; background: var(--green); color: #fff; font-size: 1rem; }
+  .quote-form button { justify-self: start; cursor: pointer; border: none; background: var(--brown); color: #fff; font-size: 1rem; }
   .form-note { color: var(--muted); font-size: .85rem; margin: 0; }
 
   /* Contact */
-  .contact { background: var(--green-dark); color: #fff; padding: 72px 0; }
+  .contact { background: var(--brown-dark); color: #fff; padding: 72px 0; }
   .contact .eyebrow { color: var(--gold); }
   .contact .lead { color: rgba(255,255,255,.85); }
   .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
@@ -190,7 +190,7 @@
   .contact-item small { display: block; opacity: .75; text-transform: uppercase; letter-spacing: .06em; font-size: .75rem; }
   .contact-item strong { font-size: 1.05rem; overflow-wrap: break-word; }
 
-  footer { background: #0e2a1b; color: rgba(255,255,255,.7); padding: 24px 0; font-size: .9rem; }
+  footer { background: #1f1108; color: rgba(255,255,255,.7); padding: 24px 0; font-size: .9rem; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
 
   /* Floating WhatsApp button */
