@@ -295,7 +295,9 @@
     "Our spray drone covers about 200 to 300 acres a day, depending on site conditions and how easy the site is to reach.": "Droni yetu ya kunyunyizia inahudumia takriban ekari 200 hadi 300 kwa siku, kutegemea hali ya eneo na urahisi wa kulifikia.",
     "Tractors for ploughing and field work, with implements such as a disc plough or rotavator.": "Matrekta ya kulima na kazi za shambani, pamoja na zana kama plau ya diski au rotavata.",
     "Tractor with disc plough": "Trekta na plau ya diski",
-    "Tractor with rotavator": "Trekta na rotavata"
+    "Tractor with rotavator": "Trekta na rotavata",
+    "Treadle sewing machine with stand": "Cherehani ya kukanyaga na meza yake",
+    "JCB 4CX backhoe loader": "Backhoe loader JCB 4CX"
   },
   "attr": {
     "GWAM, Dar es Salaam: sewing machines and tailoring supplies, tractor services, drone spraying, soil testing, GPS land and topographic surveying, and rental of tractors, wheel loaders, harvesters, spray drones and GNSS equipment across Tanzania.": "GWAM, Dar es Salaam: cherehani na vifaa vya ushonaji, huduma za trekta, kunyunyizia kwa droni, kupima udongo, upimaji ardhi kwa GPS na topografia, na ukodishaji wa matrekta, wheel loader, mashine za kuvunia, droni na vifaa vya GNSS kote Tanzania.",
@@ -359,7 +361,9 @@
     "Wheel loader clearing land": "Wheel loader ikisafisha ardhi",
     "Our companies": "Kampuni zetu",
     "Swaraj 855 FE 4x4 tractor with a disc plough in the field": "Trekta la Swaraj 855 FE 4x4 na plau ya diski shambani",
-    "Blue tractor with a red rotavator on a field": "Trekta la bluu na rotavata nyekundu shambani"
+    "Blue tractor with a red rotavator on a field": "Trekta la bluu na rotavata nyekundu shambani",
+    "Treadle sewing machine on its stand in the GWAM Tailoring shop, with shelves of buttons behind": "Cherehani ya kukanyaga na meza yake dukani GWAM Tailoring, na rafu za vifungo nyuma",
+    "JCB 4CX backhoe loader on site": "Backhoe loader JCB 4CX kwenye eneo la kazi"
   },
   "raw": [
     [
