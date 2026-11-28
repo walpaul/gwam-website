@@ -311,7 +311,12 @@
     "Tailor's chalk or school chalk": "Chaki ya fundi au chaki ya shule",
     "Do you sell chalk?": "Mnauza chaki?",
     "Yes. We make our own GWAM brand of tailor's chalk for marking fabric.": "Ndiyo. Tunatengeneza chaki ya fundi ya chapa yetu ya GWAM, kwa kuchora alama kwenye kitambaa.",
-    "We also make dustless chalk for schools. Send us the quantity you need on WhatsApp and we'll give you a price.": "Pia tunatengeneza chaki zisizo na vumbi kwa ajili ya shule. Tutumie idadi unayohitaji kwa WhatsApp nasi tutakupa bei."
+    "We also make dustless chalk for schools. Send us the quantity you need on WhatsApp and we'll give you a price.": "Pia tunatengeneza chaki zisizo na vumbi kwa ajili ya shule. Tutumie idadi unayohitaji kwa WhatsApp nasi tutakupa bei.",
+    "GWAM chalk": "Chaki za GWAM",
+    "White chalk": "Chaki nyeupe",
+    "Coloured chalk": "Chaki za rangi",
+    "Power tiller": "Power tiller (trekta la mkono)",
+    "GNSS base station on site": "Kituo cha GNSS kazini"
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -377,7 +382,12 @@
     "Blue tractor with a red rotavator on a field": "Trekta la bluu na rotavata nyekundu shambani",
     "Treadle sewing machine on its stand in the GWAM Tailoring shop, with shelves of buttons behind": "Cherehani ya kukanyaga na meza yake dukani GWAM Tailoring, na rafu za vifungo nyuma",
     "JCB 4CX backhoe loader on site": "Backhoe loader JCB 4CX kwenye eneo la kazi",
-    "GWAM, Dar es Salaam: sewing machines and tailoring supplies, tractor services, drone spraying, soil testing, GPS land and topographic surveying, and rental of tractors, wheel loaders, backhoe loaders, excavators, harvesters, spray drones and GNSS equipment across Tanzania.": "GWAM, Dar es Salaam: cherehani na vifaa vya ushonaji, huduma za trekta, kunyunyizia kwa droni, kupima udongo, upimaji ardhi kwa GPS na topografia, na ukodishaji wa matrekta, wheel loader, backhoe loader, ekskaveta, mashine za kuvunia, droni na vifaa vya GNSS kote Tanzania."
+    "GWAM, Dar es Salaam: sewing machines and tailoring supplies, tractor services, drone spraying, soil testing, GPS land and topographic surveying, and rental of tractors, wheel loaders, backhoe loaders, excavators, harvesters, spray drones and GNSS equipment across Tanzania.": "GWAM, Dar es Salaam: cherehani na vifaa vya ushonaji, huduma za trekta, kunyunyizia kwa droni, kupima udongo, upimaji ardhi kwa GPS na topografia, na ukodishaji wa matrekta, wheel loader, backhoe loader, ekskaveta, mashine za kuvunia, droni na vifaa vya GNSS kote Tanzania.",
+    "Box of GWAM brand chalk with the GWAM logo": "Boksi la chaki za chapa ya GWAM lenye nembo ya GWAM",
+    "Box of white chalk sticks": "Boksi la chaki nyeupe",
+    "Box of coloured chalk sticks in yellow, pink and blue": "Boksi la chaki za rangi: njano, waridi na bluu",
+    "Walking tractor (power tiller) with a rotary tiller": "Trekta la mkono (power tiller) lenye rotari",
+    "CHCNAV GNSS base station set up on a tripod, overlooking a construction area": "Kituo cha GNSS cha CHCNAV juu ya tripodi, kikitazama eneo la ujenzi"
   },
   "raw": [
     [
