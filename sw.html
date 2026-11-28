@@ -191,9 +191,22 @@
 
   /* One business at a time */
   section, .divisions { scroll-margin-top: 70px; }
-  .biz { display: none; }
-  body.biz-view main > * { display: none; }
-  body.biz-view main > .biz.active { display: block; padding-top: 40px; }
+  [hidden] { display: none !important; }
+  .page-head { padding-bottom: 8px; }
+  body:not(.view-home) .divisions { margin-top: 0; }
+  body:not(.view-home) main > .block:first-of-type:not([hidden]),
+  main > .block.biz { padding-top: 40px; }
+  .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .cat { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; }
+  .cat h3 { margin: 0 0 10px; font-size: 1.15rem; }
+  .cat h3 a { text-decoration: none; }
+  .cat h3 a:hover { text-decoration: underline; }
+  .cat ul { margin: 0 0 12px; padding-left: 18px; color: var(--muted); }
+  .cat li { margin: 3px 0; }
+  .cat-note { margin: 0 0 12px; font-size: .9rem; color: var(--brown); font-weight: 600; }
+  .cat .more { margin-top: auto; font-weight: 700; color: var(--brown); text-decoration: none; }
+  .cat .more:hover { text-decoration: underline; }
+  .drawer-links a.sub { padding-left: 16px; font-size: .95rem; color: rgba(255,255,255,.8); }
   .back {
     display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px;
     font-weight: 700; color: var(--brown); text-decoration: none;
@@ -399,10 +412,11 @@
       <a class="logo" href="#top">GWAM<small class="tagline">Ubora wa hali ya juu</small></a>
     </div>
     <nav class="nav-links">
-      <a href="#sewing">Vifaa vya Ushonaji</a>
-      <a href="#farming">Huduma za Kilimo</a>
-      <a href="#surveying">Upimaji</a>
-      <a href="#rentals">Ukodishaji</a>
+      <a href="#top" data-nav="home">Mwanzo</a>
+      <a href="#about" data-nav="about">Kuhusu sisi</a>
+      <a href="#companies" data-nav="companies">Kampuni zetu</a>
+      <a href="#products" data-nav="products">Bidhaa na Huduma</a>
+      <a href="#contact" data-nav="contact">Wasiliana nasi</a>
     </nav>
     <div class="nav-right">
       <a class="lang-switch" data-lang-switch href="./" hreflang="en" lang="en"><span class="lang-long">English</span><span class="lang-short">EN</span></a>
@@ -418,35 +432,41 @@
     <button class="drawer-close" id="drawer-close" type="button" aria-label="Funga menyu">&times;</button>
   </div>
   <nav class="drawer-links">
-    <a href="#top">Mwanzo</a>
-    <small>Huduma zetu</small>
-    <a href="#sewing">Vifaa vya Ushonaji na Cherehani</a>
-    <a href="#farming">Huduma za Kilimo</a>
-    <a href="#surveying">Upimaji Ardhi na Uhandisi</a>
-    <a href="#rentals">Ukodishaji wa Mitambo na Vifaa</a>
-    <small>GWAM</small>
-    <a href="#about">Kuhusu sisi</a>
-    <a href="#how">Jinsi tunavyofanya kazi</a>
-    <a href="#quote">Omba Bei</a>
-    <a href="#contact">Mawasiliano</a>
+    <a href="#top" data-nav="home">Mwanzo</a>
+    <a href="#about" data-nav="about">Kuhusu sisi</a>
+    <a href="#companies" data-nav="companies">Kampuni zetu</a>
+    <a class="sub" href="#sewing" data-nav="sewing">Vifaa vya Ushonaji na Cherehani</a>
+    <a class="sub" href="#farming" data-nav="farming">Huduma za Kilimo</a>
+    <a class="sub" href="#surveying" data-nav="surveying">Upimaji Ardhi na Uhandisi</a>
+    <a class="sub" href="#rentals" data-nav="rentals">Ukodishaji wa Mitambo na Vifaa</a>
+    <a href="#products" data-nav="products">Bidhaa na Huduma</a>
+    <a href="#contact" data-nav="contact">Wasiliana nasi</a>
   </nav>
   <a class="drawer-lang" data-lang-switch href="./" hreflang="en" lang="en">Read in English</a>
   <a class="btn btn-gold drawer-wa" data-wa href="#contact">Ongea nasi WhatsApp</a>
 </aside>
 
 <main id="top">
-  <section class="hero">
+  <section class="hero" data-views="home">
     <div class="wrap">
       <h1>Kampuni moja.<br><em>Njia nne</em> za kukamilisha kazi yako.</h1>
       <p>Tukiwa Dar es Salaam, GWAM inauza cherehani na vifaa vya ushonaji, na tunafanya kazi popote Tanzania: kuendesha matrekta na droni za kunyunyizia, kupima udongo, kupima ardhi kwa GPS, na kukodisha mitambo na vifaa.</p>
       <div class="hero-actions">
         <a class="btn btn-gold" data-wa href="#contact">Ongea nasi WhatsApp</a>
-        <a class="btn btn-outline" href="#services">Tazama huduma zetu</a>
+        <a class="btn btn-outline" href="#companies">Tazama kampuni zetu</a>
       </div>
     </div>
   </section>
 
-  <div class="wrap divisions" id="services">
+  <section class="block page-head" id="companies" data-views="companies">
+    <div class="wrap">
+      <div class="eyebrow">Kampuni zetu</div>
+      <h2>Kampuni nne chini ya jina moja.</h2>
+      <p class="lead">Chagua kampuni kuona bidhaa, huduma na picha zake.</p>
+    </div>
+  </section>
+
+  <div class="wrap divisions" id="services" data-views="home companies">
     <div class="cards">
       <a class="card" href="#sewing">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16"/><path d="M6 18V8a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v3h-6v7"/><path d="M15 11v3"/></svg></div>
@@ -475,9 +495,9 @@
     </div>
   </div>
 
-  <section class="block biz" id="sewing">
+  <section class="block biz" id="sewing" data-views="sewing">
     <div class="wrap">
-      <a class="back" href="#services">&larr; Huduma zote</a>
+      <a class="back" href="#companies">&larr; Kampuni zetu</a>
       <div class="section-head">
         <div>
           <div class="eyebrow">Vifaa vya Ushonaji na Cherehani</div>
@@ -526,9 +546,9 @@
     </div>
   </section>
 
-  <section class="block biz" id="farming">
+  <section class="block biz" id="farming" data-views="farming">
     <div class="wrap">
-      <a class="back" href="#services">&larr; Huduma zote</a>
+      <a class="back" href="#companies">&larr; Kampuni zetu</a>
       <div class="eyebrow">Huduma za Kilimo</div>
       <h2>Tunaleta mitambo na timu yetu shambani kwako.</h2>
       <p class="lead">Kuanzia kupima udongo hadi siku ya mavuno, tumia huduma zetu za trekta, upandaji, unyunyiziaji kwa droni na upimaji pale unapozihitaji.</p>
@@ -554,9 +574,9 @@
     </div>
   </section>
 
-  <section class="block biz" id="surveying">
+  <section class="block biz" id="surveying" data-views="surveying">
     <div class="wrap">
-      <a class="back" href="#services">&larr; Huduma zote</a>
+      <a class="back" href="#companies">&larr; Kampuni zetu</a>
       <div class="eyebrow">Upimaji Ardhi na Uhandisi</div>
       <h2>Ijue ardhi yako kabla ya kujenga, kununua au kulima.</h2>
       <p class="lead">Kwa vifaa vya upimaji vya GPS, tunapima ardhi yako kwa usahihi na kusaidia mradi wako kuanzia upimaji hadi uhandisi na tathmini ya mazingira.</p>
@@ -575,9 +595,9 @@
       <div class="section-cta"><a class="btn btn-gold" data-wa data-msg="Habari GWAM, naomba bei ya upimaji." href="#contact">Omba bei ya upimaji</a><a class="ig-link" href="https://www.instagram.com/gnss.gps/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@gnss.gps</a></div>
     </div>
   </section>
-  <section class="block biz" id="rentals">
+  <section class="block biz" id="rentals" data-views="rentals">
     <div class="wrap">
-      <a class="back" href="#services">&larr; Huduma zote</a>
+      <a class="back" href="#companies">&larr; Kampuni zetu</a>
       <div class="eyebrow">Ukodishaji wa Mitambo na Vifaa</div>
       <h2>Kodisha mtambo unaouhitaji, kwa muda wowote unaouhitaji.</h2>
       <p class="lead">Usinunue mtambo kwa msimu mmoja au mradi mmoja. Kodisha kutoka GWAM.</p>
@@ -600,7 +620,7 @@
     </div>
   </section>
 
-  <section class="block" id="about">
+  <section class="block" id="about" data-views="about">
     <div class="wrap about">
       <div class="eyebrow">Kuhusu GWAM</div>
       <h2>Kampuni ya Kitanzania iliyoanzishwa kutatua mahitaji halisi.</h2>
@@ -610,7 +630,7 @@
     </div>
   </section>
 
-  <section class="block" id="how">
+  <section class="block" id="how" data-views="home">
     <div class="wrap">
       <div class="eyebrow">Jinsi tunavyofanya kazi</div>
       <h2>Kuanza ni rahisi.</h2>
@@ -623,7 +643,68 @@
     </div>
   </section>
 
-  <section class="block" id="quote">
+  <section class="block" id="products" data-views="products">
+    <div class="wrap">
+      <div class="eyebrow">Bidhaa na Huduma</div>
+      <h2>Kila tunachotoa, mahali pamoja.</h2>
+      <p class="lead">Bei zinategemea bidhaa na kazi, hivyo tuulize bei kwa kutumia fomu hapa chini au kwa WhatsApp.</p>
+      <div class="catalog">
+      <div class="cat">
+        <h3><a href="#sewing">Vifaa vya Ushonaji na Cherehani</a></h3>
+        <ul>
+          <li>Cherehani</li>
+          <li>Nyuzi</li>
+          <li>Zipu</li>
+          <li>Sindano</li>
+          <li>Pedi za mabega za GWAM</li>
+          <li>Interlining</li>
+          <li>Lesi na mapambo</li>
+          <li>Vifungo vya GWAM</li>
+          <li>Visu vya overlock</li>
+          <li>Mashine ya kubandika vifungo</li>
+          <li>Rula za mitindo</li>
+        </ul>
+        <a class="more" href="#sewing">Angalia zaidi &rarr;</a>
+      </div>
+      <div class="cat">
+        <h3><a href="#farming">Huduma za Kilimo</a></h3>
+        <ul>
+          <li>Huduma za trekta</li>
+          <li>Kupanda mpunga</li>
+          <li>Kuvuna</li>
+          <li>Kunyunyizia kwa droni</li>
+          <li>Kupima udongo</li>
+          <li>Kupima unyevu wa nafaka</li>
+        </ul>
+        <a class="more" href="#farming">Angalia zaidi &rarr;</a>
+      </div>
+      <div class="cat">
+        <h3><a href="#surveying">Upimaji Ardhi na Uhandisi</a></h3>
+        <ul>
+          <li>Upimaji ardhi</li>
+          <li>Upimaji wa topografia</li>
+          <li>Uhandisi</li>
+          <li>Tathmini ya athari kwa mazingira</li>
+        </ul>
+        <a class="more" href="#surveying">Angalia zaidi &rarr;</a>
+      </div>
+      <div class="cat">
+        <h3><a href="#rentals">Ukodishaji wa Mitambo na Vifaa</a></h3>
+        <ul>
+          <li>Matrekta</li>
+          <li>Wheel loader</li>
+          <li>Mashine za kuvunia</li>
+          <li>Droni za kunyunyizia</li>
+          <li>Vifaa vya GNSS</li>
+        </ul>
+        <p class="cat-note">Kila mtambo unakuja na mwendeshaji wetu.</p>
+        <a class="more" href="#rentals">Angalia zaidi &rarr;</a>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="quote" data-views="products contact quote">
     <div class="wrap">
       <div class="eyebrow">Omba bei</div>
       <h2>Uliza bei.</h2>
@@ -676,7 +757,7 @@
   </section>
 </main>
 
-<section class="contact" id="contact">
+<section class="contact" id="contact" data-views="contact">
   <div class="wrap">
     <div class="eyebrow">Wasiliana na GWAM</div>
     <h2>Tuambie unachohitaji.</h2>
@@ -980,18 +1061,28 @@
     document.addEventListener("keydown", e => { if (e.key === "Escape" && drawer.classList.contains("open")) setOpen(false); });
   })();
 
-  // Show one business section at a time
+  // One page at a time: Home, About us, Our companies, Products & Services, Contact us
   (() => {
-    const BIZ = ["sewing", "farming", "surveying", "rentals"];
+    const blocks = [...document.querySelectorAll("[data-views]")];
+    const ALIASES = { "": "home", top: "home", services: "companies", how: "home" };
+    const COMPANIES = ["sewing", "farming", "surveying", "rentals"];
+    const known = new Set(blocks.flatMap(b => b.dataset.views.split(" ")));
+    let current = null;
     const route = () => {
       const id = decodeURIComponent(location.hash.slice(1));
-      const on = BIZ.includes(id);
-      document.body.classList.toggle("biz-view", on);
-      BIZ.forEach(b => document.getElementById(b).classList.toggle("active", b === id));
-      document.querySelectorAll(".nav-links a, .drawer-links a").forEach(a => a.classList.toggle("current", a.getAttribute("href") === "#" + id));
-      if (on) { window.scrollTo(0, 0); return; }
-      const el = id && document.getElementById(id);
-      if (el) el.scrollIntoView();
+      let view = ALIASES[id] ?? id;
+      if (!known.has(view)) view = "home";
+      blocks.forEach(b => { b.hidden = !b.dataset.views.split(" ").includes(view); });
+      document.body.className = document.body.className.replace(/\bview-\S+/g, "").trim() + " view-" + view;
+      const navView = COMPANIES.includes(view) ? "companies" : view;
+      document.querySelectorAll("[data-nav]").forEach(a => {
+        const on = a.dataset.nav === navView || a.dataset.nav === view;
+        a.classList.toggle("current", on);
+        if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      });
+      if (view !== current) window.scrollTo(0, 0);
+      else if (id === "how") document.getElementById("how").scrollIntoView();
+      current = view;
     };
     window.addEventListener("hashchange", route);
     route();
