@@ -219,7 +219,7 @@
   body:not(.view-home) .divisions { margin-top: 0; }
   body:not(.view-home) main > .block:first-of-type:not([hidden]),
   main > .block.biz { padding-top: 40px; }
-  .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
   .cat { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; }
   .cat h3 { margin: 0 0 10px; font-size: 1.15rem; }
   .cat h3 a { text-decoration: none; }
@@ -369,6 +369,15 @@
   @keyframes pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { .help-teaser, .msg.typing span { animation: none; } }
 
+  /* School chalk */
+  .chalk-band { background: #fff; }
+  .chalk-band-inner { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: center; }
+  .chalk-band-inner img { width: 220px; height: 220px; object-fit: cover; border-radius: 18px; border: 3px solid var(--gold); }
+  .chalk-band h2 { margin-top: 4px; }
+  .chalk-band p { color: var(--muted); max-width: 560px; margin: 0 0 18px; }
+  @media (max-width: 640px) { .chalk-band-inner { grid-template-columns: 1fr; gap: 18px; } .chalk-band-inner img { width: 100%; height: 200px; } }
+  #chalk { background: radial-gradient(circle, rgba(195,147,71,.22) 1.5px, transparent 1.6px) 0 0 / 22px 22px, var(--cream); }
+
   /* Company pages: photo banner + light pattern */
   main > .block.biz { padding-top: 0; }
   .biz-banner {
@@ -513,6 +522,7 @@
     <a class="sub" href="#surveying" data-nav="surveying">Surveying &amp; Engineering</a>
     <a class="sub" href="#rentals" data-nav="rentals">Machinery &amp; Equipment Rentals</a>
     <a href="#products" data-nav="products">Products &amp; Services</a>
+    <a class="sub" href="#chalk" data-nav="chalk">School chalk</a>
     <a href="#contact" data-nav="contact">Contact us</a>
   </nav>
   <a class="drawer-lang" data-lang-switch href="sw.html" hreflang="sw" lang="sw">Soma kwa Kiswahili</a>
@@ -612,7 +622,7 @@
         <div class="item"><h4>Lace and trims</h4><p>Embroidered lace trims and appliqu&eacute;s in gold, silver, white, black and beige.</p></div>
         <div class="item"><h4>Overlock knives</h4><p>Golden Eagle replacement knives, 10 per box, including KR23, KR35, GN6 and 42046.</p></div>
         <div class="item"><h4>GWAM tailor's chalk</h4><p>Our own brand of tailor's chalk for marking fabric.</p></div>
-        <div class="item"><h4>Dustless school chalk</h4><p>We also make dustless chalk for schools. Ask us about orders.</p></div>
+        <div class="item"><h4>Dustless school chalk</h4><p>We also make dustless chalk for schools. <a href="#chalk">See school chalk</a></p></div>
         <div class="item"><h4>Spare parts</h4><p>Sewing machine spare parts. Tell us your machine model and the part you need.</p></div>
         <div class="item"><h4>Setup and training</h4><p>We can set up your machine and train you or your staff, at the customer's cost.</p></div>
         <div class="item"><h4>Tailoring accessories</h4><p>Ask us for any other accessory you need, and we'll find it.</p></div>
@@ -638,11 +648,6 @@
         <figure><img src="images/sewing/lace-appliques.jpg" alt="Sequinned lace appliques in gold, white, black and silver" loading="lazy"><figcaption>Lace appliqu&eacute;s</figcaption></figure>
         <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Rose lace trims in beige, black, gold and white" loading="lazy"><figcaption>Rose lace trim</figcaption></figure>
         <figure><img src="images/sewing/overlock-knives.jpg" alt="Golden Eagle overlock knives KR23 and KR35 with their boxes" loading="lazy" style="object-position: left center"><figcaption>Golden Eagle overlock knives</figcaption></figure>
-      </div>
-      <div class="gallery">
-        <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Box of GWAM brand chalk with the GWAM logo" loading="lazy" style="object-position: center 60%"><figcaption>GWAM chalk</figcaption></figure>
-        <figure><img src="images/sewing/white-chalk.jpg" alt="Box of white chalk sticks" loading="lazy"><figcaption>White chalk</figcaption></figure>
-        <figure><img src="images/sewing/coloured-chalk.jpg" alt="Box of coloured chalk sticks in yellow, pink and blue" loading="lazy"><figcaption>Coloured chalk</figcaption></figure>
       </div>
       <p class="note"><strong>Good to know:</strong> new machines come with a 6-month warranty. We sell new machines only. Bulk and wholesale orders are welcome.</p>
       <p class="note"><strong>Delivery:</strong> we deliver within Dar es Salaam. For customers elsewhere in Tanzania or East Africa, we deliver your order to your transport agent in Dar es Salaam, who sends it on to you. You can pay by M-Pesa, Mixx by Yas, Airtel Money or bank transfer.</p>
@@ -721,13 +726,14 @@
         <a class="back" href="#companies">&larr; Our companies</a>
         <div>
           <div class="eyebrow">Machinery &amp; Equipment Rentals</div>
-          <h2>Hire the machine you need, for as long as you need it.</h2>
+          <h2>Hire or buy the machine you need.</h2>
         </div>
       </div>
     </div>
     <div class="wrap">
-      <p class="lead">Don't buy a machine for one season or one project. Rent it from GWAM.</p>
+      <p class="lead">Rent a machine for one season or one project, or buy your own: we import machines and can source the one your company needs.</p>
       <div class="grid">
+        <div class="item"><h4>Buy a machine</h4><p>We import machines ourselves and can source the machine your company needs: tractors, power tillers, loaders and more.</p></div>
         <div class="item"><h4>Tractors</h4><p>Tractors for ploughing and field work, with implements such as a disc plough or rotavator.</p></div>
         <div class="item"><h4>Wheel loaders</h4><p>Wheel loaders for moving earth, sand, gravel and materials.</p></div>
         <div class="item"><h4>Harvesters</h4><p>Harvesters for bringing in your crop.</p></div>
@@ -759,6 +765,46 @@
       <p>GWAM is based in Dar es Salaam and works across Tanzania. Our idea is simple: find out what people need, then solve it.</p>
       <p>That is why we run four businesses under one name. Tailors get their machines and supplies. Farmers get tractors, drones and testing. Landowners and builders get accurate surveys. And anyone with a big job can hire the machine to do it.</p>
       <p>We want to help Tanzania grow, one workshop, one farm and one project at a time.</p>
+    </div>
+  </section>
+
+  <section class="block biz" id="chalk" data-views="chalk">
+    <div class="biz-banner" style="background-image: var(--shade), url('images/banners/chalk.jpg')">
+      <div class="wrap">
+        <a class="back" href="#products">&larr; Products &amp; Services</a>
+        <div>
+          <div class="eyebrow">GWAM School Chalk</div>
+          <h2>Dustless chalk for schools, made by GWAM.</h2>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="lead">Clean classrooms and clear boards. We make our own GWAM chalk in white and colours, and supply schools in any quantity.</p>
+      <div class="grid">
+        <div class="item"><h4>Dustless chalk</h4><p>Less dust in the classroom, for teachers and pupils.</p></div>
+        <div class="item"><h4>White and colours</h4><p>White chalk, and coloured chalk in yellow, pink and blue.</p></div>
+        <div class="item"><h4>Any quantity</h4><p>From one school to many: we take bulk orders.</p></div>
+        <div class="item"><h4>Tailor's chalk too</h4><p>Our GWAM tailor's chalk for marking fabric is sold at our tailoring shop.</p></div>
+      </div>
+      <div class="gallery">
+        <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Box of GWAM brand chalk with the GWAM logo" loading="lazy" style="object-position: center 60%"><figcaption>GWAM chalk</figcaption></figure>
+        <figure><img src="images/sewing/white-chalk.jpg" alt="Box of white chalk sticks" loading="lazy"><figcaption>White chalk</figcaption></figure>
+        <figure><img src="images/sewing/coloured-chalk.jpg" alt="Box of coloured chalk sticks in yellow, pink and blue" loading="lazy"><figcaption>Coloured chalk</figcaption></figure>
+      </div>
+      <p class="note"><strong>Delivery:</strong> we deliver within Dar es Salaam, or to your transport agent in Dar es Salaam for schools elsewhere in Tanzania.</p>
+      <div class="section-cta"><a class="btn btn-gold" data-wa data-msg="Hello GWAM, our school would like to order chalk." href="#contact">Order chalk for your school</a></div>
+    </div>
+  </section>
+
+  <section class="block chalk-band" data-views="home">
+    <div class="wrap chalk-band-inner">
+      <img src="images/sewing/coloured-chalk.jpg" alt="Box of coloured GWAM chalk" loading="lazy" width="1200" height="1200">
+      <div>
+        <div class="eyebrow">For schools</div>
+        <h2>GWAM dustless school chalk</h2>
+        <p>We make our own dustless chalk in white and colours, and supply schools in any quantity.</p>
+        <a class="btn btn-gold" href="#chalk">See school chalk</a>
+      </div>
     </div>
   </section>
 
@@ -834,9 +880,19 @@
           <li>Excavators</li>
           <li>Spray drones</li>
           <li>GNSS equipment</li>
+          <li>Machine sales and sourcing</li>
         </ul>
         <p class="cat-note">Every machine comes with our operator.</p>
         <a class="more" href="#rentals">View details &rarr;</a>
+      </div>
+      <div class="cat">
+        <h3><a href="#chalk">GWAM School Chalk</a></h3>
+        <ul>
+          <li>Dustless white chalk</li>
+          <li>Coloured chalk</li>
+          <li>Bulk orders for schools</li>
+        </ul>
+        <a class="more" href="#chalk">View details &rarr;</a>
       </div>
       </div>
     </div>
@@ -879,6 +935,7 @@
               <option>Environmental impact assessment</option>
             </optgroup>
             <optgroup label="Machinery & Equipment Rentals">
+              <option>Buy or import a machine</option>
               <option>Rent a tractor</option>
               <option>Rent a wheel loader</option>
               <option>Rent a harvester</option>
@@ -1008,7 +1065,7 @@
         <p><a href="#quote">Open the quote form</a></p>
       </div>
     </div>
-    <div data-topic="rentals" data-next="fuel,deposit,minperiod" data-chip data-keys="operator,rent,hire,driver,loader,harvester,gnss,backhoe,excavator,digger,jcb,tingatinga,ekskaveta,eskaveta,kodi,kukodisha,kodisha,mwendeshaji,dereva">
+    <div data-topic="rentals" data-next="fuel,deposit,buymachine" data-chip data-keys="operator,rent,hire,driver,loader,harvester,gnss,backhoe,excavator,digger,jcb,tingatinga,ekskaveta,eskaveta,kodi,kukodisha,kodisha,mwendeshaji,dereva">
       <span data-q>Do rentals come with an operator?</span>
       <div data-a>
         <p>Yes. Every machine is rented with our operator, and the operator's cost is paid by the customer.</p>
@@ -1061,6 +1118,13 @@
       <span data-q>Can you set up the machine and train us?</span>
       <div data-a><p>Yes. We can set up your machine and train you or your staff. This is charged to the customer, so ask us for the price.</p></div>
     </div>
+    <div data-topic="buymachine" data-next="price,payment,rentals" data-weight="3" data-keys="buy a machine,buy machine,buy a tractor,buy tractor,buy an excavator,buy a loader,purchase,import,sourcing,source a,sell machines,sell tractors,power tiller,kununua mashine,kununua trekta,kununua mtambo,mnauza trekta,mnauza mitambo,kuagiza kutoka nje">
+      <span data-q>Can I buy a machine from you?</span>
+      <div data-a>
+        <p>Yes. We import machines ourselves, and we can source the machine your company needs, such as tractors, power tillers, loaders and more.</p>
+        <p>Tell us the machine and model on WhatsApp and we'll give you a price.</p>
+      </div>
+    </div>
     <div data-topic="used" data-next="warranty,price,sewing" data-weight="2" data-keys="used,second hand,secondhand,refurbish,mtumba,zilizotumika,iliyotumika">
       <span data-q>Do you sell used machines?</span>
       <div data-a><p>No, we only sell new machines.</p></div>
@@ -1068,8 +1132,9 @@
     <div data-topic="chalk" data-next="bulk,delivery,price" data-weight="4" data-keys="chalk,chaki,dustless,vumbi,school,shule,blackboard,ubao">
       <span data-q>Do you sell chalk?</span>
       <div data-a>
-        <p>Yes. We make our own GWAM brand of tailor's chalk for marking fabric.</p>
-        <p>We also make dustless chalk for schools. Send us the quantity you need on WhatsApp and we'll give you a price.</p>
+        <p>Yes. We make our own GWAM dustless chalk for schools, in white and colours, in any quantity. Send us the quantity you need on WhatsApp and we'll give you a price.</p>
+        <p>We also make GWAM tailor's chalk for marking fabric.</p>
+        <p><a href="#chalk">See school chalk</a></p>
       </div>
     </div>
     <div data-topic="bulk" data-next="delivery,payment,price" data-weight="3" data-keys="bulk,wholesale,quantity,carton,dozen,jumla,kwa wingi,mzigo mkubwa">
@@ -1378,7 +1443,7 @@
       if (!known.has(view)) view = "home";
       blocks.forEach(b => { b.hidden = !b.dataset.views.split(" ").includes(view); });
       document.body.className = document.body.className.replace(/\bview-\S+/g, "").trim() + " view-" + view;
-      const navView = COMPANIES.includes(view) ? "companies" : view;
+      const navView = COMPANIES.includes(view) ? "companies" : view === "chalk" ? "products" : view;
       document.querySelectorAll("[data-nav]").forEach(a => {
         const on = a.dataset.nav === navView || a.dataset.nav === view;
         a.classList.toggle("current", on);

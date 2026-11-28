@@ -220,7 +220,7 @@
   body:not(.view-home) .divisions { margin-top: 0; }
   body:not(.view-home) main > .block:first-of-type:not([hidden]),
   main > .block.biz { padding-top: 40px; }
-  .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
   .cat { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; }
   .cat h3 { margin: 0 0 10px; font-size: 1.15rem; }
   .cat h3 a { text-decoration: none; }
@@ -370,6 +370,15 @@
   @keyframes pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { .help-teaser, .msg.typing span { animation: none; } }
 
+  /* School chalk */
+  .chalk-band { background: #fff; }
+  .chalk-band-inner { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: center; }
+  .chalk-band-inner img { width: 220px; height: 220px; object-fit: cover; border-radius: 18px; border: 3px solid var(--gold); }
+  .chalk-band h2 { margin-top: 4px; }
+  .chalk-band p { color: var(--muted); max-width: 560px; margin: 0 0 18px; }
+  @media (max-width: 640px) { .chalk-band-inner { grid-template-columns: 1fr; gap: 18px; } .chalk-band-inner img { width: 100%; height: 200px; } }
+  #chalk { background: radial-gradient(circle, rgba(195,147,71,.22) 1.5px, transparent 1.6px) 0 0 / 22px 22px, var(--cream); }
+
   /* Company pages: photo banner + light pattern */
   main > .block.biz { padding-top: 0; }
   .biz-banner {
@@ -514,6 +523,7 @@
     <a class="sub" href="#surveying" data-nav="surveying">Upimaji Ardhi na Uhandisi</a>
     <a class="sub" href="#rentals" data-nav="rentals">Ukodishaji wa Mitambo na Vifaa</a>
     <a href="#products" data-nav="products">Bidhaa na Huduma</a>
+    <a class="sub" href="#chalk" data-nav="chalk">Chaki za shule</a>
     <a href="#contact" data-nav="contact">Wasiliana nasi</a>
   </nav>
   <a class="drawer-lang" data-lang-switch href="./" hreflang="en" lang="en">Read in English</a>
@@ -613,7 +623,7 @@
         <div class="item"><h4>Lesi na mapambo</h4><p>Lesi zilizodariziwa na mapambo ya kubandika kwa rangi ya dhahabu, fedha, nyeupe, nyeusi na beji.</p></div>
         <div class="item"><h4>Visu vya overlock</h4><p>Visu vya akiba vya Golden Eagle, 10 kwa boksi, vikiwemo KR23, KR35, GN6 na 42046.</p></div>
         <div class="item"><h4>Chaki ya fundi ya GWAM</h4><p>Chaki ya fundi ya chapa yetu wenyewe, kwa kuchora alama kwenye kitambaa.</p></div>
-        <div class="item"><h4>Chaki zisizo na vumbi kwa shule</h4><p>Pia tunatengeneza chaki zisizo na vumbi kwa ajili ya shule. Tuulize kuhusu oda.</p></div>
+        <div class="item"><h4>Chaki zisizo na vumbi kwa shule</h4><p>Pia tunatengeneza chaki zisizo na vumbi kwa ajili ya shule. <a href="#chalk">Tazama chaki za shule</a></p></div>
         <div class="item"><h4>Vipuri</h4><p>Vipuri vya cherehani. Tuambie modeli ya cherehani yako na kipuri unachohitaji.</p></div>
         <div class="item"><h4>Kufunga na mafunzo</h4><p>Tunaweza kukufungia cherehani na kukufundisha wewe au wafanyakazi wako, kwa gharama ya mteja.</p></div>
         <div class="item"><h4>Vifaa vingine vya ushonaji</h4><p>Tuulize kifaa kingine chochote unachohitaji, nasi tutakitafuta.</p></div>
@@ -639,11 +649,6 @@
         <figure><img src="images/sewing/lace-appliques.jpg" alt="Mapambo ya lesi yenye vimeta, rangi ya dhahabu, nyeupe, nyeusi na fedha" loading="lazy"><figcaption>Mapambo ya lesi ya kubandika</figcaption></figure>
         <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Lesi za waridi, rangi ya beji, nyeusi, dhahabu na nyeupe" loading="lazy"><figcaption>Lesi ya waridi</figcaption></figure>
         <figure><img src="images/sewing/overlock-knives.jpg" alt="Visu vya overlock vya Golden Eagle KR23 na KR35 pamoja na maboksi yake" loading="lazy" style="object-position: left center"><figcaption>Visu vya overlock vya Golden Eagle</figcaption></figure>
-      </div>
-      <div class="gallery">
-        <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Boksi la chaki za chapa ya GWAM lenye nembo ya GWAM" loading="lazy" style="object-position: center 60%"><figcaption>Chaki za GWAM</figcaption></figure>
-        <figure><img src="images/sewing/white-chalk.jpg" alt="Boksi la chaki nyeupe" loading="lazy"><figcaption>Chaki nyeupe</figcaption></figure>
-        <figure><img src="images/sewing/coloured-chalk.jpg" alt="Boksi la chaki za rangi: njano, waridi na bluu" loading="lazy"><figcaption>Chaki za rangi</figcaption></figure>
       </div>
       <p class="note"><strong>Fahamu:</strong> cherehani mpya zina dhamana ya miezi 6. Tunauza cherehani mpya tu. Oda za jumla na kwa wingi zinakaribishwa.</p>
       <p class="note"><strong>Usafirishaji:</strong> tunaleta mzigo ndani ya Dar es Salaam. Kwa wateja walioko sehemu nyingine za Tanzania au Afrika Mashariki, tunafikisha oda yako kwa wakala wako wa usafirishaji hapa Dar es Salaam, naye anakutumia. Unaweza kulipa kwa M-Pesa, Mixx by Yas, Airtel Money au uhamisho wa benki.</p>
@@ -722,13 +727,14 @@
         <a class="back" href="#companies">&larr; Kampuni zetu</a>
         <div>
           <div class="eyebrow">Ukodishaji wa Mitambo na Vifaa</div>
-          <h2>Kodisha mtambo unaouhitaji, kwa muda wowote unaouhitaji.</h2>
+          <h2>Kodisha au nunua mtambo unaouhitaji.</h2>
         </div>
       </div>
     </div>
     <div class="wrap">
-      <p class="lead">Usinunue mtambo kwa msimu mmoja au mradi mmoja. Kodisha kutoka GWAM.</p>
+      <p class="lead">Kodisha mtambo kwa msimu mmoja au mradi mmoja, au nunua wako mwenyewe: tunaagiza mitambo kutoka nje na tunaweza kukutafutia mtambo kampuni yako inaouhitaji.</p>
       <div class="grid">
+        <div class="item"><h4>Nunua mtambo</h4><p>Tunaagiza mitambo wenyewe kutoka nje na tunaweza kukutafutia mtambo kampuni yako inaouhitaji: matrekta, power tiller, loader na mingineyo.</p></div>
         <div class="item"><h4>Matrekta</h4><p>Matrekta ya kulima na kazi za shambani, pamoja na zana kama plau ya diski au rotavata.</p></div>
         <div class="item"><h4>Wheel loader</h4><p>Wheel loader za kuhamisha udongo, mchanga, kokoto na vifaa.</p></div>
         <div class="item"><h4>Mashine za kuvunia</h4><p>Mashine za kuvunia mazao yako.</p></div>
@@ -760,6 +766,46 @@
       <p>GWAM iko Dar es Salaam na inafanya kazi kote Tanzania. Wazo letu ni rahisi: kujua watu wanahitaji nini, kisha kulitatua.</p>
       <p>Ndiyo maana tunaendesha biashara nne chini ya jina moja. Mafundi cherehani wanapata cherehani na vifaa vyao. Wakulima wanapata matrekta, droni na upimaji. Wamiliki wa ardhi na wajenzi wanapata upimaji sahihi. Na yeyote mwenye kazi kubwa anaweza kukodisha mtambo wa kuifanya.</p>
       <p>Tunataka kusaidia Tanzania ikue, karakana moja, shamba moja na mradi mmoja kwa wakati.</p>
+    </div>
+  </section>
+
+  <section class="block biz" id="chalk" data-views="chalk">
+    <div class="biz-banner" style="background-image: var(--shade), url('images/banners/chalk.jpg')">
+      <div class="wrap">
+        <a class="back" href="#products">&larr; Bidhaa na Huduma</a>
+        <div>
+          <div class="eyebrow">Chaki za Shule za GWAM</div>
+          <h2>Chaki zisizo na vumbi kwa shule, zimetengenezwa na GWAM.</h2>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="lead">Madarasa safi na maandishi yanayosomeka vizuri ubaoni. Tunatengeneza chaki zetu za GWAM, nyeupe na za rangi, na tunasambaza kwa shule kwa idadi yoyote.</p>
+      <div class="grid">
+        <div class="item"><h4>Chaki zisizo na vumbi</h4><p>Vumbi kidogo darasani, kwa walimu na wanafunzi.</p></div>
+        <div class="item"><h4>Nyeupe na za rangi</h4><p>Chaki nyeupe, na chaki za rangi ya njano, waridi na bluu.</p></div>
+        <div class="item"><h4>Idadi yoyote</h4><p>Kuanzia shule moja hadi nyingi: tunapokea oda za jumla.</p></div>
+        <div class="item"><h4>Pia chaki ya fundi</h4><p>Chaki yetu ya fundi ya GWAM, kwa kuchora alama kwenye kitambaa, inauzwa dukani kwetu la ushonaji.</p></div>
+      </div>
+      <div class="gallery">
+        <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Boksi la chaki za chapa ya GWAM lenye nembo ya GWAM" loading="lazy" style="object-position: center 60%"><figcaption>Chaki za GWAM</figcaption></figure>
+        <figure><img src="images/sewing/white-chalk.jpg" alt="Boksi la chaki nyeupe" loading="lazy"><figcaption>Chaki nyeupe</figcaption></figure>
+        <figure><img src="images/sewing/coloured-chalk.jpg" alt="Boksi la chaki za rangi: njano, waridi na bluu" loading="lazy"><figcaption>Chaki za rangi</figcaption></figure>
+      </div>
+      <p class="note"><strong>Usafirishaji:</strong> tunaleta mzigo ndani ya Dar es Salaam, au kwa wakala wako wa usafirishaji hapa Dar es Salaam kwa shule zilizoko sehemu nyingine za Tanzania.</p>
+      <div class="section-cta"><a class="btn btn-gold" data-wa data-msg="Habari GWAM, shule yetu ingependa kuagiza chaki." href="#contact">Agiza chaki kwa shule yako</a></div>
+    </div>
+  </section>
+
+  <section class="block chalk-band" data-views="home">
+    <div class="wrap chalk-band-inner">
+      <img src="images/sewing/coloured-chalk.jpg" alt="Boksi la chaki za rangi za GWAM" loading="lazy" width="1200" height="1200">
+      <div>
+        <div class="eyebrow">Kwa shule</div>
+        <h2>Chaki za shule za GWAM zisizo na vumbi</h2>
+        <p>Tunatengeneza chaki zetu wenyewe zisizo na vumbi, nyeupe na za rangi, na tunasambaza kwa shule kwa idadi yoyote.</p>
+        <a class="btn btn-gold" href="#chalk">Tazama chaki za shule</a>
+      </div>
     </div>
   </section>
 
@@ -835,9 +881,19 @@
           <li>Ekskaveta</li>
           <li>Droni za kunyunyizia</li>
           <li>Vifaa vya GNSS</li>
+          <li>Uuzaji na uagizaji wa mitambo</li>
         </ul>
         <p class="cat-note">Kila mtambo unakuja na mwendeshaji wetu.</p>
         <a class="more" href="#rentals">Angalia zaidi &rarr;</a>
+      </div>
+      <div class="cat">
+        <h3><a href="#chalk">Chaki za Shule za GWAM</a></h3>
+        <ul>
+          <li>Chaki nyeupe zisizo na vumbi</li>
+          <li>Chaki za rangi</li>
+          <li>Oda za jumla kwa shule</li>
+        </ul>
+        <a class="more" href="#chalk">Angalia zaidi &rarr;</a>
       </div>
       </div>
     </div>
@@ -880,6 +936,7 @@
               <option>Tathmini ya athari kwa mazingira</option>
             </optgroup>
             <optgroup label="Ukodishaji wa Mitambo na Vifaa">
+              <option>Kununua au kuagiza mtambo</option>
               <option>Kodisha trekta</option>
               <option>Kodisha wheel loader</option>
               <option>Kodisha mashine ya kuvunia</option>
@@ -1009,7 +1066,7 @@
         <p><a href="#quote">Fungua fomu ya bei</a></p>
       </div>
     </div>
-    <div data-topic="rentals" data-next="fuel,deposit,minperiod" data-chip data-keys="operator,rent,hire,driver,loader,harvester,gnss,backhoe,excavator,digger,jcb,tingatinga,ekskaveta,eskaveta,kodi,kukodisha,kodisha,mwendeshaji,dereva">
+    <div data-topic="rentals" data-next="fuel,deposit,buymachine" data-chip data-keys="operator,rent,hire,driver,loader,harvester,gnss,backhoe,excavator,digger,jcb,tingatinga,ekskaveta,eskaveta,kodi,kukodisha,kodisha,mwendeshaji,dereva">
       <span data-q>Mitambo inakuja na mwendeshaji?</span>
       <div data-a>
         <p>Ndiyo. Kila mtambo unakodishwa pamoja na mwendeshaji wetu, na gharama za mwendeshaji hulipwa na mteja.</p>
@@ -1062,6 +1119,13 @@
       <span data-q>Mnaweza kufunga cherehani na kutufundisha?</span>
       <div data-a><p>Ndiyo. Tunaweza kukufungia cherehani na kukufundisha wewe au wafanyakazi wako. Gharama hulipwa na mteja, hivyo tuulize bei.</p></div>
     </div>
+    <div data-topic="buymachine" data-next="price,payment,rentals" data-weight="3" data-keys="buy a machine,buy machine,buy a tractor,buy tractor,buy an excavator,buy a loader,purchase,import,sourcing,source a,sell machines,sell tractors,power tiller,kununua mashine,kununua trekta,kununua mtambo,mnauza trekta,mnauza mitambo,kuagiza kutoka nje">
+      <span data-q>Naweza kununua mtambo kwenu?</span>
+      <div data-a>
+        <p>Ndiyo. Tunaagiza mitambo wenyewe kutoka nje, na tunaweza kukutafutia mtambo kampuni yako inaouhitaji, kama matrekta, power tiller, loader na mingineyo.</p>
+        <p>Tuambie mtambo na modeli kwa WhatsApp nasi tutakupa bei.</p>
+      </div>
+    </div>
     <div data-topic="used" data-next="warranty,price,sewing" data-weight="2" data-keys="used,second hand,secondhand,refurbish,mtumba,zilizotumika,iliyotumika">
       <span data-q>Mnauza cherehani zilizotumika?</span>
       <div data-a><p>Hapana, tunauza cherehani mpya tu.</p></div>
@@ -1069,8 +1133,9 @@
     <div data-topic="chalk" data-next="bulk,delivery,price" data-weight="4" data-keys="chalk,chaki,dustless,vumbi,school,shule,blackboard,ubao">
       <span data-q>Mnauza chaki?</span>
       <div data-a>
-        <p>Ndiyo. Tunatengeneza chaki ya fundi ya chapa yetu ya GWAM, kwa kuchora alama kwenye kitambaa.</p>
-        <p>Pia tunatengeneza chaki zisizo na vumbi kwa ajili ya shule. Tutumie idadi unayohitaji kwa WhatsApp nasi tutakupa bei.</p>
+        <p>Ndiyo. Tunatengeneza chaki zetu za GWAM zisizo na vumbi kwa ajili ya shule, nyeupe na za rangi, kwa idadi yoyote. Tutumie idadi unayohitaji kwa WhatsApp nasi tutakupa bei.</p>
+        <p>Pia tunatengeneza chaki ya fundi ya GWAM kwa kuchora alama kwenye kitambaa.</p>
+        <p><a href="#chalk">Tazama chaki za shule</a></p>
       </div>
     </div>
     <div data-topic="bulk" data-next="delivery,payment,price" data-weight="3" data-keys="bulk,wholesale,quantity,carton,dozen,jumla,kwa wingi,mzigo mkubwa">
@@ -1379,7 +1444,7 @@
       if (!known.has(view)) view = "home";
       blocks.forEach(b => { b.hidden = !b.dataset.views.split(" ").includes(view); });
       document.body.className = document.body.className.replace(/\bview-\S+/g, "").trim() + " view-" + view;
-      const navView = COMPANIES.includes(view) ? "companies" : view;
+      const navView = COMPANIES.includes(view) ? "companies" : view === "chalk" ? "products" : view;
       document.querySelectorAll("[data-nav]").forEach(a => {
         const on = a.dataset.nav === navView || a.dataset.nav === view;
         a.classList.toggle("current", on);
