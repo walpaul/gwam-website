@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals in Tanzania</title>
+<meta name="description" content="GWAM, Dar es Salaam: sewing machines and tailoring supplies, tractor services, drone spraying, soil testing, GPS land and topographic surveying, and rental of tractors, wheel loaders, harvesters, spray drones and GNSS equipment across Tanzania.">
+<link rel="canonical" href="https://gwamholdingstz.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwamholdingstz.com/">
+<meta property="og:site_name" content="GWAM">
+<meta property="og:title" content="GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals">
+<meta property="og:description" content="Based in Dar es Salaam, working across Tanzania. Sewing machines and tailoring supplies, tractor and drone farm services, GPS surveying, and machinery rentals with operator.">
+<meta property="og:image" content="https://gwamholdingstz.com/images/rentals/wheel-loader-clearing.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23143d27'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='%23e0a526' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --green: #1f5a3a;
+    --green-dark: #143d27;
+    --gold: #e0a526;
+    --cream: #faf7f0;
+    --ink: #1c2420;
+    --muted: #5b6660;
+    --card: #ffffff;
+    --line: #e4e0d4;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.6;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--green-dark); color: #fff;
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
+  .logo { font-weight: 800; font-size: 1.4rem; letter-spacing: .04em; text-decoration: none; }
+  .logo span { color: var(--gold); }
+  .logo .tagline { display: block; font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); line-height: 1; margin-top: 2px; }
+  .logo { line-height: 1.1; }
+  .nav-links { display: flex; gap: 20px; }
+  .nav-links a { text-decoration: none; font-size: .95rem; opacity: .9; }
+  .nav-links a:hover { opacity: 1; color: var(--gold); }
+  @media (max-width: 720px) { .nav-links { display: none; } }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 20px; border-radius: 999px;
+    font-weight: 700; text-decoration: none; border: 2px solid transparent;
+  }
+  .btn-gold { background: var(--gold); color: var(--green-dark); }
+  .btn-gold:hover { filter: brightness(1.05); }
+  .btn-outline { border-color: #fff; color: #fff; }
+  .btn-outline:hover { background: rgba(255,255,255,.1); }
+  .btn-small { padding: 8px 14px; font-size: .9rem; }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--green-dark), var(--green));
+    color: #fff; padding: 72px 0 80px;
+  }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin: 0 0 16px; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p { font-size: 1.15rem; max-width: 640px; opacity: .92; margin: 0 0 28px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* Division cards */
+  .divisions { margin-top: -44px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 24px; text-decoration: none; display: block;
+    box-shadow: 0 6px 20px rgba(0,0,0,.06); transition: transform .15s;
+  }
+  .card:hover { transform: translateY(-3px); }
+  .card h3 { margin: 12px 0 6px; font-size: 1.2rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .icon {
+    width: 48px; height: 48px; border-radius: 12px;
+    display: grid; place-items: center; background: #eef4ef; color: var(--green);
+  }
+  .icon svg { width: 26px; height: 26px; }
+
+  /* Sections */
+  section.block { padding: 72px 0; }
+  section.block:nth-of-type(even) { background: #fff; }
+  .eyebrow { color: var(--green); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; }
+  h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin: 6px 0 12px; line-height: 1.2; }
+  .lead { color: var(--muted); max-width: 680px; margin: 0 0 32px; font-size: 1.05rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .item {
+    background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px;
+  }
+  section.block:nth-of-type(odd) .item { background: #fff; }
+  .item h4 { margin: 0 0 4px; font-size: 1.05rem; }
+  .item p { margin: 0; color: var(--muted); font-size: .93rem; }
+  .section-cta { margin-top: 28px; }
+
+  /* Instagram + notes */
+  .ig-link {
+    display: inline-flex; align-items: center; gap: 8px; margin-left: 12px;
+    font-weight: 600; color: var(--green); text-decoration: none;
+  }
+  .ig-link svg { width: 20px; height: 20px; }
+  .ig-link:hover { text-decoration: underline; }
+  @media (max-width: 560px) { .ig-link { margin: 14px 0 0; display: flex; } }
+  .note {
+    margin-top: 20px; padding: 14px 16px; border-left: 4px solid var(--gold);
+    background: #fff8e6; border-radius: 8px; color: var(--ink); font-size: .95rem; max-width: 760px;
+  }
+  .social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .social a {
+    display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.25); text-decoration: none; font-size: .9rem;
+  }
+  .social a:hover { background: rgba(255,255,255,.08); }
+  .social svg { width: 18px; height: 18px; }
+
+  /* Photo gallery */
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 28px; }
+  .gallery.two { grid-template-columns: repeat(2, 1fr); }
+  .gallery.portrait.five { grid-template-columns: repeat(5, 1fr); }
+  .gallery.two img { aspect-ratio: 16 / 9; }
+  .gallery figure.wide { grid-column: 1 / -1; }
+  .gallery figure.wide img { aspect-ratio: 21 / 9; }
+  .gallery.portrait { grid-template-columns: repeat(4, 1fr); }
+  .gallery.portrait img { aspect-ratio: 3 / 4; }
+  @media (max-width: 720px) { .gallery.portrait { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 720px) { .gallery { grid-template-columns: repeat(2, 1fr); gap: 8px; } .gallery figcaption { font-size: .8rem; padding: 20px 8px 8px; } }
+  .gallery figure { margin: 0; border-radius: var(--radius); overflow: hidden; background: #ddd; position: relative; }
+  .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .gallery figcaption {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 24px 12px 10px; color: #fff; font-size: .9rem; font-weight: 600;
+    background: linear-gradient(transparent, rgba(0,0,0,.65));
+  }
+  .section-cta .btn-gold { background: var(--green); color: #fff; }
+
+  /* About */
+  .about p { font-size: 1.1rem; max-width: 720px; margin: 0 0 14px; }
+
+  /* How it works */
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; counter-reset: step; }
+  .step { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .step::before {
+    counter-increment: step; content: counter(step);
+    display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+    background: var(--gold); color: var(--green-dark); font-weight: 800; margin-bottom: 10px;
+  }
+  .step h4 { margin: 0 0 4px; font-size: 1.05rem; }
+  .step p { margin: 0; color: var(--muted); font-size: .93rem; }
+
+  /* Quote form */
+  .quote-form {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 24px; display: grid; gap: 14px; max-width: 640px;
+  }
+  .quote-form label { display: grid; gap: 6px; font-weight: 600; font-size: .95rem; }
+  .quote-form input, .quote-form select, .quote-form textarea {
+    font: inherit; padding: 12px; border: 1px solid #cfcabb; border-radius: 10px; background: var(--cream); color: var(--ink); width: 100%;
+  }
+  .quote-form input:focus, .quote-form select:focus, .quote-form textarea:focus { outline: 2px solid var(--green); border-color: var(--green); }
+  .quote-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 560px) { .quote-form .row { grid-template-columns: 1fr; } }
+  .quote-form button { justify-self: start; cursor: pointer; border: none; background: var(--green); color: #fff; font-size: 1rem; }
+  .form-note { color: var(--muted); font-size: .85rem; margin: 0; }
+
+  /* Contact */
+  .contact { background: var(--green-dark); color: #fff; padding: 72px 0; }
+  .contact .eyebrow { color: var(--gold); }
+  .contact .lead { color: rgba(255,255,255,.85); }
+  .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .contact-item {
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.15);
+    border-radius: var(--radius); padding: 20px; text-decoration: none; display: block;
+  }
+  .contact-item small { display: block; opacity: .75; text-transform: uppercase; letter-spacing: .06em; font-size: .75rem; }
+  .contact-item strong { font-size: 1.05rem; overflow-wrap: break-word; }
+
+  footer { background: #0e2a1b; color: rgba(255,255,255,.7); padding: 24px 0; font-size: .9rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+
+  /* Floating WhatsApp button */
+  .wa-float {
+    position: fixed; right: 16px; bottom: 16px; z-index: 20;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: #25d366; color: #fff; display: grid; place-items: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,.25);
+  }
+  .wa-float svg { width: 30px; height: 30px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">GWAM<span>.</span><small class="tagline">Excellent quality</small></a>
+    <nav class="nav-links">
+      <a href="#sewing">Sewing Supplies</a>
+      <a href="#farming">Farm Services</a>
+      <a href="#surveying">Surveying</a>
+      <a href="#rentals">Rentals</a>
+      <a href="#about">About</a>
+      <a href="#quote">Get a quote</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-gold btn-small" data-wa href="#contact">WhatsApp us</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <h1>One company.<br><em>Four ways</em> to get your work done.</h1>
+      <p>Based in Dar es Salaam, GWAM supplies sewing machines and tailoring accessories, and works anywhere in Tanzania: running tractors and spray drones, testing soil, surveying land with GPS, and renting out machinery and equipment.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" data-wa href="#contact">Chat on WhatsApp</a>
+        <a class="btn btn-outline" href="#services">See our services</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap divisions" id="services">
+    <div class="cards">
+      <a class="card" href="#sewing">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16"/><path d="M6 18V8a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v3h-6v7"/><path d="M15 11v3"/></svg></div>
+        <h3>Sewing &amp; Tailoring Supplies</h3>
+        <p>Sewing machines, threads, zippers, needles and everything a tailor needs.</p>
+      </a>
+      <a class="card" href="#farming">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="3"/><circle cx="18" cy="18" r="2"/><path d="M10 17h6"/><path d="M4 14V8h6l2 5h6v3"/><path d="M8 8V5"/></svg></div>
+        <h3>Farm Services</h3>
+        <p>Tractor work, rice planting, harvesting, drone spraying, and soil and moisture testing.</p>
+      </a>
+      <a class="card" href="#surveying">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 6l-6 16"/><path d="M12 6l6 16"/><path d="M12 6v16"/><circle cx="12" cy="4" r="2"/></svg></div>
+        <h3>Surveying &amp; Engineering</h3>
+        <p>GPS land surveys, topographic surveys, engineering and environmental impact assessments.</p>
+      </a>
+      <a class="card" href="#rentals">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="15" width="12" height="4" rx="2"/><path d="M5 15v-4h6l2 4"/><path d="M13 11l4-5 4 3-2 3"/><path d="M19 12v3h-2"/></svg></div>
+        <h3>Machinery &amp; Equipment Rentals</h3>
+        <p>Tractors, wheel loaders, harvesters, spray drones and GNSS survey equipment for hire, with operator.</p>
+      </a>
+    </div>
+  </div>
+
+  <section class="block" id="sewing">
+    <div class="wrap">
+      <div class="eyebrow">Sewing &amp; Tailoring Supplies</div>
+      <h2>Everything your workshop needs, from the machine to the last needle.</h2>
+      <p class="lead">Whether you run one machine or a full tailoring workshop, we stock the machines and accessories that keep you sewing.</p>
+      <div class="grid">
+        <div class="item"><h4>Sewing machines</h4><p>Industrial and domestic sewing machines from many brands, including the JUKE 8700, 8700D, 747 overlock and 20U43 zigzag, and the Kingafire 81 overlock. Ask us for the model you need.</p></div>
+        <div class="item"><h4>Threads</h4><p>Sewing threads for everyday tailoring and production work.</p></div>
+        <div class="item"><h4>Zippers</h4><p>Zippers in many colours, for garments, bags and more.</p></div>
+        <div class="item"><h4>Needles</h4><p>Machine and hand needles.</p></div>
+        <div class="item"><h4>GWAM shoulder pads</h4><p>Our own GWAM brand shoulder pads, packed 50 pairs per bag.</p></div>
+        <div class="item"><h4>Interlining</h4><p>Woven interlining rolls in white and black.</p></div>
+        <div class="item"><h4>Snap button press</h4><p>Hand press machine with dies for fixing snap buttons.</p></div>
+        <div class="item"><h4>Pattern rulers</h4><p>Tailor's curve rulers for necklines, armholes, hips, trousers and jackets.</p></div>
+        <div class="item"><h4>GWAM buttons</h4><p>A wide range of fashion buttons under our own GWAM name.</p></div>
+        <div class="item"><h4>Lace and trims</h4><p>Embroidered lace trims and appliqu&eacute;s in gold, silver, white, black and beige.</p></div>
+        <div class="item"><h4>Overlock knives</h4><p>Golden Eagle replacement knives, 10 per box, including KR23, KR35, GN6 and 42046.</p></div>
+        <div class="item"><h4>Tailoring accessories</h4><p>Ask us for any other accessory you need, and we'll find it.</p></div>
+      </div>
+      <div class="gallery portrait five">
+        <figure><img src="images/sewing/juke-8700d.jpg" alt="JUKE 8700D industrial sewing machine with digital control panel" loading="lazy"><figcaption>JUKE 8700D</figcaption></figure>
+        <figure><img src="images/sewing/juke-8700.jpg" alt="JUKE 8700 industrial sewing machine" loading="lazy"><figcaption>JUKE 8700</figcaption></figure>
+        <figure><img src="images/sewing/juke-747-overlock.jpg" alt="JUKE 747 industrial overlock machine" loading="lazy"><figcaption>JUKE 747 overlock</figcaption></figure>
+        <figure><img src="images/sewing/juke-20u43-zigzag.jpg" alt="JUKE 20U43 industrial zigzag sewing machine" loading="lazy"><figcaption>JUKE 20U43 zigzag</figcaption></figure>
+        <figure><img src="images/sewing/kingafire-81-overlock.jpg" alt="Kingafire 81 overlock machine in the GWAM Tailoring shop" loading="lazy" style="object-position: center 70%"><figcaption>Kingafire 81 overlock</figcaption></figure>
+      </div>
+      <div class="gallery portrait">
+        <figure><img src="images/sewing/gwam-shoulder-pads.jpg" alt="Bags of GWAM brand shoulder pads, 50 pairs each, in white, grey and black" loading="lazy"><figcaption>GWAM shoulder pads</figcaption></figure>
+        <figure><img src="images/sewing/woven-interlining.jpg" alt="White and black rolls of woven interlining" loading="lazy"><figcaption>Woven interlining</figcaption></figure>
+        <figure><img src="images/sewing/snap-button-press.jpg" alt="Green hand snap button press machine with dies, in the GWAM Tailoring shop" loading="lazy" style="object-position: center 60%"><figcaption>Snap button press</figcaption></figure>
+        <figure><img src="images/sewing/pattern-rulers.jpg" alt="Set of tailor's pattern curve rulers" loading="lazy"><figcaption>Pattern rulers</figcaption></figure>
+      </div>
+      <div class="gallery">
+        <figure><img src="images/sewing/zippers.jpg" alt="Zippers in many colours laid out on a table" loading="lazy"><figcaption>Zippers in many colours</figcaption></figure>
+        <figure><img src="images/sewing/lace-trim.jpg" alt="Flower lace trims with gold beads in white, gold, black and beige" loading="lazy"><figcaption>Beaded lace trim</figcaption></figure>
+        <figure><img src="images/sewing/flower-lace-trim.jpg" alt="3D flower lace trims in black, gold, beige and white" loading="lazy"><figcaption>3D flower lace trim</figcaption></figure>
+        <figure><img src="images/sewing/lace-appliques.jpg" alt="Sequinned lace appliques in gold, white, black and silver" loading="lazy"><figcaption>Lace appliqu&eacute;s</figcaption></figure>
+        <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Rose lace trims in beige, black, gold and white" loading="lazy"><figcaption>Rose lace trim</figcaption></figure>
+        <figure><img src="images/sewing/overlock-knives.jpg" alt="Golden Eagle overlock knives KR23 and KR35 with their boxes" loading="lazy" style="object-position: left center"><figcaption>Golden Eagle overlock knives</figcaption></figure>
+      </div>
+      <p class="note"><strong>Delivery:</strong> we deliver within Dar es Salaam. For customers elsewhere in Tanzania or East Africa, we deliver your order to your transport agent in Dar es Salaam, who sends it on to you.</p>
+      <div class="section-cta"><a class="btn btn-gold" data-wa data-msg="Hello GWAM, I'd like to ask about sewing machines and tailoring supplies." href="#contact">Ask for prices</a><a class="ig-link" href="tel:+255769819037"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Shop: 0769 819 037 / 0677 860 979</a><a class="ig-link" href="https://www.instagram.com/gwam_tailoring/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@gwam_tailoring</a></div>
+    </div>
+  </section>
+
+  <section class="block" id="farming">
+    <div class="wrap">
+      <div class="eyebrow">Farm Services</div>
+      <h2>We bring the machines and the team to your farm.</h2>
+      <p class="lead">From testing the soil to harvest day, hire our tractor, planting, drone spraying and testing services when you need them.</p>
+      <div class="grid">
+        <div class="item"><h4>Tractor services</h4><p>We run the tractor on your farm, with our own operator.</p></div>
+        <div class="item"><h4>Rice paddy planting</h4><p>We plant your rice paddy for you.</p></div>
+        <div class="item"><h4>Harvesting</h4><p>We harvest your crop for you.</p></div>
+        <div class="item"><h4>Drone spraying</h4><p>Fertilizers, insecticides and boosters sprayed by drone.</p></div>
+        <div class="item"><h4>Soil testing</h4><p>We test your soil in the field before you plant.</p></div>
+        <div class="item"><h4>Grain moisture testing</h4><p>We check the moisture in your grain at harvest and before storage.</p></div>
+      </div>
+      <div class="gallery">
+        <figure><img src="images/farming/tractor.jpg" alt="GWAM's blue Lovol tractor parked under a tree" loading="lazy"><figcaption>Our tractor</figcaption></figure>
+        <figure><img src="images/farming/watermelon-harvest.jpg" alt="Large pile of harvested watermelons on a tarp" loading="lazy"><figcaption>Watermelon harvest</figcaption></figure>
+        <figure><img src="images/farming/watermelon-measured.jpg" alt="Watermelon measured with a tape measure, over 30 cm long" loading="lazy"><figcaption>Size check at harvest</figcaption></figure>
+        <figure><img src="images/farming/rice-paddy-bags.jpg" alt="Bags of rice paddy in storage" loading="lazy"><figcaption>Rice paddy in storage</figcaption></figure>
+        <figure><img src="images/farming/soil-testing.jpg" alt="Handheld soil meter reading in the field" loading="lazy"><figcaption>Soil testing in the field</figcaption></figure>
+        <figure><img src="images/farming/grain-moisture.jpg" alt="Grain moisture meter showing 7.4% moisture" loading="lazy"><figcaption>Grain moisture check</figcaption></figure>
+      </div>
+      <p class="note"><strong>Where we work:</strong> our farm services are available anywhere in Tanzania.</p>
+      <div class="section-cta"><a class="btn btn-gold" data-wa data-msg="Hello GWAM, I'd like to book a farm service." href="#contact">Book a farm service</a><a class="ig-link" href="https://www.instagram.com/gwam_farmservice/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@gwam_farmservice</a></div>
+    </div>
+  </section>
+
+  <section class="block" id="surveying">
+    <div class="wrap">
+      <div class="eyebrow">Surveying &amp; Engineering</div>
+      <h2>Know your land before you build, buy or farm.</h2>
+      <p class="lead">With GPS survey equipment, we map your land accurately and support your project from survey to engineering and environmental assessment.</p>
+      <div class="grid">
+        <div class="item"><h4>Land surveying</h4><p>GPS land surveys for plots, farms and projects.</p></div>
+        <div class="item"><h4>Topographic surveys</h4><p>Ground levels and features mapped for planning and design.</p></div>
+        <div class="item"><h4>Engineering</h4><p>Engineering support for your project.</p></div>
+        <div class="item"><h4>Environmental impact assessment</h4><p>EIA for projects that need one.</p></div>
+      </div>
+      <div class="gallery">
+        <figure><img src="images/surveying/gnss-survey-site.jpg" alt="GWAM surveyor taking a GNSS reading with a rover pole at a building site" loading="lazy" style="object-position: center 35%"><figcaption>GNSS survey on a building site</figcaption></figure>
+        <figure><img src="images/surveying/chcnav-gnss-kit.jpg" alt="CHCNAV GNSS receivers and field controller in their cases" loading="lazy"><figcaption>CHCNAV GNSS receivers</figcaption></figure>
+        <figure><img src="images/surveying/gnss-kit-field.jpg" alt="GNSS survey kit packed in the vehicle, ready for the field" loading="lazy"><figcaption>Survey kit, ready for the field</figcaption></figure>
+      </div>
+      <p class="note"><strong>Where we work:</strong> our surveying and engineering services are available anywhere in Tanzania.</p>
+      <div class="section-cta"><a class="btn btn-gold" data-wa data-msg="Hello GWAM, I'd like a quote for a survey." href="#contact">Request a survey quote</a><a class="ig-link" href="https://www.instagram.com/gnss.gps/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@gnss.gps</a></div>
+    </div>
+  </section>
+  <section class="block" id="rentals">
+    <div class="wrap">
+      <div class="eyebrow">Machinery &amp; Equipment Rentals</div>
+      <h2>Hire the machine you need, for as long as you need it.</h2>
+      <p class="lead">Don't buy a machine for one season or one project. Rent it from GWAM.</p>
+      <div class="grid">
+        <div class="item"><h4>Tractors</h4><p>Tractors for ploughing and field work.</p></div>
+        <div class="item"><h4>Wheel loaders</h4><p>Wheel loaders for moving earth, sand, gravel and materials.</p></div>
+        <div class="item"><h4>Harvesters</h4><p>Harvesters for bringing in your crop.</p></div>
+        <div class="item"><h4>Spray drones</h4><p>Drones for spraying fertilizers, insecticides and boosters.</p></div>
+        <div class="item"><h4>GNSS equipment</h4><p>GNSS / GPS survey equipment.</p></div>
+      </div>
+      <div class="gallery two">
+        <figure class="wide"><img src="images/rentals/wheel-loader-clearing.jpg" alt="AOCHEN LT30 wheel loader clearing bush on a site" loading="lazy" style="object-position: center 60%"><figcaption>Wheel loader clearing land</figcaption></figure>
+        <figure><img src="images/rentals/drone-operator.jpg" alt="GWAM operator with the remote controller, preparing a spray drone in the field" loading="lazy"><figcaption>Our operator with the spray drone</figcaption></figure>
+        <figure><img style="object-position: 0% center" src="images/rentals/spray-drone.jpg" alt="Agricultural spray drone ready for take-off on a farm" loading="lazy"><figcaption>Spray drone ready for take-off</figcaption></figure>
+      </div>
+      <p class="note"><strong>Comes with an operator:</strong> every machine is rented with our operator, and the operator's cost is paid by the customer. <strong>Available anywhere in Tanzania.</strong></p>
+      <p class="note"><strong>Prices:</strong> our prices vary by machine and by job, so ask us for a price before you book.</p>
+      <div class="section-cta"><a class="btn btn-gold" data-wa data-msg="Hello GWAM, I'd like to rent a machine." href="#contact">Ask about rentals</a><a class="ig-link" href="https://www.instagram.com/gnss.gps/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Rentals on Instagram</a></div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap about">
+      <div class="eyebrow">About GWAM</div>
+      <h2>A Tanzanian company built to solve real needs.</h2>
+      <p>GWAM is based in Dar es Salaam and works across Tanzania. Our idea is simple: find out what people need, then solve it.</p>
+      <p>That is why we run four businesses under one name. Tailors get their machines and supplies. Farmers get tractors, drones and testing. Landowners and builders get accurate surveys. And anyone with a big job can hire the machine to do it.</p>
+      <p>We want to help Tanzania grow, one workshop, one farm and one project at a time.</p>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <div class="eyebrow">How it works</div>
+      <h2>Getting started is simple.</h2>
+      <p class="lead">Whatever you need from GWAM, the steps are the same.</p>
+      <div class="steps">
+        <div class="step"><h4>Tell us what you need</h4><p>Send us a message on WhatsApp, call us, or fill in the quote form below.</p></div>
+        <div class="step"><h4>Get your price</h4><p>We'll reply with the price and when we can deliver or do the job.</p></div>
+        <div class="step"><h4>We get it done</h4><p>We deliver your supplies in Dar es Salaam or to your transport agent, or our team comes to your farm or land anywhere in Tanzania.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="quote">
+    <div class="wrap">
+      <div class="eyebrow">Request a quote</div>
+      <h2>Ask for a price.</h2>
+      <p class="lead">Fill in the form and press send. It opens WhatsApp with your request ready to send to us.</p>
+      <form class="quote-form" id="quote-form">
+        <div class="row">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Your location<input name="location" placeholder="Town or region" required></label>
+        </div>
+        <label>What do you need?
+          <select name="service" required>
+            <option value="">Choose a service</option>
+            <optgroup label="Sewing & Tailoring Supplies">
+              <option>Sewing machines</option>
+              <option>Threads, zippers, needles or accessories</option>
+              <option>Shoulder pads or interlining</option>
+              <option>Lace, trims or buttons</option>
+              <option>Overlock knives</option>
+              <option>Snap button press or pattern rulers</option>
+            </optgroup>
+            <optgroup label="Farm Services">
+              <option>Tractor services</option>
+              <option>Rice paddy planting</option>
+              <option>Harvesting</option>
+              <option>Drone spraying</option>
+              <option>Soil testing</option>
+              <option>Grain moisture testing</option>
+            </optgroup>
+            <optgroup label="Surveying & Engineering">
+              <option>Land surveying</option>
+              <option>Topographic survey</option>
+              <option>Engineering</option>
+              <option>Environmental impact assessment</option>
+            </optgroup>
+            <optgroup label="Machinery & Equipment Rentals">
+              <option>Rent a tractor</option>
+              <option>Rent a wheel loader</option>
+              <option>Rent a harvester</option>
+              <option>Rent a spray drone</option>
+              <option>Rent GNSS equipment</option>
+            </optgroup>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Details<textarea name="details" rows="4" placeholder="For example: size of the farm, quantity, or the machine model"></textarea></label>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+        <p class="form-note">Nothing is stored on this website. Your request goes straight to our WhatsApp.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact GWAM</div>
+    <h2>Tell us what you need.</h2>
+    <p class="lead">Based in Dar es Salaam, Tanzania. Message us on WhatsApp for the fastest reply, or call or email us.</p>
+    <div class="contact-grid">
+      <a class="contact-item" data-wa href="#contact"><small>WhatsApp</small><strong data-field="whatsappDisplay"></strong></a>
+      <div class="contact-item"><small>Phone</small><strong id="phone-list"></strong></div>
+      <div class="contact-item"><small>Tailoring shop</small><strong><a href="tel:+255769819037">+255769819037</a><br><a href="tel:+255677860979">+255677860979</a></strong></div>
+      <a class="contact-item" id="email-link" href="#contact"><small>Email</small><strong data-field="email"></strong></a>
+      <div class="contact-item"><small>Location</small><strong data-field="location"></strong></div>
+      <div class="contact-item"><small>Working hours</small><strong>Monday &ndash; Saturday<br>8:00 am &ndash; 6:00 pm</strong></div>
+    </div>
+    <div class="social">
+      <a href="https://www.instagram.com/gwam_tailoring/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Sewing &amp; tailoring</a>
+      <a href="https://www.instagram.com/gwam_farmservice/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Farm services</a>
+      <a href="https://www.instagram.com/gnss.gps/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Surveying</a>
+      <a href="https://www.instagram.com/gnss.gps/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Rentals</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="year"></span> GWAM. All rights reserved.</span>
+    <span>Sewing Supplies &middot; Farm Services &middot; Surveying &middot; Rentals</span>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa href="#contact" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.3-.9 2.1.1.9.4 1.8 1 2.6 1.1 1.6 2.5 2.9 4.2 3.7.5.2.9.4 1.4.5.5.2 1.1.2 1.6.1.6-.1 1.2-.5 1.5-1 .2-.4.2-.8.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+  // ===== EDIT YOUR CONTACT DETAILS HERE =====
+  // whatsapp: country code + number, digits only, e.g. "15551234567"
+  const CONTACT = {
+    whatsapp: "+255679801826",
+    phones: ["+255765801826", "+255693779942"],
+    email: "gwamtanzania@gmail.com",
+    location: "Dar es Salaam, Tanzania"
+  };
+  // ==========================================
+
+  const missing = "Add in CONTACT settings";
+  const waDigits = CONTACT.whatsapp.replace(/\D/g, "");
+
+  document.querySelectorAll("[data-wa]").forEach(el => {
+    if (!waDigits) return;
+    const msg = el.dataset.msg || "Hello GWAM, I'd like to ask about your services.";
+    el.href = "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(msg);
+    el.target = "_blank";
+    el.rel = "noopener";
+  });
+
+  const fields = {
+    whatsappDisplay: CONTACT.whatsapp ? "+" + waDigits : missing,
+    email: CONTACT.email || missing,
+    location: CONTACT.location || missing
+  };
+  document.querySelectorAll("[data-field]").forEach(el => {
+    el.textContent = fields[el.dataset.field];
+  });
+  const phoneList = document.getElementById("phone-list");
+  if (CONTACT.phones.length) {
+    CONTACT.phones.forEach((num, i) => {
+      if (i) phoneList.appendChild(document.createElement("br"));
+      const a = document.createElement("a");
+      a.href = "tel:" + num.replace(/\s/g, "");
+      a.textContent = num;
+      phoneList.appendChild(a);
+    });
+  } else {
+    phoneList.textContent = missing;
+  }
+  if (CONTACT.email) document.getElementById("email-link").href = "mailto:" + CONTACT.email;
+
+  document.getElementById("quote-form").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const lines = [
+      "Hello GWAM, I'd like a quote.",
+      "Name: " + f.get("name"),
+      "Location: " + f.get("location"),
+      "Service: " + f.get("service")
+    ];
+    if (f.get("details").trim()) lines.push("Details: " + f.get("details").trim());
+    const url = "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(lines.join("\n"));
+    window.open(url, "_blank", "noopener");
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
