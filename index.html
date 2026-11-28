@@ -134,6 +134,9 @@
   .gallery.two { grid-template-columns: repeat(2, 1fr); }
   .gallery.portrait.five { grid-template-columns: repeat(5, 1fr); }
   .gallery.two img { aspect-ratio: 16 / 9; }
+  .gallery.three { grid-template-columns: repeat(3, 1fr); }
+  .gallery.three img { aspect-ratio: 4 / 3; }
+  @media (max-width: 720px) { .gallery.three { grid-template-columns: 1fr; } }
   .gallery figure.wide { grid-column: 1 / -1; }
   .gallery figure.wide img { aspect-ratio: 21 / 9; }
   .gallery.portrait { grid-template-columns: repeat(4, 1fr); }
@@ -361,10 +364,11 @@
         <div class="item"><h4>Spray drones</h4><p>Drones for spraying fertilizers, insecticides and boosters.</p></div>
         <div class="item"><h4>GNSS equipment</h4><p>GNSS / GPS survey equipment.</p></div>
       </div>
-      <div class="gallery two">
+      <div class="gallery three">
         <figure class="wide"><img src="images/rentals/wheel-loader-clearing.jpg" alt="AOCHEN LT30 wheel loader clearing bush on a site" loading="lazy" style="object-position: center 60%"><figcaption>Wheel loader clearing land</figcaption></figure>
         <figure><img src="images/rentals/drone-operator.jpg" alt="GWAM operator with the remote controller, preparing a spray drone in the field" loading="lazy"><figcaption>Our operator with the spray drone</figcaption></figure>
         <figure><img style="object-position: 0% center" src="images/rentals/spray-drone.jpg" alt="Agricultural spray drone ready for take-off on a farm" loading="lazy"><figcaption>Spray drone ready for take-off</figcaption></figure>
+        <figure><img src="images/rentals/combine-harvester.jpg" alt="World crawler combine harvester with its cutting header" loading="lazy" style="object-position: 30% center"><figcaption>Combine harvester</figcaption></figure>
       </div>
       <p class="note"><strong>Comes with an operator:</strong> every machine is rented with our operator, and the operator's cost is paid by the customer. <strong>Available anywhere in Tanzania.</strong></p>
       <p class="note"><strong>Prices:</strong> our prices vary by machine and by job, so ask us for a price before you book.</p>
