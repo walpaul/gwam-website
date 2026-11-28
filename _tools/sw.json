@@ -108,7 +108,6 @@
     "Hire the machine you need, for as long as you need it.": "Kodisha mtambo unaouhitaji, kwa muda wowote unaouhitaji.",
     "Don't buy a machine for one season or one project. Rent it from GWAM.": "Usinunue mtambo kwa msimu mmoja au mradi mmoja. Kodisha kutoka GWAM.",
     "Tractors": "Matrekta",
-    "Tractors for ploughing and field work.": "Matrekta ya kulima na kazi za shambani.",
     "Wheel loaders": "Wheel loader",
     "Wheel loaders for moving earth, sand, gravel and materials.": "Wheel loader za kuhamisha udongo, mchanga, kokoto na vifaa.",
     "Harvesters": "Mashine za kuvunia",
@@ -293,7 +292,10 @@
     "Can you help with the title deed?": "Mnaweza kusaidia kupata hati miliki?",
     "Yes, we can help you through the title deed process. This is an extra service with its own cost, so ask us for the price.": "Ndiyo, tunaweza kukusaidia katika mchakato wa hati miliki. Hii ni huduma ya ziada yenye gharama yake, hivyo tuulize bei.",
     "How many acres can the drone spray in a day?": "Droni inanyunyizia ekari ngapi kwa siku?",
-    "Our spray drone covers about 200 to 300 acres a day, depending on site conditions and how easy the site is to reach.": "Droni yetu ya kunyunyizia inahudumia takriban ekari 200 hadi 300 kwa siku, kutegemea hali ya eneo na urahisi wa kulifikia."
+    "Our spray drone covers about 200 to 300 acres a day, depending on site conditions and how easy the site is to reach.": "Droni yetu ya kunyunyizia inahudumia takriban ekari 200 hadi 300 kwa siku, kutegemea hali ya eneo na urahisi wa kulifikia.",
+    "Tractors for ploughing and field work, with implements such as a disc plough or rotavator.": "Matrekta ya kulima na kazi za shambani, pamoja na zana kama plau ya diski au rotavata.",
+    "Tractor with disc plough": "Trekta na plau ya diski",
+    "Tractor with rotavator": "Trekta na rotavata"
   },
   "attr": {
     "GWAM, Dar es Salaam: sewing machines and tailoring supplies, tractor services, drone spraying, soil testing, GPS land and topographic surveying, and rental of tractors, wheel loaders, harvesters, spray drones and GNSS equipment across Tanzania.": "GWAM, Dar es Salaam: cherehani na vifaa vya ushonaji, huduma za trekta, kunyunyizia kwa droni, kupima udongo, upimaji ardhi kwa GPS na topografia, na ukodishaji wa matrekta, wheel loader, mashine za kuvunia, droni na vifaa vya GNSS kote Tanzania.",
@@ -355,7 +357,9 @@
     "Rice harvest: combine harvester and the GWAM team in the field": "Mavuno ya mpunga: mashine ya kuvunia na timu ya GWAM shambani",
     "GWAM surveyor taking a GNSS reading at a building site": "Mpimaji wa GWAM akichukua kipimo cha GNSS kwenye eneo la ujenzi",
     "Wheel loader clearing land": "Wheel loader ikisafisha ardhi",
-    "Our companies": "Kampuni zetu"
+    "Our companies": "Kampuni zetu",
+    "Swaraj 855 FE 4x4 tractor with a disc plough in the field": "Trekta la Swaraj 855 FE 4x4 na plau ya diski shambani",
+    "Blue tractor with a red rotavator on a field": "Trekta la bluu na rotavata nyekundu shambani"
   },
   "raw": [
     [
