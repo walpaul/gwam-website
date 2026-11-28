@@ -316,9 +316,7 @@
     "We also make dustless chalk for schools.": "Pia tunatengeneza chaki zisizo na vumbi kwa ajili ya shule.",
     "See school chalk": "Tazama chaki za shule",
     "Hire or buy the machine you need.": "Kodisha au nunua mtambo unaouhitaji.",
-    "Rent a machine for one season or one project, or buy your own: we import machines and can source the one your company needs.": "Kodisha mtambo kwa msimu mmoja au mradi mmoja, au nunua wako mwenyewe: tunaagiza mitambo kutoka nje na tunaweza kukutafutia mtambo kampuni yako inaouhitaji.",
     "Buy a machine": "Nunua mtambo",
-    "We import machines ourselves and can source the machine your company needs: tractors, power tillers, loaders and more.": "Tunaagiza mitambo wenyewe kutoka nje na tunaweza kukutafutia mtambo kampuni yako inaouhitaji: matrekta, power tiller, loader na mingineyo.",
     "&larr; Products &amp; Services": "&larr; Bidhaa na Huduma",
     "GWAM School Chalk": "Chaki za Shule za GWAM",
     "Dustless chalk for schools, made by GWAM.": "Chaki zisizo na vumbi kwa shule, zimetengenezwa na GWAM.",
@@ -341,10 +339,12 @@
     "Bulk orders for schools": "Oda za jumla kwa shule",
     "Buy or import a machine": "Kununua au kuagiza mtambo",
     "Can I buy a machine from you?": "Naweza kununua mtambo kwenu?",
-    "Yes. We import machines ourselves, and we can source the machine your company needs, such as tractors, power tillers, loaders and more.": "Ndiyo. Tunaagiza mitambo wenyewe kutoka nje, na tunaweza kukutafutia mtambo kampuni yako inaouhitaji, kama matrekta, power tiller, loader na mingineyo.",
     "Tell us the machine and model on WhatsApp and we'll give you a price.": "Tuambie mtambo na modeli kwa WhatsApp nasi tutakupa bei.",
     "Yes. We make our own GWAM dustless chalk for schools, in white and colours, in any quantity. Send us the quantity you need on WhatsApp and we'll give you a price.": "Ndiyo. Tunatengeneza chaki zetu za GWAM zisizo na vumbi kwa ajili ya shule, nyeupe na za rangi, kwa idadi yoyote. Tutumie idadi unayohitaji kwa WhatsApp nasi tutakupa bei.",
-    "We also make GWAM tailor's chalk for marking fabric.": "Pia tunatengeneza chaki ya fundi ya GWAM kwa kuchora alama kwenye kitambaa."
+    "We also make GWAM tailor's chalk for marking fabric.": "Pia tunatengeneza chaki ya fundi ya GWAM kwa kuchora alama kwenye kitambaa.",
+    "We import machines ourselves and can source any machine your company needs: tractors, power tillers, loaders and more.": "Tunaagiza mitambo wenyewe kutoka nje na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji: matrekta, power tiller, loader na mingineyo.",
+    "Rent a machine for one season or one project, or buy your own: we import machines and can source any machine your company needs.": "Kodisha mtambo kwa msimu mmoja au mradi mmoja, au nunua wako mwenyewe: tunaagiza mitambo kutoka nje na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji.",
+    "Yes. We import machines ourselves, and we can source any machine your company needs, such as tractors, power tillers, loaders and more.": "Ndiyo. Tunaagiza mitambo wenyewe kutoka nje, na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji, kama matrekta, power tiller, loader na mingineyo."
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
