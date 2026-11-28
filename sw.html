@@ -30,6 +30,7 @@
  "logo": "https://gwamholdingstz.com/images/sewing/gwam-tailoring-logo.png",
  "description": "Sewing machines and tailoring supplies, farm services, GPS surveying and engineering, and machinery rentals with operator.",
  "telephone": "+255679801826",
+ "paymentAccepted": "M-Pesa, Mixx by Yas, Airtel Money, bank transfer, debit and credit cards",
  "email": "gwamtanzania@gmail.com",
  "address": {
   "@type": "PostalAddress",
@@ -136,7 +137,6 @@
   @media (prefers-reduced-motion: reduce) { .drawer { transition: none; } }
 
   .logo { font-weight: 800; font-size: 1.4rem; letter-spacing: .04em; text-decoration: none; }
-  .logo span { color: var(--gold); }
   .logo .tagline { display: block; font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); line-height: 1; margin-top: 2px; }
   .logo { line-height: 1.1; }
   .nav-links { display: flex; gap: 20px; }
@@ -226,6 +226,8 @@
     margin-top: 20px; padding: 14px 16px; border-left: 4px solid var(--gold);
     background: #fdf3dc; border-radius: 8px; color: var(--ink); font-size: .95rem; max-width: 760px;
   }
+  .pay-line { margin: 20px 0 0; color: rgba(255,255,255,.85); }
+  .pay-line strong { color: var(--gold); }
   .social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
   .social a {
     display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px;
@@ -394,7 +396,7 @@
       <button class="menu-btn" id="menu-btn" type="button" aria-label="Fungua menyu" aria-controls="drawer" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
-      <a class="logo" href="#top">GWAM<span>.</span><small class="tagline">Ubora wa hali ya juu</small></a>
+      <a class="logo" href="#top">GWAM<small class="tagline">Ubora wa hali ya juu</small></a>
     </div>
     <nav class="nav-links">
       <a href="#sewing">Vifaa vya Ushonaji</a>
@@ -412,7 +414,7 @@
 <div class="drawer-overlay" id="drawer-overlay" hidden></div>
 <aside class="drawer" id="drawer" aria-label="Menyu" aria-hidden="true">
   <div class="drawer-head">
-    <span class="logo">GWAM<span>.</span><small class="tagline">Ubora wa hali ya juu</small></span>
+    <span class="logo">GWAM<small class="tagline">Ubora wa hali ya juu</small></span>
     <button class="drawer-close" id="drawer-close" type="button" aria-label="Funga menyu">&times;</button>
   </div>
   <nav class="drawer-links">
@@ -687,6 +689,7 @@
       <div class="contact-item"><small>Mahali</small><strong data-field="location"></strong></div>
       <div class="contact-item"><small>Saa za kazi</small><strong>Jumatatu &ndash; Jumamosi<br>Saa 2:00 asubuhi &ndash; Saa 12:00 jioni</strong></div>
     </div>
+    <p class="pay-line"><strong>Tunapokea:</strong> M-Pesa &middot; Mixx by Yas &middot; Airtel Money &middot; Uhamisho wa benki &middot; Kadi za benki (kwa kutelezesha au kugusa kwenye mashine yetu ya POS)</p>
     <div class="social">
       <a href="https://www.instagram.com/gwam_tailoring/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Ushonaji</a>
       <a href="https://www.instagram.com/gwam_farmservice/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Huduma za kilimo</a>
@@ -787,6 +790,19 @@
         <p>Tunauza cherehani za viwandani na za nyumbani za aina nyingi, zikiwemo JUKE na Kingafire.</p>
         <p>Pia tunauza nyuzi, zipu, sindano, lesi, vifungo, interlining na pedi za mabega za chapa yetu ya GWAM.</p>
         <p><a href="#sewing">Tazama vifaa vyetu vya ushonaji</a></p>
+      </div>
+    </div>
+    <div data-topic="payment" data-chip data-weight="2" data-keys="pay,mpesa,m pesa,mixx,yas,tigo,airtel,bank,card,visa,mastercard,pos,cash,lipa,malipo,kulipa,benki,kadi,pesa">
+      <span data-q>Nitalipaje?</span>
+      <div data-a>
+        <p>Tunapokea:</p>
+        <ul>
+          <li>M-Pesa</li>
+          <li>Mixx by Yas</li>
+          <li>Airtel Money</li>
+          <li>Uhamisho wa benki</li>
+          <li>Kadi za benki: telezesha au gusa kwenye mashine yetu ya POS</li>
+        </ul>
       </div>
     </div>
     <div data-topic="contact" data-chip data-keys="phone,call,number,contact,whatsapp,email,simu,namba,piga,mawasiliano,barua">

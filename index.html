@@ -29,6 +29,7 @@
  "logo": "https://gwamholdingstz.com/images/sewing/gwam-tailoring-logo.png",
  "description": "Sewing machines and tailoring supplies, farm services, GPS surveying and engineering, and machinery rentals with operator.",
  "telephone": "+255679801826",
+ "paymentAccepted": "M-Pesa, Mixx by Yas, Airtel Money, bank transfer, debit and credit cards",
  "email": "gwamtanzania@gmail.com",
  "address": {
   "@type": "PostalAddress",
@@ -135,7 +136,6 @@
   @media (prefers-reduced-motion: reduce) { .drawer { transition: none; } }
 
   .logo { font-weight: 800; font-size: 1.4rem; letter-spacing: .04em; text-decoration: none; }
-  .logo span { color: var(--gold); }
   .logo .tagline { display: block; font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); line-height: 1; margin-top: 2px; }
   .logo { line-height: 1.1; }
   .nav-links { display: flex; gap: 20px; }
@@ -225,6 +225,8 @@
     margin-top: 20px; padding: 14px 16px; border-left: 4px solid var(--gold);
     background: #fdf3dc; border-radius: 8px; color: var(--ink); font-size: .95rem; max-width: 760px;
   }
+  .pay-line { margin: 20px 0 0; color: rgba(255,255,255,.85); }
+  .pay-line strong { color: var(--gold); }
   .social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
   .social a {
     display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px;
@@ -393,7 +395,7 @@
       <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
-      <a class="logo" href="#top">GWAM<span>.</span><small class="tagline">Excellent quality</small></a>
+      <a class="logo" href="#top">GWAM<small class="tagline">Excellent quality</small></a>
     </div>
     <nav class="nav-links">
       <a href="#sewing">Sewing Supplies</a>
@@ -411,7 +413,7 @@
 <div class="drawer-overlay" id="drawer-overlay" hidden></div>
 <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
   <div class="drawer-head">
-    <span class="logo">GWAM<span>.</span><small class="tagline">Excellent quality</small></span>
+    <span class="logo">GWAM<small class="tagline">Excellent quality</small></span>
     <button class="drawer-close" id="drawer-close" type="button" aria-label="Close menu">&times;</button>
   </div>
   <nav class="drawer-links">
@@ -686,6 +688,7 @@
       <div class="contact-item"><small>Location</small><strong data-field="location"></strong></div>
       <div class="contact-item"><small>Working hours</small><strong>Monday &ndash; Saturday<br>8:00 am &ndash; 6:00 pm</strong></div>
     </div>
+    <p class="pay-line"><strong>We accept:</strong> M-Pesa &middot; Mixx by Yas &middot; Airtel Money &middot; Bank transfer &middot; Bank cards (swipe or tap on our POS machine)</p>
     <div class="social">
       <a href="https://www.instagram.com/gwam_tailoring/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Sewing &amp; tailoring</a>
       <a href="https://www.instagram.com/gwam_farmservice/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Farm services</a>
@@ -786,6 +789,19 @@
         <p>We sell industrial and domestic sewing machines from many brands, including JUKE and Kingafire.</p>
         <p>We also sell threads, zippers, needles, lace, buttons, interlining and our own GWAM shoulder pads.</p>
         <p><a href="#sewing">See our sewing supplies</a></p>
+      </div>
+    </div>
+    <div data-topic="payment" data-chip data-weight="2" data-keys="pay,mpesa,m pesa,mixx,yas,tigo,airtel,bank,card,visa,mastercard,pos,cash,lipa,malipo,kulipa,benki,kadi,pesa">
+      <span data-q>How can I pay?</span>
+      <div data-a>
+        <p>We accept:</p>
+        <ul>
+          <li>M-Pesa</li>
+          <li>Mixx by Yas</li>
+          <li>Airtel Money</li>
+          <li>Bank transfer</li>
+          <li>Bank cards: swipe or tap on our POS machine</li>
+        </ul>
       </div>
     </div>
     <div data-topic="contact" data-chip data-keys="phone,call,number,contact,whatsapp,email,simu,namba,piga,mawasiliano,barua">
