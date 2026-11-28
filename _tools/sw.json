@@ -344,7 +344,13 @@
     "We also make GWAM tailor's chalk for marking fabric.": "Pia tunatengeneza chaki ya fundi ya GWAM kwa kuchora alama kwenye kitambaa.",
     "We import machines ourselves and can source any machine your company needs: tractors, power tillers, loaders and more.": "Tunaagiza mitambo wenyewe kutoka nje na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji: matrekta, power tiller, loader na mingineyo.",
     "Rent a machine for one season or one project, or buy your own: we import machines and can source any machine your company needs.": "Kodisha mtambo kwa msimu mmoja au mradi mmoja, au nunua wako mwenyewe: tunaagiza mitambo kutoka nje na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji.",
-    "Yes. We import machines ourselves, and we can source any machine your company needs, such as tractors, power tillers, loaders and more.": "Ndiyo. Tunaagiza mitambo wenyewe kutoka nje, na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji, kama matrekta, power tiller, loader na mingineyo."
+    "Yes. We import machines ourselves, and we can source any machine your company needs, such as tractors, power tillers, loaders and more.": "Ndiyo. Tunaagiza mitambo wenyewe kutoka nje, na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji, kama matrekta, power tiller, loader na mingineyo.",
+    "Licensed fertilizer supplier": "Msambazaji wa mbolea mwenye leseni",
+    "Certified surveyors": "Wapimaji waliothibitishwa",
+    "Machines imported directly": "Mitambo tunaiagiza wenyewe",
+    "Operators provided": "Tunatoa waendeshaji",
+    "6-month warranty on sewing machines": "Dhamana ya miezi 6 kwa cherehani",
+    "Serving all of Tanzania": "Tunahudumia Tanzania nzima"
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -417,7 +423,8 @@
     "Walking tractor (power tiller) with a rotary tiller": "Trekta la mkono (power tiller) lenye rotari",
     "CHCNAV GNSS base station set up on a tripod, overlooking a construction area": "Kituo cha GNSS cha CHCNAV juu ya tripodi, kikitazama eneo la ujenzi",
     "Box of coloured GWAM chalk": "Boksi la chaki za rangi za GWAM",
-    "Hello GWAM, our school would like to order chalk.": "Habari GWAM, shule yetu ingependa kuagiza chaki."
+    "Hello GWAM, our school would like to order chalk.": "Habari GWAM, shule yetu ingependa kuagiza chaki.",
+    "Why choose GWAM": "Kwa nini uchague GWAM"
   },
   "raw": [
     [

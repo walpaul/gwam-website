@@ -157,44 +157,36 @@
   .btn-small { padding: 8px 14px; font-size: .9rem; }
 
   /* Hero */
-  .hero {
-    background:
-      radial-gradient(circle at 85% 20%, rgba(195,147,71,.22), transparent 45%),
-      linear-gradient(135deg, var(--brown-dark), var(--brown));
-    color: #fff; padding: 72px 0 80px;
+  .hero { position: relative; overflow: hidden; background: var(--brown-dark); color: #fff; }
+  .mosaic {
+    position: absolute; inset: 0; display: grid; gap: 3px;
+    grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr);
   }
-  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin: 0 0 16px; }
+  .mosaic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(90deg, rgba(26,14,6,.96) 0%, rgba(40,22,11,.86) 42%, rgba(46,26,14,.5) 100%);
+  }
+  .hero-text { position: relative; z-index: 2; padding-top: 110px; padding-bottom: 96px; }
+  .hero h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.12; margin: 0 0 18px; max-width: 760px; }
   .hero h1 em { font-style: normal; color: var(--gold); }
-  .hero p { font-size: 1.15rem; max-width: 640px; opacity: .92; margin: 0 0 28px; }
+  .hero p { font-size: 1.15rem; max-width: 600px; opacity: .92; margin: 0 0 30px; }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-  .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 44px; align-items: center; }
-  .hero-text p { max-width: 560px; }
-  @media (max-width: 900px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 24px; }
-    .hero-show { order: -1; }
-    .hero { padding-top: 24px; }
+  .trust { position: relative; z-index: 2; background: rgba(18,10,4,.88); border-top: 2px solid var(--gold); }
+  .trust ul { list-style: none; margin: 0 auto; padding: 18px 16px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+  .trust li { display: flex; align-items: center; gap: 9px; font-weight: 600; font-size: .9rem; line-height: 1.3; }
+  .trust svg { flex: 0 0 auto; width: 22px; height: 22px; color: var(--gold); }
+  @media (max-width: 1000px) { .trust ul { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 640px) {
+    .mosaic { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(3, 1fr); }
+    .hero::before { background: linear-gradient(180deg, rgba(26,14,6,.62) 0%, rgba(40,22,11,.78) 55%, rgba(26,14,6,.92) 100%); }
+    .hero-text { padding-top: 56px; padding-bottom: 48px; }
+    .trust ul { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .trust li { font-size: .85rem; }
   }
-  .hero-show {
-    position: relative; aspect-ratio: 4 / 3; border-radius: 18px; overflow: hidden;
-    background: #1a0f08; box-shadow: 0 18px 44px rgba(0,0,0,.35); border: 3px solid rgba(195,147,71,.55);
-  }
-  .slide { position: absolute; inset: 0; display: block; opacity: 0; transition: opacity .9s ease; }
-  .slide.active { opacity: 1; z-index: 1; }
-  .slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .slide-tag {
-    position: absolute; left: 14px; bottom: 46px; padding: 7px 13px; border-radius: 999px;
-    background: rgba(46,26,14,.88); border: 1px solid var(--gold); color: #fff; font-weight: 700; font-size: .92rem;
-  }
-  .slide:hover .slide-tag, .slide:focus-visible .slide-tag { background: var(--gold); color: var(--brown-dark); }
-  .slide-dots { position: absolute; left: 0; right: 0; bottom: 8px; z-index: 2; display: flex; justify-content: center; gap: 2px; }
-  .slide-dots button { width: 30px; height: 30px; padding: 0; border: none; background: none; cursor: pointer; display: grid; place-items: center; }
-  .slide-dots button::after { content: ""; width: 10px; height: 10px; border-radius: 999px; background: rgba(255,255,255,.6); transition: width .3s; }
-  .slide-dots button.on::after { width: 24px; background: var(--gold); }
-  .slide-dots button:focus-visible { outline: 2px solid #fff; border-radius: 8px; }
-  @media (prefers-reduced-motion: reduce) { .slide { transition: none; } }
 
   /* Division cards */
-  .divisions { margin-top: -44px; }
+  .divisions { margin-top: 36px; }
   .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
   .card {
     background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
@@ -532,27 +524,31 @@
 
 <main id="top">
   <section class="hero" data-views="home">
-    <div class="wrap hero-grid">
-      <div class="hero-text">
+    <div class="mosaic" aria-hidden="true">
+      <img src="images/cover/farming.jpg" alt="">
+      <img src="images/cover/rentals.jpg" alt="">
+      <img src="images/cover/surveying.jpg" alt="">
+      <img src="images/cover/sewing.jpg" alt="" loading="lazy">
+      <img src="images/rentals/tractor-disc-plough.jpg" alt="" loading="lazy">
+      <img src="images/rentals/drone-operator.jpg" alt="" loading="lazy">
+    </div>
+    <div class="wrap hero-text">
       <h1>Kampuni moja.<br><em>Njia nne</em> za kukamilisha kazi yako.</h1>
       <p>Tukiwa Dar es Salaam, GWAM inauza cherehani na vifaa vya ushonaji, na tunafanya kazi popote Tanzania: kuendesha matrekta na droni za kunyunyizia, kupima udongo, kupima ardhi kwa GPS, na kukodisha mitambo na vifaa.</p>
       <div class="hero-actions">
         <a class="btn btn-gold" data-wa href="#contact">Ongea nasi WhatsApp</a>
         <a class="btn btn-outline" href="#companies">Tazama kampuni zetu</a>
       </div>
-      </div>
-      <div class="hero-show" id="hero-show">
-        <a class="slide active" href="#sewing"><img src="images/cover/sewing.jpg" alt="Cherehani ya viwandani ya JUKE na mashine ya overlock" width="1200" height="900"><span class="slide-tag">Vifaa vya Ushonaji na Cherehani</span></a>
-        <a class="slide" href="#farming" aria-hidden="true" tabindex="-1"><img src="images/cover/farming.jpg" alt="Mavuno ya mpunga: mashine ya kuvunia na timu ya GWAM shambani" loading="lazy" width="1200" height="900"><span class="slide-tag">Huduma za Kilimo</span></a>
-        <a class="slide" href="#surveying" aria-hidden="true" tabindex="-1"><img src="images/cover/surveying.jpg" alt="Mpimaji wa GWAM akichukua kipimo cha GNSS kwenye eneo la ujenzi" loading="lazy" width="1200" height="900"><span class="slide-tag">Upimaji Ardhi na Uhandisi</span></a>
-        <a class="slide" href="#rentals" aria-hidden="true" tabindex="-1"><img src="images/cover/rentals.jpg" alt="Wheel loader ikisafisha ardhi" loading="lazy" width="1200" height="900"><span class="slide-tag">Ukodishaji wa Mitambo na Vifaa</span></a>
-        <div class="slide-dots" role="group" aria-label="Kampuni zetu">
-          <button type="button" aria-label="Vifaa vya Ushonaji na Cherehani" class="on" aria-current="true"></button>
-          <button type="button" aria-label="Huduma za Kilimo"></button>
-          <button type="button" aria-label="Upimaji Ardhi na Uhandisi"></button>
-          <button type="button" aria-label="Ukodishaji wa Mitambo na Vifaa"></button>
-        </div>
-      </div>
+    </div>
+    <div class="trust">
+      <ul class="wrap" aria-label="Kwa nini uchague GWAM">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Msambazaji wa mbolea mwenye leseni</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Wapimaji waliothibitishwa</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Mitambo tunaiagiza wenyewe</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Tunatoa waendeshaji</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Dhamana ya miezi 6 kwa cherehani</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Tunahudumia Tanzania nzima</li>
+      </ul>
     </div>
   </section>
 
@@ -1258,31 +1254,6 @@
     const url = "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(lines.join("\n"));
     window.open(url, "_blank", "noopener");
   });
-
-  // Cover slideshow: one photo per company
-  (() => {
-    const show = document.getElementById("hero-show");
-    const slides = [...show.querySelectorAll(".slide")], dots = [...show.querySelectorAll(".slide-dots button")];
-    let i = 0, timer = null, paused = false;
-    const go = n => {
-      i = (n + slides.length) % slides.length;
-      slides.forEach((s, k) => {
-        const on = k === i;
-        s.classList.toggle("active", on);
-        if (on) { s.removeAttribute("aria-hidden"); s.removeAttribute("tabindex"); }
-        else { s.setAttribute("aria-hidden", "true"); s.setAttribute("tabindex", "-1"); }
-      });
-      dots.forEach((d, k) => { d.classList.toggle("on", k === i); if (k === i) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current"); });
-    };
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const start = () => { if (!reduce && !timer) timer = setInterval(() => { if (!paused && !document.hidden) go(i + 1); }, 5000); };
-    dots.forEach((d, k) => d.addEventListener("click", () => { go(k); clearInterval(timer); timer = null; start(); }));
-    show.addEventListener("mouseenter", () => { paused = true; });
-    show.addEventListener("mouseleave", () => { paused = false; });
-    show.addEventListener("focusin", () => { paused = true; });
-    show.addEventListener("focusout", () => { paused = false; });
-    start();
-  })();
 
   // Quick-answer helper (no AI: fixed answers, then WhatsApp)
   (() => {
