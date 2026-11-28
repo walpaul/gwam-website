@@ -19,10 +19,6 @@
     "About us": "Kuhusu sisi",
     "How it works": "Jinsi tunavyofanya kazi",
     "Chat on WhatsApp": "Ongea nasi WhatsApp",
-    "One company.": "Kampuni moja.",
-    "Four ways": "Njia nne",
-    "to get your work done.": "za kukamilisha kazi yako.",
-    "Based in Dar es Salaam, GWAM supplies sewing machines and tailoring accessories, and works anywhere in Tanzania: running tractors and spray drones, testing soil, surveying land with GPS, and renting out machinery and equipment.": "Tukiwa Dar es Salaam, GWAM inauza cherehani na vifaa vya ushonaji, na tunafanya kazi popote Tanzania: kuendesha matrekta na droni za kunyunyizia, kupima udongo, kupima ardhi kwa GPS, na kukodisha mitambo na vifaa.",
     "See our services": "Tazama huduma zetu",
     "Sewing machines, threads, zippers, needles and everything a tailor needs.": "Cherehani, nyuzi, zipu, sindano na kila kitu fundi cherehani anachohitaji.",
     "View details &rarr;": "Angalia zaidi &rarr;",
@@ -350,7 +346,11 @@
     "Machines imported directly": "Mitambo tunaiagiza wenyewe",
     "Operators provided": "Tunatoa waendeshaji",
     "6-month warranty on sewing machines": "Dhamana ya miezi 6 kwa cherehani",
-    "Serving all of Tanzania": "Tunahudumia Tanzania nzima"
+    "Serving all of Tanzania": "Tunahudumia Tanzania nzima",
+    "We supply it. We farm it.": "Tunasambaza. Tunalima.",
+    "We survey it.": "Tunapima.",
+    "We move it.": "Tunahamisha.",
+    "Sewing supplies and school chalk, farm services, GPS surveying, and machinery for hire or purchase, all from one trusted company based in Dar es Salaam and working across Tanzania.": "Vifaa vya ushonaji na chaki za shule, huduma za kilimo, upimaji ardhi kwa GPS, na mitambo ya kukodisha au kununua, vyote kutoka kampuni moja inayoaminika, iliyoko Dar es Salaam na inayofanya kazi kote Tanzania."
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
