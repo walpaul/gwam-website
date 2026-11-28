@@ -315,6 +315,36 @@
   .help-form button { border: none; border-radius: 50%; width: 42px; height: 42px; background: var(--brown); color: #fff; cursor: pointer; display: grid; place-items: center; }
   .help-form button svg { width: 18px; height: 18px; }
   .faq-data { display: none; }
+  .help-avatar {
+    position: relative; flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%;
+    display: grid; place-items: center; background: var(--gold); color: var(--brown-dark); font-weight: 800;
+  }
+  .help-avatar .dot {
+    position: absolute; right: -1px; bottom: -1px; width: 12px; height: 12px; border-radius: 50%;
+    background: #9a9a9a; border: 2px solid var(--brown-dark);
+  }
+  .help-avatar .dot.on { background: #25d366; }
+  .help-head small { display: block; font-size: .8rem; line-height: 1.3; }
+  .msg.typing { display: inline-flex; gap: 4px; padding: 14px 16px; }
+  .msg.typing span { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); opacity: .4; animation: blink 1.2s infinite; }
+  .msg.typing span:nth-child(2) { animation-delay: .2s; } .msg.typing span:nth-child(3) { animation-delay: .4s; }
+  @keyframes blink { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
+  .next { align-self: flex-start; display: flex; flex-wrap: wrap; gap: 6px; max-width: 92%; }
+  .next small { width: 100%; color: var(--muted); font-size: .8rem; }
+  .next button {
+    padding: 6px 11px; border-radius: 999px; border: 1px solid var(--gold); background: #fff;
+    font: inherit; font-size: .85rem; cursor: pointer; color: var(--ink);
+  }
+  .next button:hover, .next button:focus-visible { background: #f3e4c8; outline: none; }
+  .help-teaser {
+    position: fixed; right: 16px; bottom: 140px; z-index: 30; width: min(270px, calc(100vw - 32px));
+    background: #fff; color: var(--ink); border-radius: 14px; border-bottom-right-radius: 4px;
+    box-shadow: 0 8px 26px rgba(0,0,0,.22); animation: pop .3s ease;
+  }
+  .teaser-body { display: block; width: 100%; text-align: left; background: none; border: none; font: inherit; color: inherit; padding: 14px 34px 14px 16px; cursor: pointer; line-height: 1.45; font-size: .93rem; }
+  .teaser-close { position: absolute; top: 4px; right: 4px; width: 28px; height: 28px; border: none; background: none; font-size: 1.2rem; cursor: pointer; color: var(--muted); border-radius: 8px; }
+  @keyframes pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .help-teaser, .msg.typing span { animation: none; } }
 
   /* Section with logo */
   .section-head { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
@@ -795,6 +825,11 @@
   <button class="v-next" type="button" aria-label="Picha inayofuata">&#8250;</button>
 </div>
 
+<div class="help-teaser" id="help-teaser" hidden>
+  <button class="teaser-close" id="teaser-close" type="button" aria-label="Funga">&times;</button>
+  <button class="teaser-body" id="teaser-body" type="button"><strong>Habari!</strong> <span>Una swali kuhusu bidhaa au huduma zetu? Uliza hapa.</span></button>
+</div>
+
 <button class="help-launch" id="help-launch" type="button" aria-controls="help-panel" aria-expanded="false">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5"/><path d="M12 16h.01"/></svg>
   <span>Uliza swali</span>
@@ -802,7 +837,8 @@
 
 <section class="help-panel" id="help-panel" role="dialog" aria-modal="false" aria-labelledby="help-title">
   <div class="help-head">
-    <div><strong id="help-title">Msaada wa GWAM</strong><small>Majibu ya haraka, au ongea nasi WhatsApp</small></div>
+    <span class="help-avatar" aria-hidden="true">G<i class="dot" id="help-dot"></i></span>
+    <div><strong id="help-title">Msaidizi wa GWAM</strong><small id="help-status"></small></div>
     <button class="help-close" id="help-close" type="button" aria-label="Funga msaada">&times;</button>
   </div>
   <div class="help-log" id="help-log" aria-live="polite"></div>
@@ -817,8 +853,11 @@
     <div data-fallback><p>Sina jibu la haraka kwa hilo. Tuma swali lako kwa timu yetu WhatsApp nasi tutakujibu.</p></div>
     <span data-fallback-btn>Tuma swali langu WhatsApp</span>
     <span data-more-btn>Ongea nasi WhatsApp</span>
+    <span data-status-open>Majibu ya papo hapo · timu yetu iko WhatsApp sasa</span>
+    <span data-status-closed>Majibu ya papo hapo · timu yetu hujibu Jumatatu–Jumamosi, saa 2 asubuhi–saa 12 jioni</span>
+    <span data-next-label>Unaweza pia kuuliza:</span>
 
-    <div data-topic="services" data-chip data-keys="service,offer,sell,business,what do you,huduma,biashara,mnauza,mnafanya,mnatoa">
+    <div data-topic="services" data-next="price,delivery,payment" data-chip data-keys="service,offer,sell,business,what do you,huduma,biashara,mnauza,mnafanya,mnatoa">
       <span data-q>Mnatoa huduma gani?</span>
       <div data-a>
         <p>GWAM ina biashara nne:</p>
@@ -831,7 +870,7 @@
         <p>Gusa mojawapo kuona maelezo.</p>
       </div>
     </div>
-    <div data-topic="delivery" data-chip data-keys="deliver,transport,ship,courier,agent,upcountry,usafirish,kusafirisha,mnasafirisha,mzigo,kuleta,mnaleta,wakala,mikoani">
+    <div data-topic="delivery" data-next="payment,where,price" data-chip data-keys="deliver,transport,ship,courier,agent,upcountry,usafirish,kusafirisha,mnasafirisha,mzigo,kuleta,mnaleta,wakala,mikoani">
       <span data-q>Mnasafirisha mizigo?</span>
       <div data-a>
         <p>Ndiyo, tunaleta mzigo ndani ya Dar es Salaam.</p>
@@ -839,18 +878,18 @@
         <p>Kama uko nje ya Dar es Salaam, unaweza kulipa kwa M-Pesa, Mixx by Yas, Airtel Money au uhamisho wa benki. Malipo kwa kadi ni dukani kwetu tu.</p>
       </div>
     </div>
-    <div data-topic="where" data-chip data-keys="where,location,located,address,office,region,area,wapi,mahali,ofisi,mkoa,eneo">
+    <div data-topic="where" data-next="delivery,hours,contact" data-chip data-keys="where,location,located,address,office,region,area,wapi,mahali,ofisi,mkoa,eneo">
       <span data-q>Mnafanya kazi wapi?</span>
       <div data-a>
         <p>Tuko Dar es Salaam.</p>
         <p>Huduma zetu za kilimo, upimaji na ukodishaji wa mitambo zinapatikana popote Tanzania.</p>
       </div>
     </div>
-    <div data-topic="hours" data-chip data-keys="hour,open,close,time,sunday,saturday,weekend,saa,muda,wazi,mnafungua,jumapili,jumamosi">
+    <div data-topic="hours" data-next="contact,where,delivery" data-chip data-keys="hour,open,close,time,sunday,saturday,weekend,saa,muda,wazi,mnafungua,jumapili,jumamosi">
       <span data-q>Mnafungua saa ngapi?</span>
       <div data-a><p>Tuko wazi Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni.</p></div>
     </div>
-    <div data-topic="price" data-chip data-weight="3" data-keys="price,cost,how much,quote,charge,rate,bei,gharama,shilingi,tsh,kiasi,ngapi">
+    <div data-topic="price" data-next="payment,delivery,contact" data-chip data-weight="3" data-keys="price,cost,how much,quote,charge,rate,bei,gharama,shilingi,tsh,kiasi,ngapi">
       <span data-q>Nitapataje bei?</span>
       <div data-a>
         <p>Bei zetu zinategemea bidhaa, mtambo na kazi, hivyo kila mteja hupewa bei yake.</p>
@@ -858,7 +897,7 @@
         <p><a href="#quote">Fungua fomu ya bei</a></p>
       </div>
     </div>
-    <div data-topic="rentals" data-chip data-keys="operator,rent,hire,driver,loader,harvester,gnss,kodi,kukodisha,kodisha,mwendeshaji,dereva">
+    <div data-topic="rentals" data-next="price,where,farm" data-chip data-keys="operator,rent,hire,driver,loader,harvester,gnss,kodi,kukodisha,kodisha,mwendeshaji,dereva">
       <span data-q>Mitambo inakuja na mwendeshaji?</span>
       <div data-a>
         <p>Ndiyo. Kila mtambo unakodishwa pamoja na mwendeshaji wetu, na gharama za mwendeshaji hulipwa na mteja.</p>
@@ -866,7 +905,7 @@
         <p><a href="#rentals">Tazama ukodishaji wetu</a></p>
       </div>
     </div>
-    <div data-topic="sewing" data-chip data-keys="sewing,juke,juki,kingafire,thread,zip,needle,button,lace,tailor,shoulder,interlining,cherehani,nyuzi,zipu,sindano,vifungo,lesi,fundi,ushonaji">
+    <div data-topic="sewing" data-next="price,delivery,payment" data-chip data-keys="sewing,juke,juki,kingafire,thread,zip,needle,button,lace,tailor,shoulder,interlining,cherehani,nyuzi,zipu,sindano,vifungo,lesi,fundi,ushonaji">
       <span data-q>Mnauza cherehani gani?</span>
       <div data-a>
         <p>Tunauza cherehani za viwandani na za nyumbani za aina nyingi, zikiwemo JUKE na Kingafire.</p>
@@ -874,7 +913,7 @@
         <p><a href="#sewing">Tazama vifaa vyetu vya ushonaji</a></p>
       </div>
     </div>
-    <div data-topic="payment" data-chip data-weight="2" data-keys="pay,mpesa,m pesa,mixx,yas,tigo,airtel,bank,card,visa,mastercard,pos,cash,lipa,malipo,kulipa,benki,kadi,pesa">
+    <div data-topic="payment" data-next="delivery,price,contact" data-chip data-weight="2" data-keys="pay,mpesa,m pesa,mixx,yas,tigo,airtel,bank,card,visa,mastercard,pos,cash,lipa,malipo,kulipa,benki,kadi,pesa">
       <span data-q>Nitalipaje?</span>
       <div data-a>
         <p>Tunapokea:</p>
@@ -888,7 +927,7 @@
         <p>Malipo kwa kadi ni dukani kwetu tu. Kama uko nje ya Dar es Salaam, lipa kwa pesa ya simu au uhamisho wa benki.</p>
       </div>
     </div>
-    <div data-topic="contact" data-chip data-keys="phone,call,number,contact,whatsapp,email,simu,namba,piga,mawasiliano,barua">
+    <div data-topic="contact" data-next="hours,where,price" data-chip data-keys="phone,call,number,contact,whatsapp,email,simu,namba,piga,mawasiliano,barua">
       <span data-q>Nitawasilianaje nanyi?</span>
       <div data-a>
         <ul>
@@ -899,14 +938,14 @@
         </ul>
       </div>
     </div>
-    <div data-topic="farm" data-keys="farm,spray,plant,harvest,soil,moisture,rice,paddy,tractor,drone,fertili,shamba,kilimo,nyunyiz,kupanda,mpunga,kuvuna,mavuno,udongo,unyevu,trekta,droni,mbolea">
+    <div data-topic="farm" data-next="price,rentals,where" data-keys="farm,spray,plant,harvest,soil,moisture,rice,paddy,tractor,drone,fertili,shamba,kilimo,nyunyiz,kupanda,mpunga,kuvuna,mavuno,udongo,unyevu,trekta,droni,mbolea">
       <span data-q>Huduma za kilimo</span>
       <div data-a>
         <p>Tunatoa huduma za trekta, kupanda mpunga, kuvuna, kunyunyizia kwa droni, kupima udongo na kupima unyevu wa nafaka, popote Tanzania.</p>
         <p><a href="#farming">Tazama huduma zetu za kilimo</a></p>
       </div>
     </div>
-    <div data-topic="survey" data-keys="survey,gps,topograph,land,plot,engineer,environment,eia,upimaji,kupima ardhi,ardhi,kiwanja,viwanja,uhandisi,mazingira">
+    <div data-topic="survey" data-next="price,where,contact" data-keys="survey,gps,topograph,land,plot,engineer,environment,eia,upimaji,kupima ardhi,ardhi,kiwanja,viwanja,uhandisi,mazingira">
       <span data-q>Upimaji</span>
       <div data-a>
         <p>Tunafanya upimaji ardhi kwa GPS, upimaji wa topografia, uhandisi na tathmini ya athari kwa mazingira, popote Tanzania.</p>
@@ -975,7 +1014,8 @@
       el: t, chip: t.hasAttribute("data-chip"),
       q: t.querySelector("[data-q]").textContent.trim(),
       keys: t.dataset.keys.split(",").map(k => k.trim()).filter(Boolean),
-      weight: Number(t.dataset.weight || 1)
+      weight: Number(t.dataset.weight || 1),
+      next: (t.dataset.next || "").split(",").filter(Boolean)
     }));
     const waUrl = text => "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(text);
     const waLink = (label, text) => {
@@ -991,11 +1031,38 @@
       return m;
     };
     const clone = sel => data.querySelector(sel).cloneNode(true);
-    const answer = (t, asked) => {
+    const byId = Object.fromEntries(topics.map(t => [t.el.dataset.topic, t]));
+    // Short "typing" pause so answers feel like a conversation
+    const typing = done => {
+      const m = document.createElement("div");
+      m.className = "msg bot typing"; m.setAttribute("aria-label", "…");
+      m.innerHTML = "<span></span><span></span><span></span>";
+      log.appendChild(m); log.scrollTop = log.scrollHeight;
+      const wait = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650 + Math.random() * 450;
+      setTimeout(() => { m.remove(); done(); }, wait);
+    };
+    const suggest = t => {
+      const list = t.next.map(id => byId[id]).filter(Boolean);
+      if (!list.length) return;
+      const box = document.createElement("div");
+      box.className = "next";
+      const label = document.createElement("small");
+      label.textContent = data.querySelector("[data-next-label]").textContent;
+      box.appendChild(label);
+      list.forEach(n => {
+        const b = document.createElement("button");
+        b.type = "button"; b.textContent = n.q;
+        b.addEventListener("click", () => { box.remove(); ask(n); });
+        box.appendChild(b);
+      });
+      log.appendChild(box); log.scrollTop = log.scrollHeight;
+    };
+    const answer = (t, asked) => typing(() => {
       const a = t.el.querySelector("[data-a]").cloneNode(true);
       a.appendChild(waLink(data.querySelector("[data-more-btn]").textContent, "Habari GWAM, " + (asked || t.q)));
       say("bot", a);
-    };
+      suggest(t);
+    });
     const ask = t => { say("you", t.q); answer(t); };
     const match = text => {
       const s = " " + text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ") + " ";
@@ -1020,19 +1087,42 @@
       say("you", text);
       const t = match(text);
       if (t) { answer(t, text); return; }
-      const f = clone("[data-fallback]");
-      f.appendChild(waLink(data.querySelector("[data-fallback-btn]").textContent, "Habari GWAM, " + text));
-      say("bot", f);
+      typing(() => {
+        const f = clone("[data-fallback]");
+        f.appendChild(waLink(data.querySelector("[data-fallback-btn]").textContent, "Habari GWAM, " + text));
+        say("bot", f);
+      });
     });
     log.addEventListener("click", e => { if (e.target.closest("a[href^='#']")) setOpen(false); });
     const setOpen = open => {
       panel.classList.toggle("open", open);
       launch.hidden = open;
+      if (open) teaser.hidden = true;
       launch.setAttribute("aria-expanded", String(open));
       if (open && !log.children.length) say("bot", clone("[data-greeting]"));
       if (open) input.focus({ preventScroll: true }); else launch.focus();
     };
-    launch.addEventListener("click", () => setOpen(true));
+    // Online status follows working hours in Tanzania (Mon-Sat, 8:00-18:00)
+    const status = () => {
+      const parts = Object.fromEntries(new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Africa/Dar_es_Salaam", weekday: "short", hour: "numeric", hourCycle: "h23"
+      }).formatToParts(new Date()).map(p => [p.type, p.value]));
+      const open = parts.weekday !== "Sun" && +parts.hour >= 8 && +parts.hour < 18;
+      document.getElementById("help-dot").classList.toggle("on", open);
+      document.getElementById("help-status").textContent = data.querySelector(open ? "[data-status-open]" : "[data-status-closed]").textContent;
+    };
+    status(); setInterval(status, 60000);
+
+    // Friendly greeting a few seconds after arriving (once per visit)
+    const teaser = document.getElementById("help-teaser");
+    const seen = () => { try { return sessionStorage.getItem("gwam-teaser") === "1"; } catch (e) { return false; } };
+    const markSeen = () => { try { sessionStorage.setItem("gwam-teaser", "1"); } catch (e) {} };
+    const hideTeaser = () => { teaser.hidden = true; markSeen(); };
+    if (!seen()) setTimeout(() => { if (!panel.classList.contains("open") && !seen()) teaser.hidden = false; }, 6000);
+    document.getElementById("teaser-close").addEventListener("click", hideTeaser);
+    document.getElementById("teaser-body").addEventListener("click", () => { hideTeaser(); setOpen(true); });
+
+    launch.addEventListener("click", () => { hideTeaser(); setOpen(true); });
     document.getElementById("help-close").addEventListener("click", () => setOpen(false));
     document.addEventListener("keydown", e => { if (e.key === "Escape" && panel.classList.contains("open")) setOpen(false); });
   })();
