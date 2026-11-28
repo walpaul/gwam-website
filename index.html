@@ -254,6 +254,52 @@
   .viewer .v-next { right: 12px; top: 50%; transform: translateY(-50%); }
   @media (max-width: 560px) { .viewer .v-prev, .viewer .v-next { top: auto; bottom: 16px; transform: none; } }
 
+  /* Quick-answer helper */
+  .help-launch {
+    position: fixed; right: 16px; bottom: 84px; z-index: 30;
+    display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px;
+    background: var(--brown-dark); color: #fff; border: 2px solid var(--gold); border-radius: 999px;
+    font: inherit; font-weight: 700; font-size: .95rem; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.25);
+  }
+  .help-launch svg { width: 20px; height: 20px; color: var(--gold); }
+  .help-launch:hover, .help-launch:focus-visible { background: var(--brown); outline: none; }
+  .help-panel {
+    position: fixed; right: 16px; bottom: 16px; z-index: 35;
+    width: min(380px, calc(100vw - 32px)); height: min(580px, calc(100vh - 32px));
+    display: none; flex-direction: column; overflow: hidden;
+    background: var(--cream); border-radius: 18px; box-shadow: 0 16px 48px rgba(0,0,0,.3);
+  }
+  .help-panel.open { display: flex; }
+  .help-head { display: flex; align-items: center; gap: 12px; padding: 14px 14px 14px 18px; background: var(--brown-dark); color: #fff; }
+  .help-head div { flex: 1; min-width: 0; }
+  .help-head strong { display: block; font-size: 1.05rem; }
+  .help-head small { color: rgba(255,255,255,.75); }
+  .help-close { background: none; border: none; color: #fff; font-size: 1.8rem; line-height: 1; width: 40px; height: 40px; border-radius: 10px; cursor: pointer; }
+  .help-close:hover, .help-close:focus-visible { background: rgba(255,255,255,.12); outline: none; }
+  .help-log { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .msg { max-width: 88%; padding: 10px 14px; border-radius: 14px; font-size: .95rem; line-height: 1.5; }
+  .msg p { margin: 0 0 8px; } .msg p:last-child { margin-bottom: 0; }
+  .msg ul { margin: 4px 0; padding-left: 18px; }
+  .msg a { color: var(--brown); font-weight: 700; }
+  .msg.bot { align-self: flex-start; background: #fff; border: 1px solid var(--line); border-bottom-left-radius: 4px; }
+  .msg.you { align-self: flex-end; background: var(--brown); color: #fff; border-bottom-right-radius: 4px; }
+  .msg .wa-link {
+    display: inline-flex; margin-top: 10px; padding: 7px 12px; border-radius: 999px;
+    background: #25d366; color: #fff; text-decoration: none; font-size: .88rem;
+  }
+  .help-chips { display: flex; gap: 8px; overflow-x: auto; padding: 10px 16px; border-top: 1px solid var(--line); background: #fff; scrollbar-width: thin; }
+  .help-chips button {
+    flex: 0 0 auto; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--gold);
+    background: var(--cream); color: var(--ink); font: inherit; font-size: .88rem; cursor: pointer; white-space: nowrap;
+  }
+  .help-chips button:hover, .help-chips button:focus-visible { background: #f3e4c8; outline: none; }
+  .help-form { display: flex; gap: 8px; padding: 10px 12px 12px; background: #fff; }
+  .help-form input { flex: 1; min-width: 0; font: inherit; padding: 10px 12px; border: 1px solid #cfcabb; border-radius: 999px; background: var(--cream); }
+  .help-form input:focus { outline: 2px solid var(--brown); border-color: var(--brown); }
+  .help-form button { border: none; border-radius: 50%; width: 42px; height: 42px; background: var(--brown); color: #fff; cursor: pointer; display: grid; place-items: center; }
+  .help-form button svg { width: 18px; height: 18px; }
+  .faq-data { display: none; }
+
   /* Section with logo */
   .section-head { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
   .brand-logo { width: 170px; height: auto; flex-shrink: 0; }
@@ -664,6 +710,112 @@
   <button class="v-next" type="button" aria-label="Next photo">&#8250;</button>
 </div>
 
+<button class="help-launch" id="help-launch" type="button" aria-controls="help-panel" aria-expanded="false">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5"/><path d="M12 16h.01"/></svg>
+  <span>Ask a question</span>
+</button>
+
+<section class="help-panel" id="help-panel" role="dialog" aria-modal="false" aria-labelledby="help-title">
+  <div class="help-head">
+    <div><strong id="help-title">GWAM Help</strong><small>Quick answers, or chat with us on WhatsApp</small></div>
+    <button class="help-close" id="help-close" type="button" aria-label="Close help">&times;</button>
+  </div>
+  <div class="help-log" id="help-log" aria-live="polite"></div>
+  <div class="help-chips" id="help-chips" role="group" aria-label="Common questions"></div>
+  <form class="help-form" id="help-form">
+    <input id="help-input" type="text" autocomplete="off" placeholder="Type your question" aria-label="Type your question">
+    <button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </form>
+
+  <div class="faq-data" id="faq-data">
+    <div data-greeting><p>Hello! Choose a question below, or type your own.</p></div>
+    <div data-fallback><p>I don't have a ready answer for that. Send your question to our team on WhatsApp and we'll reply.</p></div>
+    <span data-fallback-btn>Send my question on WhatsApp</span>
+    <span data-more-btn>Chat with us on WhatsApp</span>
+
+    <div data-topic="services" data-chip data-keys="service,offer,sell,business,what do you,huduma,biashara,mnauza,mnafanya,mnatoa">
+      <span data-q>What do you offer?</span>
+      <div data-a>
+        <p>GWAM has four businesses:</p>
+        <ul>
+          <li><a href="#sewing">Sewing &amp; Tailoring Supplies</a></li>
+          <li><a href="#farming">Farm Services</a></li>
+          <li><a href="#surveying">Surveying &amp; Engineering</a></li>
+          <li><a href="#rentals">Machinery &amp; Equipment Rentals</a></li>
+        </ul>
+        <p>Tap one to see the details.</p>
+      </div>
+    </div>
+    <div data-topic="delivery" data-chip data-keys="deliver,transport,ship,courier,agent,upcountry,usafirish,kusafirisha,mnasafirisha,mzigo,kuleta,mnaleta,wakala,mikoani">
+      <span data-q>Do you deliver?</span>
+      <div data-a>
+        <p>Yes, we deliver within Dar es Salaam.</p>
+        <p>For customers elsewhere in Tanzania or East Africa, we hand your order to your transport agent in Dar es Salaam, who sends it on to you.</p>
+      </div>
+    </div>
+    <div data-topic="where" data-chip data-keys="where,location,located,address,office,region,area,wapi,mahali,ofisi,mkoa,eneo">
+      <span data-q>Where do you work?</span>
+      <div data-a>
+        <p>We are based in Dar es Salaam.</p>
+        <p>Our farm services, surveying and machinery rentals are available anywhere in Tanzania.</p>
+      </div>
+    </div>
+    <div data-topic="hours" data-chip data-keys="hour,open,close,time,sunday,saturday,weekend,saa,muda,wazi,mnafungua,jumapili,jumamosi">
+      <span data-q>When are you open?</span>
+      <div data-a><p>We are open Monday to Saturday, 8:00 am to 6:00 pm.</p></div>
+    </div>
+    <div data-topic="price" data-chip data-weight="3" data-keys="price,cost,how much,quote,charge,rate,bei,gharama,shilingi,tsh,kiasi,ngapi">
+      <span data-q>How do I get a price?</span>
+      <div data-a>
+        <p>Our prices depend on the product, the machine and the job, so we give each customer their own price.</p>
+        <p>Send us the details on WhatsApp, or fill in our quote form.</p>
+        <p><a href="#quote">Open the quote form</a></p>
+      </div>
+    </div>
+    <div data-topic="rentals" data-chip data-keys="operator,rent,hire,driver,loader,harvester,gnss,kodi,kukodisha,kodisha,mwendeshaji,dereva">
+      <span data-q>Do rentals come with an operator?</span>
+      <div data-a>
+        <p>Yes. Every machine is rented with our operator, and the operator's cost is paid by the customer.</p>
+        <p>We rent out tractors, wheel loaders, harvesters, spray drones and GNSS survey equipment, anywhere in Tanzania.</p>
+        <p><a href="#rentals">See our rentals</a></p>
+      </div>
+    </div>
+    <div data-topic="sewing" data-chip data-keys="sewing,juke,juki,kingafire,thread,zip,needle,button,lace,tailor,shoulder,interlining,cherehani,nyuzi,zipu,sindano,vifungo,lesi,fundi,ushonaji">
+      <span data-q>Which sewing machines do you sell?</span>
+      <div data-a>
+        <p>We sell industrial and domestic sewing machines from many brands, including JUKE and Kingafire.</p>
+        <p>We also sell threads, zippers, needles, lace, buttons, interlining and our own GWAM shoulder pads.</p>
+        <p><a href="#sewing">See our sewing supplies</a></p>
+      </div>
+    </div>
+    <div data-topic="contact" data-chip data-keys="phone,call,number,contact,whatsapp,email,simu,namba,piga,mawasiliano,barua">
+      <span data-q>How can I contact you?</span>
+      <div data-a>
+        <ul>
+          <li>WhatsApp: <a href="https://wa.me/255679801826">+255 679 801 826</a></li>
+          <li>Phone: <a href="tel:+255765801826">+255 765 801 826</a>, <a href="tel:+255693779942">+255 693 779 942</a></li>
+          <li>Tailoring shop: <a href="tel:+255769819037">+255 769 819 037</a>, <a href="tel:+255677860979">+255 677 860 979</a></li>
+          <li>Email: <a href="mailto:gwamtanzania@gmail.com">gwamtanzania@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div data-topic="farm" data-keys="farm,spray,plant,harvest,soil,moisture,rice,paddy,tractor,drone,fertili,shamba,kilimo,nyunyiz,kupanda,mpunga,kuvuna,mavuno,udongo,unyevu,trekta,droni,mbolea">
+      <span data-q>Farm services</span>
+      <div data-a>
+        <p>We offer tractor work, rice paddy planting, harvesting, drone spraying, soil testing and grain moisture testing, anywhere in Tanzania.</p>
+        <p><a href="#farming">See our farm services</a></p>
+      </div>
+    </div>
+    <div data-topic="survey" data-keys="survey,gps,topograph,land,plot,engineer,environment,eia,upimaji,kupima ardhi,ardhi,kiwanja,viwanja,uhandisi,mazingira">
+      <span data-q>Surveying</span>
+      <div data-a>
+        <p>We do GPS land surveys, topographic surveys, engineering and environmental impact assessments, anywhere in Tanzania.</p>
+        <p><a href="#surveying">See our surveying services</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <a class="wa-float" data-wa href="#contact" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.3-.9 2.1.1.9.4 1.8 1 2.6 1.1 1.6 2.5 2.9 4.2 3.7.5.2.9.4 1.4.5.5.2 1.1.2 1.6.1.6-.1 1.2-.5 1.5-1 .2-.4.2-.8.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
 </a>
@@ -725,6 +877,78 @@
     const url = "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(lines.join("\n"));
     window.open(url, "_blank", "noopener");
   });
+
+  // Quick-answer helper (no AI: fixed answers, then WhatsApp)
+  (() => {
+    const launch = document.getElementById("help-launch"), panel = document.getElementById("help-panel");
+    const log = document.getElementById("help-log"), chips = document.getElementById("help-chips");
+    const form = document.getElementById("help-form"), input = document.getElementById("help-input");
+    const data = document.getElementById("faq-data");
+    const topics = [...data.querySelectorAll("[data-topic]")].map(t => ({
+      el: t, chip: t.hasAttribute("data-chip"),
+      q: t.querySelector("[data-q]").textContent.trim(),
+      keys: t.dataset.keys.split(",").map(k => k.trim()).filter(Boolean),
+      weight: Number(t.dataset.weight || 1)
+    }));
+    const waUrl = text => "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(text);
+    const waLink = (label, text) => {
+      const a = document.createElement("a");
+      a.className = "wa-link"; a.href = waUrl(text); a.target = "_blank"; a.rel = "noopener"; a.textContent = label;
+      return a;
+    };
+    const say = (who, node) => {
+      const m = document.createElement("div");
+      m.className = "msg " + who;
+      if (typeof node === "string") m.textContent = node; else m.appendChild(node);
+      log.appendChild(m); log.scrollTop = log.scrollHeight;
+      return m;
+    };
+    const clone = sel => data.querySelector(sel).cloneNode(true);
+    const answer = (t, asked) => {
+      const a = t.el.querySelector("[data-a]").cloneNode(true);
+      a.appendChild(waLink(data.querySelector("[data-more-btn]").textContent, "Hello GWAM, " + (asked || t.q)));
+      say("bot", a);
+    };
+    const ask = t => { say("you", t.q); answer(t); };
+    const match = text => {
+      const s = " " + text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ") + " ";
+      let best = null, score = 0;
+      topics.forEach(t => {
+        const n = t.keys.filter(k => s.includes(k)).length * t.weight;
+        if (n > score) { best = t; score = n; }
+      });
+      return best;
+    };
+    topics.filter(t => t.chip).forEach(t => {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = t.q;
+      b.addEventListener("click", () => ask(t));
+      chips.appendChild(b);
+    });
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = "";
+      say("you", text);
+      const t = match(text);
+      if (t) { answer(t, text); return; }
+      const f = clone("[data-fallback]");
+      f.appendChild(waLink(data.querySelector("[data-fallback-btn]").textContent, "Hello GWAM, " + text));
+      say("bot", f);
+    });
+    log.addEventListener("click", e => { if (e.target.closest("a[href^='#']")) setOpen(false); });
+    const setOpen = open => {
+      panel.classList.toggle("open", open);
+      launch.hidden = open;
+      launch.setAttribute("aria-expanded", String(open));
+      if (open && !log.children.length) say("bot", clone("[data-greeting]"));
+      if (open) input.focus({ preventScroll: true }); else launch.focus();
+    };
+    launch.addEventListener("click", () => setOpen(true));
+    document.getElementById("help-close").addEventListener("click", () => setOpen(false));
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && panel.classList.contains("open")) setOpen(false); });
+  })();
 
   // Language switch keeps the section you are looking at
   document.querySelectorAll("[data-lang-switch]").forEach(a => a.addEventListener("click", e => {

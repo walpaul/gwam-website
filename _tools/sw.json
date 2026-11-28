@@ -1,6 +1,5 @@
 {
   "_note": "Swahili translations for sw.html. Keys are the exact English text from index.html. Run: python3 _tools/build_sw.py",
-
   "text": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals in Tanzania": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo Tanzania",
     "Excellent quality": "Ubora wa hali ya juu",
@@ -31,7 +30,6 @@
     "GPS land surveys, topographic surveys, engineering and environmental impact assessments.": "Upimaji ardhi kwa GPS, upimaji wa topografia, uhandisi na tathmini ya athari kwa mazingira.",
     "Tractors, wheel loaders, harvesters, spray drones and GNSS survey equipment for hire, with operator.": "Matrekta, wheel loader, mashine za kuvunia, droni za kunyunyizia na vifaa vya upimaji vya GNSS vya kukodisha, pamoja na mwendeshaji.",
     "&larr; All services": "&larr; Huduma zote",
-
     "Everything your workshop needs, from the machine to the last needle.": "Kila kitu karakana yako inachohitaji, kuanzia cherehani hadi sindano ya mwisho.",
     "Whether you run one machine or a full tailoring workshop, we stock the machines and accessories that keep you sewing.": "Iwe una cherehani moja au karakana kamili ya ushonaji, tuna cherehani na vifaa vinavyokuwezesha kuendelea kushona.",
     "Sewing machines": "Cherehani",
@@ -69,7 +67,6 @@
     "we deliver within Dar es Salaam. For customers elsewhere in Tanzania or East Africa, we deliver your order to your transport agent in Dar es Salaam, who sends it on to you.": "tunaleta mzigo ndani ya Dar es Salaam. Kwa wateja walioko sehemu nyingine za Tanzania au Afrika Mashariki, tunafikisha oda yako kwa wakala wako wa usafirishaji hapa Dar es Salaam, naye anakutumia.",
     "Ask for prices": "Uliza bei",
     "Shop: 0769 819 037 / 0677 860 979": "Duka: 0769 819 037 / 0677 860 979",
-
     "We bring the machines and the team to your farm.": "Tunaleta mitambo na timu yetu shambani kwako.",
     "From testing the soil to harvest day, hire our tractor, planting, drone spraying and testing services when you need them.": "Kuanzia kupima udongo hadi siku ya mavuno, tumia huduma zetu za trekta, upandaji, unyunyiziaji kwa droni na upimaji pale unapozihitaji.",
     "Tractor services": "Huduma za trekta",
@@ -94,7 +91,6 @@
     "Where we work:": "Tunapofanya kazi:",
     "our farm services are available anywhere in Tanzania.": "huduma zetu za kilimo zinapatikana popote Tanzania.",
     "Book a farm service": "Agiza huduma ya kilimo",
-
     "Know your land before you build, buy or farm.": "Ijue ardhi yako kabla ya kujenga, kununua au kulima.",
     "With GPS survey equipment, we map your land accurately and support your project from survey to engineering and environmental assessment.": "Kwa vifaa vya upimaji vya GPS, tunapima ardhi yako kwa usahihi na kusaidia mradi wako kuanzia upimaji hadi uhandisi na tathmini ya mazingira.",
     "Land surveying": "Upimaji ardhi",
@@ -110,7 +106,6 @@
     "Survey kit, ready for the field": "Vifaa vya upimaji, tayari kwa kazi",
     "our surveying and engineering services are available anywhere in Tanzania.": "huduma zetu za upimaji na uhandisi zinapatikana popote Tanzania.",
     "Request a survey quote": "Omba bei ya upimaji",
-
     "Hire the machine you need, for as long as you need it.": "Kodisha mtambo unaouhitaji, kwa muda wowote unaouhitaji.",
     "Don't buy a machine for one season or one project. Rent it from GWAM.": "Usinunue mtambo kwa msimu mmoja au mradi mmoja. Kodisha kutoka GWAM.",
     "Tractors": "Matrekta",
@@ -134,7 +129,6 @@
     "our prices vary by machine and by job, so ask us for a price before you book.": "bei zetu zinategemea mtambo na kazi, hivyo tuulize bei kabla ya kuagiza.",
     "Ask about rentals": "Uliza kuhusu ukodishaji",
     "Rentals on Instagram": "Ukodishaji kwenye Instagram",
-
     "About GWAM": "Kuhusu GWAM",
     "A Tanzanian company built to solve real needs.": "Kampuni ya Kitanzania iliyoanzishwa kutatua mahitaji halisi.",
     "GWAM is based in Dar es Salaam and works across Tanzania. Our idea is simple: find out what people need, then solve it.": "GWAM iko Dar es Salaam na inafanya kazi kote Tanzania. Wazo letu ni rahisi: kujua watu wanahitaji nini, kisha kulitatua.",
@@ -148,7 +142,6 @@
     "We'll reply with the price and when we can deliver or do the job.": "Tutakujibu na bei, pamoja na lini tunaweza kuleta mzigo au kufanya kazi.",
     "We get it done": "Tunaikamilisha kazi",
     "We deliver your supplies in Dar es Salaam or to your transport agent, or our team comes to your farm or land anywhere in Tanzania.": "Tunakuletea vifaa vyako Dar es Salaam au kwa wakala wako wa usafirishaji, au timu yetu inakuja shambani au kwenye ardhi yako popote Tanzania.",
-
     "Request a quote": "Omba bei",
     "Ask for a price.": "Uliza bei.",
     "Fill in the form and press send. It opens WhatsApp with your request ready to send to us.": "Jaza fomu kisha bonyeza tuma. Itafungua WhatsApp ikiwa na ombi lako tayari kututumia.",
@@ -170,7 +163,6 @@
     "Details": "Maelezo",
     "Send on WhatsApp": "Tuma kwa WhatsApp",
     "Nothing is stored on this website. Your request goes straight to our WhatsApp.": "Hakuna kinachohifadhiwa kwenye tovuti hii. Ombi lako linakuja moja kwa moja kwenye WhatsApp yetu.",
-
     "Contact GWAM": "Wasiliana na GWAM",
     "Tell us what you need.": "Tuambie unachohitaji.",
     "Based in Dar es Salaam, Tanzania. Message us on WhatsApp for the fastest reply, or call or email us.": "Tuko Dar es Salaam, Tanzania. Tuandikie WhatsApp upate jibu haraka, au tupigie simu au tutumie barua pepe.",
@@ -185,9 +177,48 @@
     "Farm services": "Huduma za kilimo",
     "GWAM. All rights reserved.": "GWAM. Haki zote zimehifadhiwa.",
     "Sewing Supplies &middot; Farm Services &middot; Surveying &middot; Rentals": "Vifaa vya Ushonaji &middot; Kilimo &middot; Upimaji &middot; Ukodishaji",
-    "Soma kwa Kiswahili": "Read in English"
+    "Soma kwa Kiswahili": "Read in English",
+    "Ask a question": "Uliza swali",
+    "GWAM Help": "Msaada wa GWAM",
+    "Quick answers, or chat with us on WhatsApp": "Majibu ya haraka, au ongea nasi WhatsApp",
+    "Hello! Choose a question below, or type your own.": "Habari! Chagua swali hapa chini, au andika lako.",
+    "I don't have a ready answer for that. Send your question to our team on WhatsApp and we'll reply.": "Sina jibu la haraka kwa hilo. Tuma swali lako kwa timu yetu WhatsApp nasi tutakujibu.",
+    "Send my question on WhatsApp": "Tuma swali langu WhatsApp",
+    "Chat with us on WhatsApp": "Ongea nasi WhatsApp",
+    "What do you offer?": "Mnatoa huduma gani?",
+    "GWAM has four businesses:": "GWAM ina biashara nne:",
+    "Tap one to see the details.": "Gusa mojawapo kuona maelezo.",
+    "Do you deliver?": "Mnasafirisha mizigo?",
+    "Yes, we deliver within Dar es Salaam.": "Ndiyo, tunaleta mzigo ndani ya Dar es Salaam.",
+    "For customers elsewhere in Tanzania or East Africa, we hand your order to your transport agent in Dar es Salaam, who sends it on to you.": "Kwa wateja walioko sehemu nyingine za Tanzania au Afrika Mashariki, tunamkabidhi wakala wako wa usafirishaji hapa Dar es Salaam oda yako, naye anakutumia.",
+    "Where do you work?": "Mnafanya kazi wapi?",
+    "We are based in Dar es Salaam.": "Tuko Dar es Salaam.",
+    "Our farm services, surveying and machinery rentals are available anywhere in Tanzania.": "Huduma zetu za kilimo, upimaji na ukodishaji wa mitambo zinapatikana popote Tanzania.",
+    "When are you open?": "Mnafungua saa ngapi?",
+    "We are open Monday to Saturday, 8:00 am to 6:00 pm.": "Tuko wazi Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni.",
+    "How do I get a price?": "Nitapataje bei?",
+    "Our prices depend on the product, the machine and the job, so we give each customer their own price.": "Bei zetu zinategemea bidhaa, mtambo na kazi, hivyo kila mteja hupewa bei yake.",
+    "Send us the details on WhatsApp, or fill in our quote form.": "Tutumie maelezo WhatsApp, au jaza fomu yetu ya kuomba bei.",
+    "Open the quote form": "Fungua fomu ya bei",
+    "Do rentals come with an operator?": "Mitambo inakuja na mwendeshaji?",
+    "Yes. Every machine is rented with our operator, and the operator's cost is paid by the customer.": "Ndiyo. Kila mtambo unakodishwa pamoja na mwendeshaji wetu, na gharama za mwendeshaji hulipwa na mteja.",
+    "We rent out tractors, wheel loaders, harvesters, spray drones and GNSS survey equipment, anywhere in Tanzania.": "Tunakodisha matrekta, wheel loader, mashine za kuvunia, droni za kunyunyizia na vifaa vya upimaji vya GNSS, popote Tanzania.",
+    "See our rentals": "Tazama ukodishaji wetu",
+    "Which sewing machines do you sell?": "Mnauza cherehani gani?",
+    "We sell industrial and domestic sewing machines from many brands, including JUKE and Kingafire.": "Tunauza cherehani za viwandani na za nyumbani za aina nyingi, zikiwemo JUKE na Kingafire.",
+    "We also sell threads, zippers, needles, lace, buttons, interlining and our own GWAM shoulder pads.": "Pia tunauza nyuzi, zipu, sindano, lesi, vifungo, interlining na pedi za mabega za chapa yetu ya GWAM.",
+    "See our sewing supplies": "Tazama vifaa vyetu vya ushonaji",
+    "How can I contact you?": "Nitawasilianaje nanyi?",
+    "WhatsApp:": "WhatsApp:",
+    "Phone:": "Simu:",
+    ",": ",",
+    "Tailoring shop:": "Duka la ushonaji:",
+    "Email:": "Barua pepe:",
+    "We offer tractor work, rice paddy planting, harvesting, drone spraying, soil testing and grain moisture testing, anywhere in Tanzania.": "Tunatoa huduma za trekta, kupanda mpunga, kuvuna, kunyunyizia kwa droni, kupima udongo na kupima unyevu wa nafaka, popote Tanzania.",
+    "See our farm services": "Tazama huduma zetu za kilimo",
+    "We do GPS land surveys, topographic surveys, engineering and environmental impact assessments, anywhere in Tanzania.": "Tunafanya upimaji ardhi kwa GPS, upimaji wa topografia, uhandisi na tathmini ya athari kwa mazingira, popote Tanzania.",
+    "See our surveying services": "Tazama huduma zetu za upimaji"
   },
-
   "attr": {
     "GWAM, Dar es Salaam: sewing machines and tailoring supplies, tractor services, drone spraying, soil testing, GPS land and topographic surveying, and rental of tractors, wheel loaders, harvesters, spray drones and GNSS equipment across Tanzania.": "GWAM, Dar es Salaam: cherehani na vifaa vya ushonaji, huduma za trekta, kunyunyizia kwa droni, kupima udongo, upimaji ardhi kwa GPS na topografia, na ukodishaji wa matrekta, wheel loader, mashine za kuvunia, droni na vifaa vya GNSS kote Tanzania.",
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -239,20 +270,60 @@
     "AOCHEN LT30 wheel loader clearing bush on a site": "Wheel loader AOCHEN LT30 ikisafisha vichaka kwenye eneo la kazi",
     "GWAM operator with the remote controller, preparing a spray drone in the field": "Mwendeshaji wa GWAM akiwa na rimoti, akiandaa droni ya kunyunyizia shambani",
     "Agricultural spray drone ready for take-off on a farm": "Droni ya kilimo ya kunyunyizia tayari kuruka shambani",
-    "Combine harvester unloading rice paddy in the field": "Mashine ya kuvunia ikimimina mpunga shambani"
+    "Combine harvester unloading rice paddy in the field": "Mashine ya kuvunia ikimimina mpunga shambani",
+    "Close help": "Funga msaada",
+    "Common questions": "Maswali ya kawaida",
+    "Type your question": "Andika swali lako",
+    "Send": "Tuma"
   },
-
   "raw": [
-    ["<html lang=\"en\">", "<html lang=\"sw\">"],
-    ["<link rel=\"canonical\" href=\"https://gwamholdingstz.com/\">", "<link rel=\"canonical\" href=\"https://gwamholdingstz.com/sw.html\">"],
-    ["<meta property=\"og:url\" content=\"https://gwamholdingstz.com/\">", "<meta property=\"og:url\" content=\"https://gwamholdingstz.com/sw.html\">\n<meta property=\"og:locale\" content=\"sw_TZ\">"],
-    ["<a class=\"lang-switch\" data-lang-switch href=\"sw.html\" hreflang=\"sw\" lang=\"sw\"><span class=\"lang-long\">Kiswahili</span><span class=\"lang-short\">SW</span></a>", "<a class=\"lang-switch\" data-lang-switch href=\"./\" hreflang=\"en\" lang=\"en\"><span class=\"lang-long\">English</span><span class=\"lang-short\">EN</span></a>"],
-    ["<a class=\"drawer-lang\" data-lang-switch href=\"sw.html\" hreflang=\"sw\" lang=\"sw\">", "<a class=\"drawer-lang\" data-lang-switch href=\"./\" hreflang=\"en\" lang=\"en\">"],
-    ["\"Hello GWAM, I'd like to ask about your services.\"", "\"Habari GWAM, naomba kuuliza kuhusu huduma zenu.\""],
-    ["\"Hello GWAM, I'd like a quote.\"", "\"Habari GWAM, naomba bei.\""],
-    ["\"Name: \"", "\"Jina: \""],
-    ["\"Location: \"", "\"Mahali: \""],
-    ["\"Service: \"", "\"Huduma: \""],
-    ["\"Details: \"", "\"Maelezo: \""]
+    [
+      "<html lang=\"en\">",
+      "<html lang=\"sw\">"
+    ],
+    [
+      "<link rel=\"canonical\" href=\"https://gwamholdingstz.com/\">",
+      "<link rel=\"canonical\" href=\"https://gwamholdingstz.com/sw.html\">"
+    ],
+    [
+      "<meta property=\"og:url\" content=\"https://gwamholdingstz.com/\">",
+      "<meta property=\"og:url\" content=\"https://gwamholdingstz.com/sw.html\">\n<meta property=\"og:locale\" content=\"sw_TZ\">"
+    ],
+    [
+      "<a class=\"lang-switch\" data-lang-switch href=\"sw.html\" hreflang=\"sw\" lang=\"sw\"><span class=\"lang-long\">Kiswahili</span><span class=\"lang-short\">SW</span></a>",
+      "<a class=\"lang-switch\" data-lang-switch href=\"./\" hreflang=\"en\" lang=\"en\"><span class=\"lang-long\">English</span><span class=\"lang-short\">EN</span></a>"
+    ],
+    [
+      "<a class=\"drawer-lang\" data-lang-switch href=\"sw.html\" hreflang=\"sw\" lang=\"sw\">",
+      "<a class=\"drawer-lang\" data-lang-switch href=\"./\" hreflang=\"en\" lang=\"en\">"
+    ],
+    [
+      "\"Hello GWAM, I'd like to ask about your services.\"",
+      "\"Habari GWAM, naomba kuuliza kuhusu huduma zenu.\""
+    ],
+    [
+      "\"Hello GWAM, I'd like a quote.\"",
+      "\"Habari GWAM, naomba bei.\""
+    ],
+    [
+      "\"Name: \"",
+      "\"Jina: \""
+    ],
+    [
+      "\"Location: \"",
+      "\"Mahali: \""
+    ],
+    [
+      "\"Service: \"",
+      "\"Huduma: \""
+    ],
+    [
+      "\"Details: \"",
+      "\"Maelezo: \""
+    ],
+    [
+      "\"Hello GWAM, \"",
+      "\"Habari GWAM, \""
+    ]
   ]
 }
