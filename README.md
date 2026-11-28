@@ -7,3 +7,12 @@ Source for https://gwamholdingstz.com, hosted on GitHub Pages from the root of t
 - `CNAME`: the custom domain for GitHub Pages
 
 Contact details are set in one place, the `CONTACT` block near the bottom of `index.html`.
+
+## Swahili version
+
+`sw.html` is generated from `index.html`; don't edit it by hand. After changing `index.html`,
+add any new English text and its Swahili to `_tools/sw.json`, then run:
+
+    python3 _tools/build_sw.py
+
+The script lists any text that still has no translation. Folders starting with `_` are not published.

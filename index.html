@@ -6,6 +6,9 @@
 <title>GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals in Tanzania</title>
 <meta name="description" content="GWAM, Dar es Salaam: sewing machines and tailoring supplies, tractor services, drone spraying, soil testing, GPS land and topographic surveying, and rental of tractors, wheel loaders, harvesters, spray drones and GNSS equipment across Tanzania.">
 <link rel="canonical" href="https://gwamholdingstz.com/">
+<link rel="alternate" hreflang="en" href="https://gwamholdingstz.com/">
+<link rel="alternate" hreflang="sw" href="https://gwamholdingstz.com/sw.html">
+<link rel="alternate" hreflang="x-default" href="https://gwamholdingstz.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gwamholdingstz.com/">
 <meta property="og:site_name" content="GWAM">
@@ -97,6 +100,21 @@
   .menu-btn svg { width: 26px; height: 26px; }
   .menu-btn:hover, .menu-btn:focus-visible { background: rgba(255,255,255,.1); outline: none; }
 
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+  .lang-switch {
+    display: inline-flex; align-items: center; padding: 7px 12px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.35); text-decoration: none; font-weight: 700; font-size: .85rem;
+  }
+  .lang-switch:hover { border-color: var(--gold); color: var(--gold); }
+  .lang-short { display: none; }
+  @media (max-width: 560px) {
+    .lang-long { display: none; } .lang-short { display: inline; }
+    .nav-right .btn { display: none; }
+  }
+  .logo .tagline { white-space: nowrap; }
+  .drawer-lang { margin-top: 20px; color: var(--gold); font-weight: 700; text-decoration: none; }
+  .drawer-lang:hover { text-decoration: underline; }
+
   /* Side menu */
   .drawer-overlay { position: fixed; inset: 0; z-index: 40; background: rgba(20,12,6,.55); }
   .drawer {
@@ -121,9 +139,9 @@
   .logo .tagline { display: block; font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); line-height: 1; margin-top: 2px; }
   .logo { line-height: 1.1; }
   .nav-links { display: flex; gap: 20px; }
-  .nav-links a { text-decoration: none; font-size: .95rem; opacity: .9; }
+  .nav-links a { white-space: nowrap; text-decoration: none; font-size: .95rem; opacity: .9; }
   .nav-links a:hover, .nav-links a.current { opacity: 1; color: var(--gold); }
-  @media (max-width: 720px) { .nav-links { display: none; } }
+  @media (max-width: 900px) { .nav-links { display: none; } }
 
   /* Buttons */
   .btn {
@@ -336,11 +354,11 @@
       <a href="#farming">Farm Services</a>
       <a href="#surveying">Surveying</a>
       <a href="#rentals">Rentals</a>
-      <a href="#about">About</a>
-      <a href="#quote">Get a quote</a>
-      <a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-gold btn-small" data-wa href="#contact">WhatsApp us</a>
+    <div class="nav-right">
+      <a class="lang-switch" data-lang-switch href="sw.html" hreflang="sw" lang="sw"><span class="lang-long">Kiswahili</span><span class="lang-short">SW</span></a>
+      <a class="btn btn-gold btn-small" data-wa href="#contact">WhatsApp us</a>
+    </div>
   </div>
 </header>
 
@@ -363,6 +381,7 @@
     <a href="#quote">Get a quote</a>
     <a href="#contact">Contact</a>
   </nav>
+  <a class="drawer-lang" data-lang-switch href="sw.html" hreflang="sw" lang="sw">Soma kwa Kiswahili</a>
   <a class="btn btn-gold drawer-wa" data-wa href="#contact">Chat on WhatsApp</a>
 </aside>
 
@@ -706,6 +725,11 @@
     const url = "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(lines.join("\n"));
     window.open(url, "_blank", "noopener");
   });
+
+  // Language switch keeps the section you are looking at
+  document.querySelectorAll("[data-lang-switch]").forEach(a => a.addEventListener("click", e => {
+    e.preventDefault(); location.href = a.getAttribute("href") + location.hash;
+  }));
 
   // Side menu (three lines, top left)
   (() => {
