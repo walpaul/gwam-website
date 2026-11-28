@@ -370,6 +370,24 @@
   @keyframes pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { .help-teaser, .msg.typing span { animation: none; } }
 
+  /* Company pages: photo banner + light pattern */
+  main > .block.biz { padding-top: 0; }
+  .biz-banner {
+    --shade: linear-gradient(0deg, rgba(46,26,14,.94) 0%, rgba(46,26,14,.62) 48%, rgba(46,26,14,.2) 100%);
+    background-size: cover; background-position: center; color: #fff; margin-bottom: 36px;
+  }
+  .biz-banner .wrap { min-height: 300px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; padding-top: 22px; padding-bottom: 34px; }
+  .biz-banner .back { color: #fff; align-self: flex-start; background: rgba(46,26,14,.55); padding: 6px 12px; border-radius: 999px; margin: 0; }
+  .biz-banner .back:hover { background: rgba(46,26,14,.8); }
+  .biz-banner .eyebrow { color: var(--gold); }
+  .biz-banner h2 { color: #fff; max-width: 760px; margin-bottom: 0; text-shadow: 0 2px 12px rgba(0,0,0,.35); }
+  @media (max-width: 560px) { .biz-banner .wrap { min-height: 230px; } }
+  #sewing { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c39347' stroke-opacity='.22' stroke-width='1.5'%3E%3Cpath d='M0 60 L60 0' stroke-dasharray='5 5'/%3E%3Cpath d='M30 60 L60 30 M0 30 L30 0' stroke-dasharray='5 5'/%3E%3Ccircle cx='46' cy='46' r='3'/%3E%3Ccircle cx='46' cy='46' r='0.8' fill='%23c39347'/%3E%3C/g%3E%3C/svg%3E") var(--cream); }
+  #farming { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23c39347' stroke-opacity='.22' stroke-width='1.5'%3E%3Cpath d='M0 10 Q20 4 40 10 T80 10'/%3E%3Cpath d='M0 30 Q20 24 40 30 T80 30'/%3E%3Cpath d='M0 50 Q20 44 40 50 T80 50'/%3E%3Cpath d='M0 70 Q20 64 40 70 T80 70'/%3E%3C/g%3E%3C/svg%3E") var(--cream); }
+  #surveying { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23c39347' stroke-opacity='.22' stroke-width='1.5'%3E%3Cpath d='M20 80 C20 40 60 20 100 30 S160 80 140 120 S60 150 30 120 Z'/%3E%3Cpath d='M45 80 C45 55 70 45 95 50 S135 80 120 105 S70 125 50 105 Z'/%3E%3Cpath d='M70 82 C70 68 85 62 98 66 S115 85 105 95 S78 100 70 82 Z'/%3E%3Cpath d='M0 150 C40 140 70 160 110 150 S160 150 160 150'/%3E%3C/g%3E%3C/svg%3E") var(--cream); }
+  #rentals { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c39347' stroke-opacity='.22' stroke-width='1.5'%3E%3Cpath d='M0 20 L15 8 L30 20 L45 8 L60 20'/%3E%3Cpath d='M0 44 L15 32 L30 44 L45 32 L60 44'/%3E%3Ccircle cx='52' cy='54' r='2'/%3E%3Ccircle cx='8' cy='54' r='2'/%3E%3C/g%3E%3C/svg%3E") var(--cream); }
+  .biz .item { background: #fff; }
+
   /* Section with logo */
   .section-head { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
   .brand-logo { width: 170px; height: auto; flex-shrink: 0; }
@@ -564,12 +582,18 @@
   </div>
 
   <section class="block biz" id="sewing" data-views="sewing">
-    <div class="wrap">
-      <a class="back" href="#companies">&larr; Kampuni zetu</a>
-      <div class="section-head">
+    <div class="biz-banner" style="background-image: var(--shade), url('images/banners/sewing.jpg')">
+      <div class="wrap">
+        <a class="back" href="#companies">&larr; Kampuni zetu</a>
         <div>
           <div class="eyebrow">Vifaa vya Ushonaji na Cherehani</div>
           <h2>Kila kitu karakana yako inachohitaji, kuanzia cherehani hadi sindano ya mwisho.</h2>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
           <p class="lead">Iwe una cherehani moja au karakana kamili ya ushonaji, tuna cherehani na vifaa vinavyokuwezesha kuendelea kushona.</p>
         </div>
         <img class="brand-logo" src="images/sewing/gwam-tailoring-logo.png" alt="Nembo ya GWAM Tailoring: sindano mbili zilizopishana juu ya kifungo cha dhahabu, na maneno gwam, Excellent quality" width="591" height="600">
@@ -618,10 +642,16 @@
   </section>
 
   <section class="block biz" id="farming" data-views="farming">
+    <div class="biz-banner" style="background-image: var(--shade), url('images/banners/farming.jpg')">
+      <div class="wrap">
+        <a class="back" href="#companies">&larr; Kampuni zetu</a>
+        <div>
+          <div class="eyebrow">Huduma za Kilimo</div>
+          <h2>Tunaleta mitambo na timu yetu shambani kwako.</h2>
+        </div>
+      </div>
+    </div>
     <div class="wrap">
-      <a class="back" href="#companies">&larr; Kampuni zetu</a>
-      <div class="eyebrow">Huduma za Kilimo</div>
-      <h2>Tunaleta mitambo na timu yetu shambani kwako.</h2>
       <p class="lead">Kuanzia kupima udongo hadi siku ya mavuno, tumia huduma zetu za trekta, upandaji, unyunyiziaji kwa droni na upimaji pale unapozihitaji.</p>
       <div class="grid">
         <div class="item"><h4>Huduma za trekta</h4><p>Tunaendesha trekta shambani kwako, kwa mwendeshaji wetu.</p></div>
@@ -647,10 +677,16 @@
   </section>
 
   <section class="block biz" id="surveying" data-views="surveying">
+    <div class="biz-banner" style="background-image: var(--shade), url('images/banners/surveying.jpg')">
+      <div class="wrap">
+        <a class="back" href="#companies">&larr; Kampuni zetu</a>
+        <div>
+          <div class="eyebrow">Upimaji Ardhi na Uhandisi</div>
+          <h2>Ijue ardhi yako kabla ya kujenga, kununua au kulima.</h2>
+        </div>
+      </div>
+    </div>
     <div class="wrap">
-      <a class="back" href="#companies">&larr; Kampuni zetu</a>
-      <div class="eyebrow">Upimaji Ardhi na Uhandisi</div>
-      <h2>Ijue ardhi yako kabla ya kujenga, kununua au kulima.</h2>
       <p class="lead">Kwa vifaa vya upimaji vya GPS, tunapima ardhi yako kwa usahihi na kusaidia mradi wako kuanzia upimaji hadi uhandisi na tathmini ya mazingira.</p>
       <div class="grid">
         <div class="item"><h4>Upimaji ardhi</h4><p>Upimaji ardhi kwa GPS kwa viwanja, mashamba na miradi.</p></div>
@@ -669,10 +705,16 @@
     </div>
   </section>
   <section class="block biz" id="rentals" data-views="rentals">
+    <div class="biz-banner" style="background-image: var(--shade), url('images/banners/rentals.jpg')">
+      <div class="wrap">
+        <a class="back" href="#companies">&larr; Kampuni zetu</a>
+        <div>
+          <div class="eyebrow">Ukodishaji wa Mitambo na Vifaa</div>
+          <h2>Kodisha mtambo unaouhitaji, kwa muda wowote unaouhitaji.</h2>
+        </div>
+      </div>
+    </div>
     <div class="wrap">
-      <a class="back" href="#companies">&larr; Kampuni zetu</a>
-      <div class="eyebrow">Ukodishaji wa Mitambo na Vifaa</div>
-      <h2>Kodisha mtambo unaouhitaji, kwa muda wowote unaouhitaji.</h2>
       <p class="lead">Usinunue mtambo kwa msimu mmoja au mradi mmoja. Kodisha kutoka GWAM.</p>
       <div class="grid">
         <div class="item"><h4>Matrekta</h4><p>Matrekta ya kulima na kazi za shambani.</p></div>
