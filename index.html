@@ -89,6 +89,33 @@
     background: var(--brown-dark); color: #fff;
   }
   .nav { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
+  .nav-left { display: flex; align-items: center; gap: 10px; }
+  .menu-btn {
+    display: grid; place-items: center; width: 42px; height: 42px; margin-left: -8px;
+    background: none; border: none; color: #fff; border-radius: 10px; cursor: pointer;
+  }
+  .menu-btn svg { width: 26px; height: 26px; }
+  .menu-btn:hover, .menu-btn:focus-visible { background: rgba(255,255,255,.1); outline: none; }
+
+  /* Side menu */
+  .drawer-overlay { position: fixed; inset: 0; z-index: 40; background: rgba(20,12,6,.55); }
+  .drawer {
+    position: fixed; top: 0; bottom: 0; left: 0; z-index: 41; width: min(320px, 86vw);
+    background: var(--brown-dark); color: #fff; padding: 16px 20px 24px;
+    display: flex; flex-direction: column; overflow-y: auto;
+    transform: translateX(-105%); transition: transform .25s ease; visibility: hidden;
+  }
+  .drawer.open { transform: none; visibility: visible; }
+  .drawer-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .drawer-close { background: none; border: none; color: #fff; font-size: 2rem; line-height: 1; width: 42px; height: 42px; border-radius: 10px; cursor: pointer; }
+  .drawer-close:hover, .drawer-close:focus-visible { background: rgba(255,255,255,.1); outline: none; }
+  .drawer-links { display: flex; flex-direction: column; }
+  .drawer-links small { margin: 18px 0 6px; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+  .drawer-links a { padding: 11px 0; text-decoration: none; font-size: 1.02rem; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .drawer-links a:hover, .drawer-links a.current { color: var(--gold); }
+  .drawer-wa { margin-top: 24px; justify-content: center; }
+  @media (prefers-reduced-motion: reduce) { .drawer { transition: none; } }
+
   .logo { font-weight: 800; font-size: 1.4rem; letter-spacing: .04em; text-decoration: none; }
   .logo span { color: var(--gold); }
   .logo .tagline { display: block; font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); line-height: 1; margin-top: 2px; }
@@ -298,7 +325,12 @@
 
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#top">GWAM<span>.</span><small class="tagline">Excellent quality</small></a>
+    <div class="nav-left">
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="logo" href="#top">GWAM<span>.</span><small class="tagline">Excellent quality</small></a>
+    </div>
     <nav class="nav-links">
       <a href="#sewing">Sewing Supplies</a>
       <a href="#farming">Farm Services</a>
@@ -311,6 +343,28 @@
     <a class="btn btn-gold btn-small" data-wa href="#contact">WhatsApp us</a>
   </div>
 </header>
+
+<div class="drawer-overlay" id="drawer-overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+  <div class="drawer-head">
+    <span class="logo">GWAM<span>.</span><small class="tagline">Excellent quality</small></span>
+    <button class="drawer-close" id="drawer-close" type="button" aria-label="Close menu">&times;</button>
+  </div>
+  <nav class="drawer-links">
+    <a href="#top">Home</a>
+    <small>Our services</small>
+    <a href="#sewing">Sewing &amp; Tailoring Supplies</a>
+    <a href="#farming">Farm Services</a>
+    <a href="#surveying">Surveying &amp; Engineering</a>
+    <a href="#rentals">Machinery &amp; Equipment Rentals</a>
+    <small>GWAM</small>
+    <a href="#about">About us</a>
+    <a href="#how">How it works</a>
+    <a href="#quote">Get a quote</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-gold drawer-wa" data-wa href="#contact">Chat on WhatsApp</a>
+</aside>
 
 <main id="top">
   <section class="hero">
@@ -653,6 +707,25 @@
     window.open(url, "_blank", "noopener");
   });
 
+  // Side menu (three lines, top left)
+  (() => {
+    const btn = document.getElementById("menu-btn"), drawer = document.getElementById("drawer");
+    const overlay = document.getElementById("drawer-overlay"), closeBtn = document.getElementById("drawer-close");
+    const setOpen = open => {
+      drawer.classList.toggle("open", open);
+      drawer.setAttribute("aria-hidden", String(!open));
+      btn.setAttribute("aria-expanded", String(open));
+      overlay.hidden = !open;
+      document.body.style.overflow = open ? "hidden" : "";
+      (open ? closeBtn : btn).focus();
+    };
+    btn.addEventListener("click", () => setOpen(true));
+    closeBtn.addEventListener("click", () => setOpen(false));
+    overlay.addEventListener("click", () => setOpen(false));
+    drawer.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setOpen(false)));
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && drawer.classList.contains("open")) setOpen(false); });
+  })();
+
   // Show one business section at a time
   (() => {
     const BIZ = ["sewing", "farming", "surveying", "rentals"];
@@ -661,7 +734,7 @@
       const on = BIZ.includes(id);
       document.body.classList.toggle("biz-view", on);
       BIZ.forEach(b => document.getElementById(b).classList.toggle("active", b === id));
-      document.querySelectorAll(".nav-links a").forEach(a => a.classList.toggle("current", a.getAttribute("href") === "#" + id));
+      document.querySelectorAll(".nav-links a, .drawer-links a").forEach(a => a.classList.toggle("current", a.getAttribute("href") === "#" + id));
       if (on) { window.scrollTo(0, 0); return; }
       const el = id && document.getElementById(id);
       if (el) el.scrollIntoView();
