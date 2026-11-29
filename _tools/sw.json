@@ -369,7 +369,6 @@
     "Farm Services": "Huduma za Kilimo",
     "Surveying & Engineering": "Upimaji Ardhi na Uhandisi",
     "Machinery & Equipment Rentals": "Ukodishaji wa Mitambo na Vifaa",
-    "Hello GWAM, I'd like to ask about sewing machines and tailoring supplies.": "Habari GWAM, naomba kuuliza kuhusu cherehani na vifaa vya ushonaji.",
     "Hello GWAM, I'd like to book a farm service.": "Habari GWAM, naomba kuagiza huduma ya kilimo.",
     "Hello GWAM, I'd like a quote for a survey.": "Habari GWAM, naomba bei ya upimaji.",
     "Hello GWAM, I'd like to rent a machine.": "Habari GWAM, naomba kukodisha mtambo.",
@@ -424,7 +423,8 @@
     "CHCNAV GNSS base station set up on a tripod, overlooking a construction area": "Kituo cha GNSS cha CHCNAV juu ya tripodi, kikitazama eneo la ujenzi",
     "Box of coloured GWAM chalk": "Boksi la chaki za rangi za GWAM",
     "Hello GWAM, our school would like to order chalk.": "Habari GWAM, shule yetu ingependa kuagiza chaki.",
-    "Why choose GWAM": "Kwa nini uchague GWAM"
+    "Why choose GWAM": "Kwa nini uchague GWAM",
+    "Hello GWAM Tailoring, I'd like to ask about sewing machines and tailoring supplies.": "Habari GWAM Tailoring, naomba kuuliza kuhusu cherehani na vifaa vya ushonaji."
   },
   "raw": [
     [
