@@ -667,6 +667,37 @@
   @media (max-width: 640px) { .chalk-band-inner { grid-template-columns: 1fr; gap: 18px; } .chalk-band-inner img { width: 100%; height: 200px; } }
   #chalk { background: radial-gradient(circle, rgba(195,147,71,.22) 1.5px, transparent 1.6px) 0 0 / 22px 22px, var(--cream); }
 
+  /* Tailoring catalogue */
+  .why { list-style: none; margin: 8px 0 22px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+  .why li { display: flex; align-items: center; gap: 7px; font-weight: 600; font-size: .93rem; color: var(--brown-dark); }
+  .why svg { width: 20px; height: 20px; color: var(--gold); flex: 0 0 auto; }
+  @media (max-width: 560px) { .why { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; } .why li { font-size: .85rem; align-items: flex-start; } }
+  .cat-nav { position: sticky; top: 60px; z-index: 5; margin: 0 -16px 26px; padding: 10px 16px; background: var(--cream); border-bottom: 1px solid var(--line); box-shadow: 0 4px 10px rgba(46,26,14,.06); }
+  .cat-nav-inner { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: thin; }
+  .cat-nav button {
+    flex: 0 0 auto; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--gold); background: #fff;
+    font: inherit; font-size: .9rem; font-weight: 600; color: var(--ink); cursor: pointer; white-space: nowrap;
+  }
+  .cat-nav button:hover, .cat-nav button:focus-visible, .cat-nav button.on { background: var(--brown); border-color: var(--brown); color: #fff; outline: none; }
+  .prods { display: grid; gap: 22px; }
+  .prod { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; scroll-margin-top: 130px; }
+  .prod-head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; }
+  .prod h3 { margin: 0 0 8px; font-size: 1.35rem; }
+  .prod-head p { margin: 0; color: var(--muted); }
+  .prod-link { margin-top: 12px !important; }
+  .prod-link a { color: var(--brown); font-weight: 700; }
+  .prod-side { background: var(--cream); border-radius: 12px; padding: 16px 18px; }
+  .prod-side h4 { margin: 0 0 6px; font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--brown); }
+  .prod-side ul { margin: 0 0 14px; padding-left: 18px; }
+  .prod-side li { margin: 3px 0; }
+  .prod .gallery { margin-top: 20px; }
+  .gallery.wide1 { grid-template-columns: 1fr; }
+  .gallery.wide1 img { aspect-ratio: 21 / 9; }
+  @media (max-width: 760px) { .prod-head { grid-template-columns: 1fr; gap: 16px; } .prod { padding: 18px; } }
+  .order-steps { margin-top: 26px; background: var(--brown-dark); color: #fff; border-radius: var(--radius); padding: 24px; }
+  .order-steps h3 { margin: 0 0 10px; color: var(--gold); }
+  .order-steps ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+
   /* Company pages: photo banner + light pattern */
   main > .block.biz { padding-top: 0; }
   .biz-banner {
@@ -903,45 +934,191 @@
         </div>
         <img class="brand-logo" src="images/sewing/gwam-tailoring-logo.png" alt="Nembo ya GWAM Tailoring: sindano mbili zilizopishana juu ya kifungo cha dhahabu, na maneno gwam, Excellent quality" width="591" height="600">
       </div>
-      <div class="grid">
-        <div class="item"><h4>Cherehani</h4><p>Cherehani za viwandani na za nyumbani za aina nyingi, zikiwemo JUKE 8700, 8700D, 747 overlock na 20U43 zigzag, pamoja na Kingafire 81 overlock. Tuulize modeli unayohitaji.</p></div>
-        <div class="item"><h4>Nyuzi</h4><p>Nyuzi za kushonea kwa kazi za kila siku na uzalishaji.</p></div>
-        <div class="item"><h4>Zipu</h4><p>Zipu za rangi nyingi, kwa nguo, mabegi na zaidi.</p></div>
-        <div class="item"><h4>Sindano</h4><p>Sindano za cherehani na za mkono.</p></div>
-        <div class="item"><h4>Pedi za mabega za GWAM</h4><p>Pedi za mabega za chapa yetu ya GWAM, jozi 50 kwa kila mfuko.</p></div>
-        <div class="item"><h4>Interlining</h4><p>Jora za interlining ya kufuma, rangi nyeupe na nyeusi.</p></div>
-        <div class="item"><h4>Mashine ya kubandika vifungo</h4><p>Mashine ya mkono pamoja na vipande vyake kwa ajili ya kubandika vifungo vya kubonyeza.</p></div>
-        <div class="item"><h4>Rula za mitindo</h4><p>Rula za mikunjo za fundi kwa shingo, mikono, nyonga, suruali na koti.</p></div>
-        <div class="item"><h4>Vifungo vya GWAM</h4><p>Aina nyingi za vifungo vya mitindo kwa jina letu la GWAM.</p></div>
-        <div class="item"><h4>Lesi na mapambo</h4><p>Lesi zilizodariziwa na mapambo ya kubandika kwa rangi ya dhahabu, fedha, nyeupe, nyeusi na beji.</p></div>
-        <div class="item"><h4>Visu vya overlock</h4><p>Visu vya akiba vya Golden Eagle, 10 kwa boksi, vikiwemo KR23, KR35, GN6 na 42046.</p></div>
-        <div class="item"><h4>Chaki ya fundi ya GWAM</h4><p>Chaki ya fundi ya chapa yetu wenyewe, kwa kuchora alama kwenye kitambaa.</p></div>
-        <div class="item"><h4>Chaki zisizo na vumbi kwa shule</h4><p>Pia tunatengeneza chaki zisizo na vumbi kwa ajili ya shule. <a href="#chalk">Tazama chaki za shule</a></p></div>
-        <div class="item"><h4>Vipuri</h4><p>Vipuri vya cherehani. Tuambie modeli ya cherehani yako na kipuri unachohitaji.</p></div>
-        <div class="item"><h4>Kufunga na mafunzo</h4><p>Tunaweza kukufungia cherehani na kukufundisha wewe au wafanyakazi wako, kwa gharama ya mteja.</p></div>
-        <div class="item"><h4>Vifaa vingine vya ushonaji</h4><p>Tuulize kifaa kingine chochote unachohitaji, nasi tutakitafuta.</p></div>
+      <ul class="why" aria-label="Kwa nini ununue GWAM Tailoring">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Cherehani mpya tu</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Dhamana ya miezi 6 kwa cherehani</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Chapa zetu za GWAM</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Oda za jumla na kwa wingi</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Kufunga na mafunzo yanapatikana</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Tunaleta ndani ya Dar es Salaam</li>
+      </ul>
+      <nav class="cat-nav" aria-label="Aina za bidhaa">
+        <div class="cat-nav-inner">
+          <button type="button" data-go="t-machines">Cherehani</button>
+          <button type="button" data-go="t-lace">Lesi na mapambo</button>
+          <button type="button" data-go="t-zippers">Zipu na vifungo</button>
+          <button type="button" data-go="t-pads">Pedi za mabega na interlining</button>
+          <button type="button" data-go="t-threads">Nyuzi na sindano</button>
+          <button type="button" data-go="t-tools">Zana za ushonaji na chaki</button>
+          <button type="button" data-go="t-parts">Vipuri na visu vya overlock</button>
+        </div>
+      </nav>
+      <div class="prods">
+        <article class="prod" id="t-machines">
+          <div class="prod-head">
+            <div>
+              <h3>Cherehani</h3>
+              <p>Cherehani za viwandani na za nyumbani za aina nyingi. Tunauza cherehani mpya tu, kila moja na dhamana ya miezi 6, na tunaweza kukufungia cherehani na kukufundisha wewe au wafanyakazi wako kwa gharama ya mteja.</p>
+            </div>
+            <div class="prod-side">
+              <h4>Tunauza</h4>
+              <ul>
+              <li>JUKE 8700 and 8700D industrial machines</li>
+              <li>JUKE 747 overlock</li>
+              <li>JUKE 20U43 zigzag</li>
+              <li>Kingafire 81 overlock</li>
+              <li>Cherehani za kukanyaga na meza zake</li>
+              <li>Modeli nyingine yoyote kwa oda</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya cherehani." href="#contact">Uliza bei</a>
+            </div>
+          </div>
+          <div class="gallery portrait five">
+            <figure><img src="images/sewing/juke-8700d.jpg" alt="Cherehani ya viwandani JUKE 8700D yenye paneli ya kidijitali" loading="lazy"><figcaption>JUKE 8700D</figcaption></figure>
+            <figure><img src="images/sewing/juke-8700.jpg" alt="Cherehani ya viwandani JUKE 8700" loading="lazy"><figcaption>JUKE 8700</figcaption></figure>
+            <figure><img src="images/sewing/juke-747-overlock.jpg" alt="Mashine ya overlock ya viwandani JUKE 747" loading="lazy"><figcaption>JUKE 747 overlock</figcaption></figure>
+            <figure><img src="images/sewing/juke-20u43-zigzag.jpg" alt="Cherehani ya zigzag ya viwandani JUKE 20U43" loading="lazy"><figcaption>JUKE 20U43 zigzag</figcaption></figure>
+            <figure><img src="images/sewing/kingafire-81-overlock.jpg" alt="Mashine ya overlock Kingafire 81 dukani GWAM Tailoring" loading="lazy" style="object-position: center 70%"><figcaption>Kingafire 81 overlock</figcaption></figure>
+            <figure><img src="images/sewing/treadle-machine.jpg" alt="Cherehani ya kukanyaga na meza yake dukani GWAM Tailoring, na rafu za vifungo nyuma" loading="lazy" style="object-position: center 30%"><figcaption>Cherehani ya kukanyaga na meza yake</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-lace">
+          <div class="prod-head">
+            <div>
+              <h3>Lesi na mapambo</h3>
+              <p>Lesi zilizodariziwa na mapambo ya kubandika kwa kupamba magauni na mavazi ya sherehe.</p>
+            </div>
+            <div class="prod-side">
+              <h4>Tunauza</h4>
+              <ul>
+              <li>Lesi yenye shanga</li>
+              <li>Lesi ya maua ya 3D</li>
+              <li>Lesi ya waridi</li>
+              <li>Mapambo ya lesi yenye vimeta</li>
+              <li>Rangi: dhahabu, fedha, nyeupe, nyeusi na beji</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya lesi na mapambo." href="#contact">Uliza bei</a>
+            </div>
+          </div>
+          <div class="gallery four">
+            <figure><img src="images/sewing/lace-trim.jpg" alt="Lesi za maua zenye shanga za dhahabu, rangi nyeupe, dhahabu, nyeusi na beji" loading="lazy"><figcaption>Lesi yenye shanga</figcaption></figure>
+            <figure><img src="images/sewing/flower-lace-trim.jpg" alt="Lesi za maua ya 3D, rangi nyeusi, dhahabu, beji na nyeupe" loading="lazy"><figcaption>Lesi ya maua ya 3D</figcaption></figure>
+            <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Lesi za waridi, rangi ya beji, nyeusi, dhahabu na nyeupe" loading="lazy"><figcaption>Lesi ya waridi</figcaption></figure>
+            <figure><img src="images/sewing/lace-appliques.jpg" alt="Mapambo ya lesi yenye vimeta, rangi ya dhahabu, nyeupe, nyeusi na fedha" loading="lazy"><figcaption>Mapambo ya lesi ya kubandika</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-zippers">
+          <div class="prod-head">
+            <div>
+              <h3>Zipu na vifungo</h3>
+              <p>Zipu za rangi nyingi kwa nguo na mabegi, na aina nyingi za vifungo vya mitindo, vikiwemo vya chapa yetu ya GWAM.</p>
+            </div>
+            <div class="prod-side">
+              <h4>Tunauza</h4>
+              <ul>
+              <li>Zipu za rangi nyingi</li>
+              <li>Vifungo vya chapa ya GWAM</li>
+              <li>Vifungo vya mitindo mingi</li>
+              <li>Kiasi cha jumla na kwa wingi</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya zipu na vifungo." href="#contact">Uliza bei</a>
+            </div>
+          </div>
+          <div class="gallery two">
+            <figure><img src="images/sewing/zippers.jpg" alt="Zipu za rangi nyingi zimepangwa mezani" loading="lazy"><figcaption>Zipu za rangi nyingi</figcaption></figure>
+            <figure><img src="images/sewing/gwam-buttons-shelves.jpg" alt="Rafu za vifungo vilivyofungwa dukani GWAM Tailoring" loading="lazy"><figcaption>Vifungo dukani kwetu</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-pads">
+          <div class="prod-head">
+            <div>
+              <h3>Pedi za mabega na interlining</h3>
+              <p>Pedi za mabega za chapa yetu ya GWAM, na interlining ya kufuma inayozipa kola, mikono na makoti umbo lake.</p>
+            </div>
+            <div class="prod-side">
+              <h4>Tunauza</h4>
+              <ul>
+              <li>Pedi za mabega za GWAM, jozi 50 kwa mfuko</li>
+              <li>Pedi za mabega rangi nyeupe, kijivu na nyeusi</li>
+              <li>Jora za interlining ya kufuma, nyeupe na nyeusi</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya pedi za mabega na interlining." href="#contact">Uliza bei</a>
+            </div>
+          </div>
+          <div class="gallery two">
+            <figure><img src="images/sewing/gwam-shoulder-pads.jpg" alt="Mifuko ya pedi za mabega za GWAM, jozi 50 kila mmoja, rangi nyeupe, kijivu na nyeusi" loading="lazy"><figcaption>Pedi za mabega za GWAM</figcaption></figure>
+            <figure><img src="images/sewing/woven-interlining.jpg" alt="Jora nyeupe na nyeusi za interlining ya kufuma" loading="lazy"><figcaption>Interlining ya kufuma</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-threads">
+          <div class="prod-head">
+            <div>
+              <h3>Nyuzi na sindano</h3>
+              <p>Nyuzi za kushonea kwa kazi za kila siku na uzalishaji, pamoja na sindano za cherehani na za mkono.</p>
+            </div>
+            <div class="prod-side">
+              <h4>Tunauza</h4>
+              <ul>
+              <li>Nyuzi za kushonea</li>
+              <li>Sindano za cherehani</li>
+              <li>Sindano za mkono</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya nyuzi na sindano." href="#contact">Uliza bei</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod" id="t-tools">
+          <div class="prod-head">
+            <div>
+              <h3>Zana za ushonaji na chaki</h3>
+              <p>Zana zinazofanya kazi ya fundi iwe sahihi na ya haraka, ikiwemo chaki yetu ya fundi ya GWAM.</p>
+              <p class="prod-link">Unahitaji chaki kwa shule? <a href="#chalk">Tazama chaki za shule za GWAM zisizo na vumbi</a></p>
+            </div>
+            <div class="prod-side">
+              <h4>Tunauza</h4>
+              <ul>
+              <li>Rula za mikunjo kwa shingo, mikono, nyonga, suruali na koti</li>
+              <li>Mashine ya kubandika vifungo pamoja na vipande vyake</li>
+              <li>Chaki ya fundi ya GWAM</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya zana za ushonaji na chaki." href="#contact">Uliza bei</a>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure><img src="images/sewing/pattern-rulers.jpg" alt="Seti ya rula za mitindo za fundi" loading="lazy"><figcaption>Rula za mitindo</figcaption></figure>
+            <figure><img src="images/sewing/snap-button-press.jpg" alt="Mashine ya kijani ya kubandika vifungo pamoja na vipande vyake, dukani GWAM Tailoring" loading="lazy" style="object-position: center 60%"><figcaption>Mashine ya kubandika vifungo</figcaption></figure>
+            <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Boksi la chaki za chapa ya GWAM lenye nembo ya GWAM" loading="lazy" style="object-position: center 60%"><figcaption>Chaki za GWAM</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-parts">
+          <div class="prod-head">
+            <div>
+              <h3>Vipuri na visu vya overlock</h3>
+              <p>Weka cherehani zako zikifanya kazi. Tuambie modeli ya cherehani yako na kipuri unachohitaji, nasi tutakuangalizia.</p>
+            </div>
+            <div class="prod-side">
+              <h4>Tunauza</h4>
+              <ul>
+              <li>Vipuri vya cherehani</li>
+              <li>Visu vya overlock vya Golden Eagle, 10 kwa boksi</li>
+              <li>Modeli za visu KR23, KR35, GN6 na 42046</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya vipuri na visu vya overlock." href="#contact">Uliza bei</a>
+            </div>
+          </div>
+          <div class="gallery wide1">
+            <figure><img src="images/sewing/overlock-knives.jpg" alt="Visu vya overlock vya Golden Eagle KR23 na KR35 pamoja na maboksi yake" loading="lazy" style="object-position: left center"><figcaption>Visu vya overlock vya Golden Eagle</figcaption></figure>
+          </div>
+        </article>
       </div>
-      <div class="gallery portrait five">
-        <figure><img src="images/sewing/juke-8700d.jpg" alt="Cherehani ya viwandani JUKE 8700D yenye paneli ya kidijitali" loading="lazy"><figcaption>JUKE 8700D</figcaption></figure>
-        <figure><img src="images/sewing/juke-8700.jpg" alt="Cherehani ya viwandani JUKE 8700" loading="lazy"><figcaption>JUKE 8700</figcaption></figure>
-        <figure><img src="images/sewing/juke-747-overlock.jpg" alt="Mashine ya overlock ya viwandani JUKE 747" loading="lazy"><figcaption>JUKE 747 overlock</figcaption></figure>
-        <figure><img src="images/sewing/juke-20u43-zigzag.jpg" alt="Cherehani ya zigzag ya viwandani JUKE 20U43" loading="lazy"><figcaption>JUKE 20U43 zigzag</figcaption></figure>
-        <figure><img src="images/sewing/kingafire-81-overlock.jpg" alt="Mashine ya overlock Kingafire 81 dukani GWAM Tailoring" loading="lazy" style="object-position: center 70%"><figcaption>Kingafire 81 overlock</figcaption></figure>
-        <figure><img src="images/sewing/treadle-machine.jpg" alt="Cherehani ya kukanyaga na meza yake dukani GWAM Tailoring, na rafu za vifungo nyuma" loading="lazy" style="object-position: center 30%"><figcaption>Cherehani ya kukanyaga na meza yake</figcaption></figure>
-      </div>
-      <div class="gallery portrait">
-        <figure><img src="images/sewing/gwam-shoulder-pads.jpg" alt="Mifuko ya pedi za mabega za GWAM, jozi 50 kila mmoja, rangi nyeupe, kijivu na nyeusi" loading="lazy"><figcaption>Pedi za mabega za GWAM</figcaption></figure>
-        <figure><img src="images/sewing/woven-interlining.jpg" alt="Jora nyeupe na nyeusi za interlining ya kufuma" loading="lazy"><figcaption>Interlining ya kufuma</figcaption></figure>
-        <figure><img src="images/sewing/snap-button-press.jpg" alt="Mashine ya kijani ya kubandika vifungo pamoja na vipande vyake, dukani GWAM Tailoring" loading="lazy" style="object-position: center 60%"><figcaption>Mashine ya kubandika vifungo</figcaption></figure>
-        <figure><img src="images/sewing/pattern-rulers.jpg" alt="Seti ya rula za mitindo za fundi" loading="lazy"><figcaption>Rula za mitindo</figcaption></figure>
-      </div>
-      <div class="gallery">
-        <figure><img src="images/sewing/zippers.jpg" alt="Zipu za rangi nyingi zimepangwa mezani" loading="lazy"><figcaption>Zipu za rangi nyingi</figcaption></figure>
-        <figure><img src="images/sewing/lace-trim.jpg" alt="Lesi za maua zenye shanga za dhahabu, rangi nyeupe, dhahabu, nyeusi na beji" loading="lazy"><figcaption>Lesi yenye shanga</figcaption></figure>
-        <figure><img src="images/sewing/flower-lace-trim.jpg" alt="Lesi za maua ya 3D, rangi nyeusi, dhahabu, beji na nyeupe" loading="lazy"><figcaption>Lesi ya maua ya 3D</figcaption></figure>
-        <figure><img src="images/sewing/lace-appliques.jpg" alt="Mapambo ya lesi yenye vimeta, rangi ya dhahabu, nyeupe, nyeusi na fedha" loading="lazy"><figcaption>Mapambo ya lesi ya kubandika</figcaption></figure>
-        <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Lesi za waridi, rangi ya beji, nyeusi, dhahabu na nyeupe" loading="lazy"><figcaption>Lesi ya waridi</figcaption></figure>
-        <figure><img src="images/sewing/overlock-knives.jpg" alt="Visu vya overlock vya Golden Eagle KR23 na KR35 pamoja na maboksi yake" loading="lazy" style="object-position: left center"><figcaption>Visu vya overlock vya Golden Eagle</figcaption></figure>
+      <div class="order-steps">
+        <h3>Jinsi ya kuagiza</h3>
+        <ol>
+          <li><strong>Chagua</strong> bidhaa zako, au tuambie unachohitaji.</li>
+          <li><strong>Uliza bei</strong> kwa WhatsApp au simu: 0769 819 037 au 0677 860 979.</li>
+          <li><strong>Lipa</strong> kwa M-Pesa, Mixx by Yas, Airtel Money, uhamisho wa benki au kadi dukani kwetu.</li>
+          <li><strong>Chukua au pokea</strong> oda yako Dar es Salaam, au kupitia wakala wako wa usafirishaji.</li>
+        </ol>
       </div>
       <p class="note"><strong>Fahamu:</strong> cherehani mpya zina dhamana ya miezi 6. Tunauza cherehani mpya tu. Oda za jumla na kwa wingi zinakaribishwa.</p>
       <p class="note"><strong>Usafirishaji:</strong> tunaleta mzigo ndani ya Dar es Salaam. Kwa wateja walioko sehemu nyingine za Tanzania au Afrika Mashariki, tunafikisha oda yako kwa wakala wako wa usafirishaji hapa Dar es Salaam, naye anakutumia. Unaweza kulipa kwa M-Pesa, Mixx by Yas, Airtel Money au uhamisho wa benki.</p>
@@ -1680,6 +1857,12 @@
   // Language switch keeps the section you are looking at
   document.querySelectorAll("[data-lang-switch]").forEach(a => a.addEventListener("click", e => {
     e.preventDefault(); location.href = a.getAttribute("href") + location.hash;
+  }));
+
+  // Tailoring catalogue: category buttons scroll to their block
+  document.querySelectorAll(".cat-nav [data-go]").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll(".cat-nav [data-go]").forEach(x => x.classList.toggle("on", x === b));
+    document.getElementById(b.dataset.go).scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }));
 
   // Side menu (three lines, top left)

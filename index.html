@@ -666,6 +666,37 @@
   @media (max-width: 640px) { .chalk-band-inner { grid-template-columns: 1fr; gap: 18px; } .chalk-band-inner img { width: 100%; height: 200px; } }
   #chalk { background: radial-gradient(circle, rgba(195,147,71,.22) 1.5px, transparent 1.6px) 0 0 / 22px 22px, var(--cream); }
 
+  /* Tailoring catalogue */
+  .why { list-style: none; margin: 8px 0 22px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+  .why li { display: flex; align-items: center; gap: 7px; font-weight: 600; font-size: .93rem; color: var(--brown-dark); }
+  .why svg { width: 20px; height: 20px; color: var(--gold); flex: 0 0 auto; }
+  @media (max-width: 560px) { .why { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; } .why li { font-size: .85rem; align-items: flex-start; } }
+  .cat-nav { position: sticky; top: 60px; z-index: 5; margin: 0 -16px 26px; padding: 10px 16px; background: var(--cream); border-bottom: 1px solid var(--line); box-shadow: 0 4px 10px rgba(46,26,14,.06); }
+  .cat-nav-inner { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: thin; }
+  .cat-nav button {
+    flex: 0 0 auto; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--gold); background: #fff;
+    font: inherit; font-size: .9rem; font-weight: 600; color: var(--ink); cursor: pointer; white-space: nowrap;
+  }
+  .cat-nav button:hover, .cat-nav button:focus-visible, .cat-nav button.on { background: var(--brown); border-color: var(--brown); color: #fff; outline: none; }
+  .prods { display: grid; gap: 22px; }
+  .prod { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; scroll-margin-top: 130px; }
+  .prod-head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; }
+  .prod h3 { margin: 0 0 8px; font-size: 1.35rem; }
+  .prod-head p { margin: 0; color: var(--muted); }
+  .prod-link { margin-top: 12px !important; }
+  .prod-link a { color: var(--brown); font-weight: 700; }
+  .prod-side { background: var(--cream); border-radius: 12px; padding: 16px 18px; }
+  .prod-side h4 { margin: 0 0 6px; font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--brown); }
+  .prod-side ul { margin: 0 0 14px; padding-left: 18px; }
+  .prod-side li { margin: 3px 0; }
+  .prod .gallery { margin-top: 20px; }
+  .gallery.wide1 { grid-template-columns: 1fr; }
+  .gallery.wide1 img { aspect-ratio: 21 / 9; }
+  @media (max-width: 760px) { .prod-head { grid-template-columns: 1fr; gap: 16px; } .prod { padding: 18px; } }
+  .order-steps { margin-top: 26px; background: var(--brown-dark); color: #fff; border-radius: var(--radius); padding: 24px; }
+  .order-steps h3 { margin: 0 0 10px; color: var(--gold); }
+  .order-steps ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+
   /* Company pages: photo banner + light pattern */
   main > .block.biz { padding-top: 0; }
   .biz-banner {
@@ -902,45 +933,191 @@
         </div>
         <img class="brand-logo" src="images/sewing/gwam-tailoring-logo.png" alt="GWAM Tailoring logo: two needles crossed over a gold button, with the words gwam, Excellent quality" width="591" height="600">
       </div>
-      <div class="grid">
-        <div class="item"><h4>Sewing machines</h4><p>Industrial and domestic sewing machines from many brands, including the JUKE 8700, 8700D, 747 overlock and 20U43 zigzag, and the Kingafire 81 overlock. Ask us for the model you need.</p></div>
-        <div class="item"><h4>Threads</h4><p>Sewing threads for everyday tailoring and production work.</p></div>
-        <div class="item"><h4>Zippers</h4><p>Zippers in many colours, for garments, bags and more.</p></div>
-        <div class="item"><h4>Needles</h4><p>Machine and hand needles.</p></div>
-        <div class="item"><h4>GWAM shoulder pads</h4><p>Our own GWAM brand shoulder pads, packed 50 pairs per bag.</p></div>
-        <div class="item"><h4>Interlining</h4><p>Woven interlining rolls in white and black.</p></div>
-        <div class="item"><h4>Snap button press</h4><p>Hand press machine with dies for fixing snap buttons.</p></div>
-        <div class="item"><h4>Pattern rulers</h4><p>Tailor's curve rulers for necklines, armholes, hips, trousers and jackets.</p></div>
-        <div class="item"><h4>GWAM buttons</h4><p>A wide range of fashion buttons under our own GWAM name.</p></div>
-        <div class="item"><h4>Lace and trims</h4><p>Embroidered lace trims and appliqu&eacute;s in gold, silver, white, black and beige.</p></div>
-        <div class="item"><h4>Overlock knives</h4><p>Golden Eagle replacement knives, 10 per box, including KR23, KR35, GN6 and 42046.</p></div>
-        <div class="item"><h4>GWAM tailor's chalk</h4><p>Our own brand of tailor's chalk for marking fabric.</p></div>
-        <div class="item"><h4>Dustless school chalk</h4><p>We also make dustless chalk for schools. <a href="#chalk">See school chalk</a></p></div>
-        <div class="item"><h4>Spare parts</h4><p>Sewing machine spare parts. Tell us your machine model and the part you need.</p></div>
-        <div class="item"><h4>Setup and training</h4><p>We can set up your machine and train you or your staff, at the customer's cost.</p></div>
-        <div class="item"><h4>Tailoring accessories</h4><p>Ask us for any other accessory you need, and we'll find it.</p></div>
+      <ul class="why" aria-label="Why buy from GWAM Tailoring">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>New machines only</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>6-month warranty on machines</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Our own GWAM brands</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Bulk and wholesale orders</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Setup and training available</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>Delivery in Dar es Salaam</li>
+      </ul>
+      <nav class="cat-nav" aria-label="Product categories">
+        <div class="cat-nav-inner">
+          <button type="button" data-go="t-machines">Sewing machines</button>
+          <button type="button" data-go="t-lace">Lace &amp; trims</button>
+          <button type="button" data-go="t-zippers">Zippers &amp; buttons</button>
+          <button type="button" data-go="t-pads">Shoulder pads &amp; interlining</button>
+          <button type="button" data-go="t-threads">Threads &amp; needles</button>
+          <button type="button" data-go="t-tools">Tailoring tools &amp; chalk</button>
+          <button type="button" data-go="t-parts">Spare parts &amp; overlock knives</button>
+        </div>
+      </nav>
+      <div class="prods">
+        <article class="prod" id="t-machines">
+          <div class="prod-head">
+            <div>
+              <h3>Sewing machines</h3>
+              <p>Industrial and domestic sewing machines from many brands. We sell new machines only, each with a 6-month warranty, and we can set up your machine and train you or your staff at the customer's cost.</p>
+            </div>
+            <div class="prod-side">
+              <h4>We stock</h4>
+              <ul>
+              <li>JUKE 8700 and 8700D industrial machines</li>
+              <li>JUKE 747 overlock</li>
+              <li>JUKE 20U43 zigzag</li>
+              <li>Kingafire 81 overlock</li>
+              <li>Treadle machines with stand</li>
+              <li>Any other model on request</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for sewing machines." href="#contact">Ask for a price</a>
+            </div>
+          </div>
+          <div class="gallery portrait five">
+            <figure><img src="images/sewing/juke-8700d.jpg" alt="JUKE 8700D industrial sewing machine with digital control panel" loading="lazy"><figcaption>JUKE 8700D</figcaption></figure>
+            <figure><img src="images/sewing/juke-8700.jpg" alt="JUKE 8700 industrial sewing machine" loading="lazy"><figcaption>JUKE 8700</figcaption></figure>
+            <figure><img src="images/sewing/juke-747-overlock.jpg" alt="JUKE 747 industrial overlock machine" loading="lazy"><figcaption>JUKE 747 overlock</figcaption></figure>
+            <figure><img src="images/sewing/juke-20u43-zigzag.jpg" alt="JUKE 20U43 industrial zigzag sewing machine" loading="lazy"><figcaption>JUKE 20U43 zigzag</figcaption></figure>
+            <figure><img src="images/sewing/kingafire-81-overlock.jpg" alt="Kingafire 81 overlock machine in the GWAM Tailoring shop" loading="lazy" style="object-position: center 70%"><figcaption>Kingafire 81 overlock</figcaption></figure>
+            <figure><img src="images/sewing/treadle-machine.jpg" alt="Treadle sewing machine on its stand in the GWAM Tailoring shop, with shelves of buttons behind" loading="lazy" style="object-position: center 30%"><figcaption>Treadle sewing machine with stand</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-lace">
+          <div class="prod-head">
+            <div>
+              <h3>Lace &amp; trims</h3>
+              <p>Embroidered lace trims and appliqu&eacute;s to decorate dresses and special-occasion wear.</p>
+            </div>
+            <div class="prod-side">
+              <h4>We stock</h4>
+              <ul>
+              <li>Beaded lace trim</li>
+              <li>3D flower lace trim</li>
+              <li>Rose lace trim</li>
+              <li>Sequinned lace appliqu&eacute;s</li>
+              <li>Colours: gold, silver, white, black and beige</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for lace and trims." href="#contact">Ask for a price</a>
+            </div>
+          </div>
+          <div class="gallery four">
+            <figure><img src="images/sewing/lace-trim.jpg" alt="Flower lace trims with gold beads in white, gold, black and beige" loading="lazy"><figcaption>Beaded lace trim</figcaption></figure>
+            <figure><img src="images/sewing/flower-lace-trim.jpg" alt="3D flower lace trims in black, gold, beige and white" loading="lazy"><figcaption>3D flower lace trim</figcaption></figure>
+            <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Rose lace trims in beige, black, gold and white" loading="lazy"><figcaption>Rose lace trim</figcaption></figure>
+            <figure><img src="images/sewing/lace-appliques.jpg" alt="Sequinned lace appliques in gold, white, black and silver" loading="lazy"><figcaption>Lace appliqu&eacute;s</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-zippers">
+          <div class="prod-head">
+            <div>
+              <h3>Zippers &amp; buttons</h3>
+              <p>Zippers in many colours for garments and bags, and a wide range of fashion buttons, including our own GWAM brand.</p>
+            </div>
+            <div class="prod-side">
+              <h4>We stock</h4>
+              <ul>
+              <li>Zippers in many colours</li>
+              <li>GWAM brand buttons</li>
+              <li>Fashion buttons in many styles</li>
+              <li>Bulk and wholesale quantities</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for zippers and buttons." href="#contact">Ask for a price</a>
+            </div>
+          </div>
+          <div class="gallery two">
+            <figure><img src="images/sewing/zippers.jpg" alt="Zippers in many colours laid out on a table" loading="lazy"><figcaption>Zippers in many colours</figcaption></figure>
+            <figure><img src="images/sewing/gwam-buttons-shelves.jpg" alt="Shelves of packed buttons in the GWAM Tailoring shop" loading="lazy"><figcaption>Buttons in our shop</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-pads">
+          <div class="prod-head">
+            <div>
+              <h3>Shoulder pads &amp; interlining</h3>
+              <p>Our own GWAM shoulder pads, and woven interlining to give collars, cuffs and jackets their shape.</p>
+            </div>
+            <div class="prod-side">
+              <h4>We stock</h4>
+              <ul>
+              <li>GWAM shoulder pads, 50 pairs per bag</li>
+              <li>Shoulder pads in white, grey and black</li>
+              <li>Woven interlining rolls in white and black</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for shoulder pads and interlining." href="#contact">Ask for a price</a>
+            </div>
+          </div>
+          <div class="gallery two">
+            <figure><img src="images/sewing/gwam-shoulder-pads.jpg" alt="Bags of GWAM brand shoulder pads, 50 pairs each, in white, grey and black" loading="lazy"><figcaption>GWAM shoulder pads</figcaption></figure>
+            <figure><img src="images/sewing/woven-interlining.jpg" alt="White and black rolls of woven interlining" loading="lazy"><figcaption>Woven interlining</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-threads">
+          <div class="prod-head">
+            <div>
+              <h3>Threads &amp; needles</h3>
+              <p>Sewing threads for everyday tailoring and production work, with machine and hand needles to match.</p>
+            </div>
+            <div class="prod-side">
+              <h4>We stock</h4>
+              <ul>
+              <li>Sewing threads</li>
+              <li>Machine needles</li>
+              <li>Hand needles</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for threads and needles." href="#contact">Ask for a price</a>
+            </div>
+          </div>
+        </article>
+        <article class="prod" id="t-tools">
+          <div class="prod-head">
+            <div>
+              <h3>Tailoring tools &amp; chalk</h3>
+              <p>The tools that make a tailor's work accurate and fast, including our own GWAM tailor's chalk.</p>
+              <p class="prod-link">Need chalk for a school? <a href="#chalk">See GWAM dustless school chalk</a></p>
+            </div>
+            <div class="prod-side">
+              <h4>We stock</h4>
+              <ul>
+              <li>Pattern curve rulers for necklines, armholes, hips, trousers and jackets</li>
+              <li>Snap button press with dies</li>
+              <li>GWAM tailor's chalk</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for tailoring tools and chalk." href="#contact">Ask for a price</a>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure><img src="images/sewing/pattern-rulers.jpg" alt="Set of tailor's pattern curve rulers" loading="lazy"><figcaption>Pattern rulers</figcaption></figure>
+            <figure><img src="images/sewing/snap-button-press.jpg" alt="Green hand snap button press machine with dies, in the GWAM Tailoring shop" loading="lazy" style="object-position: center 60%"><figcaption>Snap button press</figcaption></figure>
+            <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Box of GWAM brand chalk with the GWAM logo" loading="lazy" style="object-position: center 60%"><figcaption>GWAM chalk</figcaption></figure>
+          </div>
+        </article>
+        <article class="prod" id="t-parts">
+          <div class="prod-head">
+            <div>
+              <h3>Spare parts &amp; overlock knives</h3>
+              <p>Keep your machines running. Tell us your machine model and the part you need, and we'll check for you.</p>
+            </div>
+            <div class="prod-side">
+              <h4>We stock</h4>
+              <ul>
+              <li>Sewing machine spare parts</li>
+              <li>Golden Eagle overlock knives, 10 per box</li>
+              <li>Knife models KR23, KR35, GN6 and 42046</li>
+              </ul>
+              <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for spare parts and overlock knives." href="#contact">Ask for a price</a>
+            </div>
+          </div>
+          <div class="gallery wide1">
+            <figure><img src="images/sewing/overlock-knives.jpg" alt="Golden Eagle overlock knives KR23 and KR35 with their boxes" loading="lazy" style="object-position: left center"><figcaption>Golden Eagle overlock knives</figcaption></figure>
+          </div>
+        </article>
       </div>
-      <div class="gallery portrait five">
-        <figure><img src="images/sewing/juke-8700d.jpg" alt="JUKE 8700D industrial sewing machine with digital control panel" loading="lazy"><figcaption>JUKE 8700D</figcaption></figure>
-        <figure><img src="images/sewing/juke-8700.jpg" alt="JUKE 8700 industrial sewing machine" loading="lazy"><figcaption>JUKE 8700</figcaption></figure>
-        <figure><img src="images/sewing/juke-747-overlock.jpg" alt="JUKE 747 industrial overlock machine" loading="lazy"><figcaption>JUKE 747 overlock</figcaption></figure>
-        <figure><img src="images/sewing/juke-20u43-zigzag.jpg" alt="JUKE 20U43 industrial zigzag sewing machine" loading="lazy"><figcaption>JUKE 20U43 zigzag</figcaption></figure>
-        <figure><img src="images/sewing/kingafire-81-overlock.jpg" alt="Kingafire 81 overlock machine in the GWAM Tailoring shop" loading="lazy" style="object-position: center 70%"><figcaption>Kingafire 81 overlock</figcaption></figure>
-        <figure><img src="images/sewing/treadle-machine.jpg" alt="Treadle sewing machine on its stand in the GWAM Tailoring shop, with shelves of buttons behind" loading="lazy" style="object-position: center 30%"><figcaption>Treadle sewing machine with stand</figcaption></figure>
-      </div>
-      <div class="gallery portrait">
-        <figure><img src="images/sewing/gwam-shoulder-pads.jpg" alt="Bags of GWAM brand shoulder pads, 50 pairs each, in white, grey and black" loading="lazy"><figcaption>GWAM shoulder pads</figcaption></figure>
-        <figure><img src="images/sewing/woven-interlining.jpg" alt="White and black rolls of woven interlining" loading="lazy"><figcaption>Woven interlining</figcaption></figure>
-        <figure><img src="images/sewing/snap-button-press.jpg" alt="Green hand snap button press machine with dies, in the GWAM Tailoring shop" loading="lazy" style="object-position: center 60%"><figcaption>Snap button press</figcaption></figure>
-        <figure><img src="images/sewing/pattern-rulers.jpg" alt="Set of tailor's pattern curve rulers" loading="lazy"><figcaption>Pattern rulers</figcaption></figure>
-      </div>
-      <div class="gallery">
-        <figure><img src="images/sewing/zippers.jpg" alt="Zippers in many colours laid out on a table" loading="lazy"><figcaption>Zippers in many colours</figcaption></figure>
-        <figure><img src="images/sewing/lace-trim.jpg" alt="Flower lace trims with gold beads in white, gold, black and beige" loading="lazy"><figcaption>Beaded lace trim</figcaption></figure>
-        <figure><img src="images/sewing/flower-lace-trim.jpg" alt="3D flower lace trims in black, gold, beige and white" loading="lazy"><figcaption>3D flower lace trim</figcaption></figure>
-        <figure><img src="images/sewing/lace-appliques.jpg" alt="Sequinned lace appliques in gold, white, black and silver" loading="lazy"><figcaption>Lace appliqu&eacute;s</figcaption></figure>
-        <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Rose lace trims in beige, black, gold and white" loading="lazy"><figcaption>Rose lace trim</figcaption></figure>
-        <figure><img src="images/sewing/overlock-knives.jpg" alt="Golden Eagle overlock knives KR23 and KR35 with their boxes" loading="lazy" style="object-position: left center"><figcaption>Golden Eagle overlock knives</figcaption></figure>
+      <div class="order-steps">
+        <h3>How to order</h3>
+        <ol>
+          <li><strong>Choose</strong> your products, or tell us what you need.</li>
+          <li><strong>Ask for a price</strong> on WhatsApp or by phone: 0769 819 037 or 0677 860 979.</li>
+          <li><strong>Pay</strong> by M-Pesa, Mixx by Yas, Airtel Money, bank transfer or card at our shop.</li>
+          <li><strong>Collect or receive</strong> your order in Dar es Salaam, or through your transport agent.</li>
+        </ol>
       </div>
       <p class="note"><strong>Good to know:</strong> new machines come with a 6-month warranty. We sell new machines only. Bulk and wholesale orders are welcome.</p>
       <p class="note"><strong>Delivery:</strong> we deliver within Dar es Salaam. For customers elsewhere in Tanzania or East Africa, we deliver your order to your transport agent in Dar es Salaam, who sends it on to you. You can pay by M-Pesa, Mixx by Yas, Airtel Money or bank transfer.</p>
@@ -1679,6 +1856,12 @@
   // Language switch keeps the section you are looking at
   document.querySelectorAll("[data-lang-switch]").forEach(a => a.addEventListener("click", e => {
     e.preventDefault(); location.href = a.getAttribute("href") + location.hash;
+  }));
+
+  // Tailoring catalogue: category buttons scroll to their block
+  document.querySelectorAll(".cat-nav [data-go]").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll(".cat-nav [data-go]").forEach(x => x.classList.toggle("on", x === b));
+    document.getElementById(b.dataset.go).scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }));
 
   // Side menu (three lines, top left)
