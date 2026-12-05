@@ -2,14 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://gwamholdingstz.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gwamholdingstz.com/"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://gwamholdingstz.com/sw.html"/>
   </url>
   <url>
     <loc>https://gwamholdingstz.com/sw.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gwamholdingstz.com/"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://gwamholdingstz.com/sw.html"/>
+  </url>
+  <url>
+    <loc>https://gwamholdingstz.com/drone-spraying-tanzania.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gwamholdingstz.com/drone-spraying-tanzania.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://gwamholdingstz.com/unyunyiziaji-droni-tanzania.html"/>
+  </url>
+  <url>
+    <loc>https://gwamholdingstz.com/unyunyiziaji-droni-tanzania.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gwamholdingstz.com/drone-spraying-tanzania.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://gwamholdingstz.com/unyunyiziaji-droni-tanzania.html"/>
+  </url>
+  <url>
+    <loc>https://gwamholdingstz.com/sewing-machines-dar-es-salaam.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gwamholdingstz.com/sewing-machines-dar-es-salaam.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://gwamholdingstz.com/cherehani-dar-es-salaam.html"/>
+  </url>
+  <url>
+    <loc>https://gwamholdingstz.com/cherehani-dar-es-salaam.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gwamholdingstz.com/sewing-machines-dar-es-salaam.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://gwamholdingstz.com/cherehani-dar-es-salaam.html"/>
   </url>
 </urlset>

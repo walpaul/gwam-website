@@ -401,7 +401,12 @@
     "Pay": "Lipa",
     "by M-Pesa, Mixx by Yas, Airtel Money, bank transfer or card at our shop.": "kwa M-Pesa, Mixx by Yas, Airtel Money, uhamisho wa benki au kadi dukani kwetu.",
     "Collect or receive": "Chukua au pokea",
-    "your order in Dar es Salaam, or through your transport agent.": "oda yako Dar es Salaam, au kupitia wakala wako wa usafirishaji."
+    "your order in Dar es Salaam, or through your transport agent.": "oda yako Dar es Salaam, au kupitia wakala wako wa usafirishaji.",
+    "Popular:": "Maarufu:",
+    "Drone spraying in Tanzania": "Kunyunyizia kwa droni Tanzania",
+    "Sewing machines in Dar es Salaam": "Cherehani Dar es Salaam",
+    "More about our drone spraying service &rarr;": "Zaidi kuhusu huduma yetu ya kunyunyizia kwa droni &rarr;",
+    "Sewing machines in Dar es Salaam: warranty, models and FAQ &rarr;": "Cherehani Dar es Salaam: dhamana, modeli na maswali &rarr;"
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -535,6 +540,14 @@
     [
       "\"Hello GWAM, \"",
       "\"Habari GWAM, \""
+    ],
+    [
+      "href=\"drone-spraying-tanzania.html\"",
+      "href=\"unyunyiziaji-droni-tanzania.html\""
+    ],
+    [
+      "href=\"sewing-machines-dar-es-salaam.html\"",
+      "href=\"cherehani-dar-es-salaam.html\""
     ]
   ]
 }
