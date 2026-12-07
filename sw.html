@@ -669,6 +669,31 @@
   @media (max-width: 640px) { .chalk-band-inner { grid-template-columns: 1fr; gap: 18px; } .chalk-band-inner img { width: 100%; height: 200px; } }
   #chalk { background: radial-gradient(circle, rgba(195,147,71,.22) 1.5px, transparent 1.6px) 0 0 / 22px 22px, var(--cream); }
 
+  /* Click-to-open cards */
+  .acc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); grid-auto-flow: dense; gap: 14px; margin-bottom: 8px; }
+  .acc { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; scroll-margin-top: 130px; }
+  .acc[open] { grid-column: 1 / -1; box-shadow: 0 10px 26px rgba(46,26,14,.12); border-color: var(--gold); }
+  .acc summary { list-style: none; cursor: pointer; display: block; }
+  .acc summary::-webkit-details-marker { display: none; }
+  .acc-thumb { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+  .acc-thumb.ph { display: grid; place-items: center; background: linear-gradient(135deg, var(--brown-dark), var(--brown)); color: var(--gold); font-size: 3rem; font-weight: 800; }
+  .acc-label { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px 14px; }
+  .acc-title { font-weight: 700; font-size: 1.05rem; color: var(--ink); }
+  .acc-more, .acc-less { font-weight: 700; font-size: .9rem; color: var(--brown); }
+  .acc-less { display: none; }
+  .acc[open] .acc-more { display: none; }
+  .acc[open] .acc-less { display: inline; }
+  .acc[open] summary { display: grid; grid-template-columns: 160px 1fr; align-items: center; border-bottom: 1px solid var(--line); }
+  .acc[open] .acc-thumb { aspect-ratio: 16 / 10; height: 100%; }
+  .acc[open] .acc-thumb.ph { font-size: 2rem; }
+  .acc summary:hover .acc-more, .acc summary:focus-visible .acc-more { text-decoration: underline; }
+  .acc summary:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+  .acc-body { padding: 18px 20px 22px; }
+  .acc-body > p { margin: 0 0 12px; color: var(--muted); }
+  .acc-body .gallery { margin: 14px 0 16px; }
+  .acc-link { color: var(--brown); font-weight: 700; }
+  @media (max-width: 560px) { .acc-grid { grid-template-columns: 1fr 1fr; gap: 10px; } .acc-label { padding: 10px 12px 12px; } .acc-title { font-size: .95rem; } .acc[open] summary { grid-template-columns: 110px 1fr; } }
+
   /* Tailoring catalogue */
   .why { list-style: none; margin: 8px 0 22px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
   .why li { display: flex; align-items: center; gap: 7px; font-weight: 600; font-size: .93rem; color: var(--brown-dark); }
@@ -956,14 +981,15 @@
           <button type="button" data-go="t-parts">Vipuri na visu vya overlock</button>
         </div>
       </nav>
-      <div class="prods">
-        <article class="prod" id="t-machines">
-          <div class="prod-head">
-            <div>
-              <h3>Cherehani</h3>
-              <p>Cherehani za viwandani na za nyumbani za aina nyingi. Tunauza cherehani mpya tu, kila moja na dhamana ya miezi 6, na tunaweza kukufungia cherehani na kukufundisha wewe au wafanyakazi wako kwa gharama ya mteja.</p>
-            </div>
-            <div class="prod-side">
+      <div class="acc-grid prods">
+        <details class="acc" id="t-machines">
+          <summary><img class="acc-thumb" src="images/sewing/juke-8700d.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Cherehani</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Cherehani za viwandani na za nyumbani za aina nyingi. Tunauza cherehani mpya tu, kila moja na dhamana ya miezi 6, na tunaweza kukufungia cherehani na kukufundisha wewe au wafanyakazi wako kwa gharama ya mteja.</p>
+              </div>
+              <div class="prod-side">
               <h4>Tunauza</h4>
               <ul>
               <li>JUKE 8700 and 8700D industrial machines</li>
@@ -975,8 +1001,8 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya cherehani." href="#contact">Uliza bei</a>
             </div>
-          </div>
-          <div class="gallery portrait five">
+            </div>
+            <div class="gallery portrait five">
             <figure><img src="images/sewing/juke-8700d.jpg" alt="Cherehani ya viwandani JUKE 8700D yenye paneli ya kidijitali" loading="lazy"><figcaption>JUKE 8700D</figcaption></figure>
             <figure><img src="images/sewing/juke-8700.jpg" alt="Cherehani ya viwandani JUKE 8700" loading="lazy"><figcaption>JUKE 8700</figcaption></figure>
             <figure><img src="images/sewing/juke-747-overlock.jpg" alt="Mashine ya overlock ya viwandani JUKE 747" loading="lazy"><figcaption>JUKE 747 overlock</figcaption></figure>
@@ -984,14 +1010,16 @@
             <figure><img src="images/sewing/kingafire-81-overlock.jpg" alt="Mashine ya overlock Kingafire 81 dukani GWAM Tailoring" loading="lazy" style="object-position: center 70%"><figcaption>Kingafire 81 overlock</figcaption></figure>
             <figure><img src="images/sewing/treadle-machine.jpg" alt="Cherehani ya kukanyaga na meza yake dukani GWAM Tailoring, na rafu za vifungo nyuma" loading="lazy" style="object-position: center 30%"><figcaption>Cherehani ya kukanyaga na meza yake</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-lace">
-          <div class="prod-head">
-            <div>
-              <h3>Lesi na mapambo</h3>
-              <p>Lesi zilizodariziwa na mapambo ya kubandika kwa kupamba magauni na mavazi ya sherehe.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-lace">
+          <summary><img class="acc-thumb" src="images/sewing/lace-trim.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Lesi na mapambo</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Lesi zilizodariziwa na mapambo ya kubandika kwa kupamba magauni na mavazi ya sherehe.</p>
+              </div>
+              <div class="prod-side">
               <h4>Tunauza</h4>
               <ul>
               <li>Lesi yenye shanga</li>
@@ -1002,21 +1030,23 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya lesi na mapambo." href="#contact">Uliza bei</a>
             </div>
-          </div>
-          <div class="gallery four">
+            </div>
+            <div class="gallery four">
             <figure><img src="images/sewing/lace-trim.jpg" alt="Lesi za maua zenye shanga za dhahabu, rangi nyeupe, dhahabu, nyeusi na beji" loading="lazy"><figcaption>Lesi yenye shanga</figcaption></figure>
             <figure><img src="images/sewing/flower-lace-trim.jpg" alt="Lesi za maua ya 3D, rangi nyeusi, dhahabu, beji na nyeupe" loading="lazy"><figcaption>Lesi ya maua ya 3D</figcaption></figure>
             <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Lesi za waridi, rangi ya beji, nyeusi, dhahabu na nyeupe" loading="lazy"><figcaption>Lesi ya waridi</figcaption></figure>
             <figure><img src="images/sewing/lace-appliques.jpg" alt="Mapambo ya lesi yenye vimeta, rangi ya dhahabu, nyeupe, nyeusi na fedha" loading="lazy"><figcaption>Mapambo ya lesi ya kubandika</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-zippers">
-          <div class="prod-head">
-            <div>
-              <h3>Zipu na vifungo</h3>
-              <p>Zipu za rangi nyingi kwa nguo na mabegi, na aina nyingi za vifungo vya mitindo, vikiwemo vya chapa yetu ya GWAM.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-zippers">
+          <summary><img class="acc-thumb" src="images/sewing/zippers.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Zipu na vifungo</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Zipu za rangi nyingi kwa nguo na mabegi, na aina nyingi za vifungo vya mitindo, vikiwemo vya chapa yetu ya GWAM.</p>
+              </div>
+              <div class="prod-side">
               <h4>Tunauza</h4>
               <ul>
               <li>Zipu za rangi nyingi</li>
@@ -1026,19 +1056,21 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya zipu na vifungo." href="#contact">Uliza bei</a>
             </div>
-          </div>
-          <div class="gallery two">
+            </div>
+            <div class="gallery two">
             <figure><img src="images/sewing/zippers.jpg" alt="Zipu za rangi nyingi zimepangwa mezani" loading="lazy"><figcaption>Zipu za rangi nyingi</figcaption></figure>
             <figure><img src="images/sewing/gwam-buttons-shelves.jpg" alt="Rafu za vifungo vilivyofungwa dukani GWAM Tailoring" loading="lazy"><figcaption>Vifungo dukani kwetu</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-pads">
-          <div class="prod-head">
-            <div>
-              <h3>Pedi za mabega na interlining</h3>
-              <p>Pedi za mabega za chapa yetu ya GWAM, na interlining ya kufuma inayozipa kola, mikono na makoti umbo lake.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-pads">
+          <summary><img class="acc-thumb" src="images/sewing/gwam-shoulder-pads.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Pedi za mabega na interlining</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Pedi za mabega za chapa yetu ya GWAM, na interlining ya kufuma inayozipa kola, mikono na makoti umbo lake.</p>
+              </div>
+              <div class="prod-side">
               <h4>Tunauza</h4>
               <ul>
               <li>Pedi za mabega za GWAM, jozi 50 kwa mfuko</li>
@@ -1047,19 +1079,21 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya pedi za mabega na interlining." href="#contact">Uliza bei</a>
             </div>
-          </div>
-          <div class="gallery two">
+            </div>
+            <div class="gallery two">
             <figure><img src="images/sewing/gwam-shoulder-pads.jpg" alt="Mifuko ya pedi za mabega za GWAM, jozi 50 kila mmoja, rangi nyeupe, kijivu na nyeusi" loading="lazy"><figcaption>Pedi za mabega za GWAM</figcaption></figure>
             <figure><img src="images/sewing/woven-interlining.jpg" alt="Jora nyeupe na nyeusi za interlining ya kufuma" loading="lazy"><figcaption>Interlining ya kufuma</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-threads">
-          <div class="prod-head">
-            <div>
-              <h3>Nyuzi na sindano</h3>
-              <p>Nyuzi za kushonea kwa kazi za kila siku na uzalishaji, pamoja na sindano za cherehani na za mkono.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-threads">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Nyuzi na sindano</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Nyuzi za kushonea kwa kazi za kila siku na uzalishaji, pamoja na sindano za cherehani na za mkono.</p>
+              </div>
+              <div class="prod-side">
               <h4>Tunauza</h4>
               <ul>
               <li>Nyuzi za kushonea</li>
@@ -1068,16 +1102,18 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya nyuzi na sindano." href="#contact">Uliza bei</a>
             </div>
-          </div>
-        </article>
-        <article class="prod" id="t-tools">
-          <div class="prod-head">
-            <div>
-              <h3>Zana za ushonaji na chaki</h3>
-              <p>Zana zinazofanya kazi ya fundi iwe sahihi na ya haraka, ikiwemo chaki yetu ya fundi ya GWAM.</p>
-              <p class="prod-link">Unahitaji chaki kwa shule? <a href="#chalk">Tazama chaki za shule za GWAM zisizo na vumbi</a></p>
             </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-tools">
+          <summary><img class="acc-thumb" src="images/sewing/pattern-rulers.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Zana za ushonaji na chaki</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Zana zinazofanya kazi ya fundi iwe sahihi na ya haraka, ikiwemo chaki yetu ya fundi ya GWAM.</p>
+                <p class="prod-link">Unahitaji chaki kwa shule? <a href="#chalk">Tazama chaki za shule za GWAM zisizo na vumbi</a></p>
+              </div>
+              <div class="prod-side">
               <h4>Tunauza</h4>
               <ul>
               <li>Rula za mikunjo kwa shingo, mikono, nyonga, suruali na koti</li>
@@ -1086,20 +1122,22 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya zana za ushonaji na chaki." href="#contact">Uliza bei</a>
             </div>
-          </div>
-          <div class="gallery">
+            </div>
+            <div class="gallery">
             <figure><img src="images/sewing/pattern-rulers.jpg" alt="Seti ya rula za mitindo za fundi" loading="lazy"><figcaption>Rula za mitindo</figcaption></figure>
             <figure><img src="images/sewing/snap-button-press.jpg" alt="Mashine ya kijani ya kubandika vifungo pamoja na vipande vyake, dukani GWAM Tailoring" loading="lazy" style="object-position: center 60%"><figcaption>Mashine ya kubandika vifungo</figcaption></figure>
             <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Boksi la chaki za chapa ya GWAM lenye nembo ya GWAM" loading="lazy" style="object-position: center 60%"><figcaption>Chaki za GWAM</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-parts">
-          <div class="prod-head">
-            <div>
-              <h3>Vipuri na visu vya overlock</h3>
-              <p>Weka cherehani zako zikifanya kazi. Tuambie modeli ya cherehani yako na kipuri unachohitaji, nasi tutakuangalizia.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-parts">
+          <summary><img class="acc-thumb" src="images/sewing/overlock-knives.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Vipuri na visu vya overlock</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Weka cherehani zako zikifanya kazi. Tuambie modeli ya cherehani yako na kipuri unachohitaji, nasi tutakuangalizia.</p>
+              </div>
+              <div class="prod-side">
               <h4>Tunauza</h4>
               <ul>
               <li>Vipuri vya cherehani</li>
@@ -1108,11 +1146,12 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Habari GWAM Tailoring, naomba bei ya vipuri na visu vya overlock." href="#contact">Uliza bei</a>
             </div>
-          </div>
-          <div class="gallery wide1">
+            </div>
+            <div class="gallery wide1">
             <figure><img src="images/sewing/overlock-knives.jpg" alt="Visu vya overlock vya Golden Eagle KR23 na KR35 pamoja na maboksi yake" loading="lazy" style="object-position: left center"><figcaption>Visu vya overlock vya Golden Eagle</figcaption></figure>
           </div>
-        </article>
+          </div>
+        </details>
       </div>
       <div class="order-steps">
         <h3>Jinsi ya kuagiza</h3>
@@ -1141,23 +1180,70 @@
     </div>
     <div class="wrap">
       <p class="lead">Kuanzia kupima udongo hadi siku ya mavuno, tumia huduma zetu za trekta, upandaji, unyunyiziaji kwa droni na upimaji pale unapozihitaji.</p>
-      <div class="grid">
-        <div class="item"><h4>Huduma za trekta</h4><p>Tunaendesha trekta shambani kwako, kwa mwendeshaji wetu.</p></div>
-        <div class="item"><h4>Kupanda mpunga</h4><p>Tunakupandia mpunga wako.</p></div>
-        <div class="item"><h4>Kuvuna</h4><p>Tunakuvunia mazao yako.</p></div>
-        <div class="item"><h4>Kunyunyizia kwa droni</h4><p>Mbolea, viuatilifu na virutubisho vinanyunyiziwa kwa droni.</p></div>
-        <div class="item"><h4>Kupima udongo</h4><p>Tunapima udongo wako shambani kabla hujapanda.</p></div>
-        <div class="item"><h4>Kupima unyevu wa nafaka</h4><p>Tunapima unyevu wa nafaka zako wakati wa mavuno na kabla ya kuhifadhi.</p></div>
-      </div>
-      <div class="gallery">
-        <figure class="wide"><img src="images/farming/rice-harvest.jpg" alt="Mavuno ya mpunga: mashine ya kuvunia inamimina mpunga huku timu ikijaza magunia na kuyapakia kwenye tela la trekta" loading="lazy" style="object-position: center 65%"><figcaption>Siku ya mavuno ya mpunga: mashine ya kuvunia, timu na trekta kazini</figcaption></figure>
-        <figure><img src="images/farming/tractor.jpg" alt="Trekta la bluu la Lovol la GWAM likiwa chini ya mti" loading="lazy"><figcaption>Trekta letu</figcaption></figure>
-        <figure><img src="images/farming/watermelon-harvest.jpg" alt="Rundo kubwa la matikiti maji yaliyovunwa juu ya turubai" loading="lazy"><figcaption>Mavuno ya tikiti maji</figcaption></figure>
-        <figure><img src="images/farming/watermelon-measured.jpg" alt="Tikiti maji likipimwa kwa tepu, urefu zaidi ya sm 30" loading="lazy"><figcaption>Kupima ukubwa wakati wa mavuno</figcaption></figure>
-        <figure><img src="images/farming/rice-paddy-bags.jpg" alt="Magunia ya mpunga ghalani" loading="lazy"><figcaption>Mpunga ghalani</figcaption></figure>
-        <figure><img src="images/farming/soil-testing.jpg" alt="Kipimo cha udongo cha mkononi kikisoma shambani" loading="lazy"><figcaption>Kupima udongo shambani</figcaption></figure>
-        <figure><img src="images/farming/grain-moisture.jpg" alt="Kipimo cha unyevu wa nafaka kikionyesha unyevu wa 7.4%" loading="lazy"><figcaption>Kupima unyevu wa nafaka</figcaption></figure>
-        <figure class="wide"><img src="images/farming/power-tiller.jpg" alt="Trekta la mkono (power tiller) lenye rotari" loading="lazy" style="object-position: center 55%"><figcaption>Power tiller (trekta la mkono)</figcaption></figure>
+      <div class="acc-grid">
+        <details class="acc" id="f-tractor-services">
+          <summary><img class="acc-thumb" src="images/farming/tractor.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Huduma za trekta</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Tunaendesha trekta shambani kwako, kwa mwendeshaji wetu.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/tractor.jpg" alt="Trekta la bluu la Lovol la GWAM likiwa chini ya mti" loading="lazy"><figcaption>Trekta letu</figcaption></figure>
+              <figure><img src="images/farming/power-tiller.jpg" alt="Trekta la mkono (power tiller) lenye rotari" loading="lazy" style="object-position: center 55%"><figcaption>Power tiller (trekta la mkono)</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba kuagiza huduma ya huduma za trekta." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="f-rice-paddy-planting">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Kupanda mpunga</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Tunakupandia mpunga wako.</p>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba kuagiza huduma ya kupanda mpunga." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="f-harvesting">
+          <summary><img class="acc-thumb" src="images/farming/rice-harvest.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Kuvuna</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Tunakuvunia mazao yako.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/rice-harvest.jpg" alt="Mavuno ya mpunga: mashine ya kuvunia inamimina mpunga huku timu ikijaza magunia na kuyapakia kwenye tela la trekta" loading="lazy" style="object-position: center 65%"><figcaption>Siku ya mavuno ya mpunga: mashine ya kuvunia, timu na trekta kazini</figcaption></figure>
+              <figure><img src="images/farming/watermelon-harvest.jpg" alt="Rundo kubwa la matikiti maji yaliyovunwa juu ya turubai" loading="lazy"><figcaption>Mavuno ya tikiti maji</figcaption></figure>
+              <figure><img src="images/farming/watermelon-measured.jpg" alt="Tikiti maji likipimwa kwa tepu, urefu zaidi ya sm 30" loading="lazy"><figcaption>Kupima ukubwa wakati wa mavuno</figcaption></figure>
+              <figure><img src="images/farming/rice-paddy-bags.jpg" alt="Magunia ya mpunga ghalani" loading="lazy"><figcaption>Mpunga ghalani</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba kuagiza huduma ya kuvuna." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="f-drone-spraying">
+          <summary><img class="acc-thumb" src="images/rentals/drone-operator.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Kunyunyizia kwa droni</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Mbolea, viuatilifu na virutubisho vinanyunyiziwa kwa droni.</p>
+            <p><a class="acc-link" href="unyunyiziaji-droni-tanzania.html">Zaidi kuhusu huduma yetu ya kunyunyizia kwa droni &rarr;</a></p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/drone-operator.jpg" alt="Mwendeshaji wa GWAM akiwa na rimoti, akiandaa droni ya kunyunyizia shambani" loading="lazy"><figcaption>Mwendeshaji wetu na droni ya kunyunyizia</figcaption></figure>
+              <figure><img src="images/rentals/spray-drone.jpg" style="object-position: 0% center" alt="Droni ya kilimo ya kunyunyizia tayari kuruka shambani" loading="lazy"><figcaption>Droni ya kunyunyizia tayari kuruka</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba kuagiza huduma ya kunyunyizia kwa droni." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="f-soil-testing">
+          <summary><img class="acc-thumb" src="images/farming/soil-testing.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Kupima udongo</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Tunapima udongo wako shambani kabla hujapanda.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/soil-testing.jpg" alt="Kipimo cha udongo cha mkononi kikisoma shambani" loading="lazy"><figcaption>Kupima udongo shambani</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba kuagiza huduma ya kupima udongo." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="f-grain-moisture-testing">
+          <summary><img class="acc-thumb" src="images/farming/grain-moisture.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Kupima unyevu wa nafaka</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Tunapima unyevu wa nafaka zako wakati wa mavuno na kabla ya kuhifadhi.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/grain-moisture.jpg" alt="Kipimo cha unyevu wa nafaka kikionyesha unyevu wa 7.4%" loading="lazy"><figcaption>Kupima unyevu wa nafaka</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba kuagiza huduma ya kupima unyevu wa nafaka." href="#contact">Uliza bei</a>
+          </div>
+        </details>
       </div>
       <p class="note"><strong>Tunapofanya kazi:</strong> huduma zetu za kilimo zinapatikana popote Tanzania.</p>
       <p class="note"><a href="unyunyiziaji-droni-tanzania.html"><strong>Zaidi kuhusu huduma yetu ya kunyunyizia kwa droni &rarr;</strong></a></p>
@@ -1178,16 +1264,42 @@
     </div>
     <div class="wrap">
       <p class="lead">Kwa vifaa vya upimaji vya GPS, tunapima ardhi yako kwa usahihi na kusaidia mradi wako kuanzia upimaji hadi uhandisi na tathmini ya mazingira.</p>
-      <div class="grid">
-        <div class="item"><h4>Upimaji ardhi</h4><p>Upimaji ardhi kwa GPS kwa viwanja, mashamba na miradi.</p></div>
-        <div class="item"><h4>Upimaji wa topografia</h4><p>Miinuko na sura ya ardhi hupimwa kwa ajili ya mipango na michoro.</p></div>
-        <div class="item"><h4>Uhandisi</h4><p>Msaada wa kiuhandisi kwa mradi wako.</p></div>
-        <div class="item"><h4>Tathmini ya athari kwa mazingira</h4><p>Tathmini ya mazingira (EIA) kwa miradi inayoihitaji.</p></div>
-      </div>
-      <div class="gallery">
-        <figure><img src="images/surveying/chcnav-gnss-kit.jpg" alt="Vipokezi vya GNSS vya CHCNAV na kidhibiti chake ndani ya masanduku" loading="lazy"><figcaption>Vipokezi vya GNSS vya CHCNAV</figcaption></figure>
-        <figure><img src="images/surveying/gnss-kit-field.jpg" alt="Vifaa vya upimaji vya GNSS ndani ya gari, tayari kwa kazi" loading="lazy"><figcaption>Vifaa vya upimaji, tayari kwa kazi</figcaption></figure>
-        <figure><img src="images/surveying/gnss-base-tripod.jpg" alt="Kituo cha GNSS cha CHCNAV juu ya tripodi, kikitazama eneo la ujenzi" loading="lazy" style="object-position: center 30%"><figcaption>Kituo cha GNSS kazini</figcaption></figure>
+      <div class="acc-grid">
+        <details class="acc" id="s-land-surveying">
+          <summary><img class="acc-thumb" src="images/surveying/chcnav-gnss-kit.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Upimaji ardhi</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Upimaji ardhi kwa GPS kwa viwanja, mashamba na miradi.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/surveying/chcnav-gnss-kit.jpg" alt="Vipokezi vya GNSS vya CHCNAV na kidhibiti chake ndani ya masanduku" loading="lazy"><figcaption>Vipokezi vya GNSS vya CHCNAV</figcaption></figure>
+              <figure><img src="images/surveying/gnss-kit-field.jpg" alt="Vifaa vya upimaji vya GNSS ndani ya gari, tayari kwa kazi" loading="lazy"><figcaption>Vifaa vya upimaji, tayari kwa kazi</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya upimaji ardhi." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="s-topographic-surveys">
+          <summary><img class="acc-thumb" src="images/surveying/gnss-base-tripod.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Upimaji wa topografia</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Miinuko na sura ya ardhi hupimwa kwa ajili ya mipango na michoro.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/surveying/gnss-base-tripod.jpg" alt="Kituo cha GNSS cha CHCNAV juu ya tripodi, kikitazama eneo la ujenzi" loading="lazy" style="object-position: center 30%"><figcaption>Kituo cha GNSS kazini</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya upimaji wa topografia." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="s-engineering">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Uhandisi</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Msaada wa kiuhandisi kwa mradi wako.</p>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya uhandisi." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="s-environmental-impact-assessment">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Tathmini ya athari kwa mazingira</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Tathmini ya mazingira (EIA) kwa miradi inayoihitaji.</p>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya tathmini ya athari kwa mazingira." href="#contact">Uliza bei</a>
+          </div>
+        </details>
       </div>
       <p class="note"><strong>Tunapofanya kazi:</strong> huduma zetu za upimaji na uhandisi zinapatikana popote Tanzania.</p>
       <p class="note"><strong>Kabla ya upimaji:</strong> tafadhali andaa mkataba wa mauziano, barua kutoka ofisi ya kijiji, na nyaraka zinazoonyesha umiliki wa awali. Wapimaji wetu wamethibitishwa. Muda wa upimaji unategemea mahali eneo lilipo. Tunaweza pia kukusaidia katika mchakato wa hati miliki, kwa gharama ya ziada.</p>
@@ -1206,24 +1318,88 @@
     </div>
     <div class="wrap">
       <p class="lead">Kodisha mtambo kwa msimu mmoja au mradi mmoja, au nunua wako mwenyewe: tunaagiza mitambo kutoka nje na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji.</p>
-      <div class="grid">
-        <div class="item"><h4>Nunua mtambo</h4><p>Tunaagiza mitambo wenyewe kutoka nje na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji: matrekta, power tiller, loader na mingineyo.</p></div>
-        <div class="item"><h4>Matrekta</h4><p>Matrekta ya kulima na kazi za shambani, pamoja na zana kama plau ya diski au rotavata.</p></div>
-        <div class="item"><h4>Wheel loader</h4><p>Wheel loader za kuhamisha udongo, mchanga, kokoto na vifaa.</p></div>
-        <div class="item"><h4>Mashine za kuvunia</h4><p>Mashine za kuvunia mazao yako.</p></div>
-        <div class="item"><h4>Backhoe loader</h4><p>Backhoe loader za kuchimba mitaro na misingi, na kupakia.</p></div>
-        <div class="item"><h4>Ekskaveta</h4><p>Ekskaveta za kuchimba, kazi za udongo na kusafisha eneo.</p></div>
-        <div class="item"><h4>Droni za kunyunyizia</h4><p>Droni za kunyunyizia mbolea, viuatilifu na virutubisho.</p></div>
-        <div class="item"><h4>Vifaa vya GNSS</h4><p>Vifaa vya upimaji vya GNSS / GPS.</p></div>
-      </div>
-      <div class="gallery three">
-        <figure class="wide"><img src="images/rentals/wheel-loader-clearing.jpg" alt="Wheel loader AOCHEN LT30 ikisafisha vichaka kwenye eneo la kazi" loading="lazy" style="object-position: center 60%"><figcaption>Wheel loader ikisafisha ardhi</figcaption></figure>
-        <figure><img src="images/rentals/tractor-disc-plough.jpg" alt="Trekta la Swaraj 855 FE 4x4 na plau ya diski shambani" loading="lazy"><figcaption>Trekta na plau ya diski</figcaption></figure>
-        <figure><img src="images/rentals/tractor-rotavator.jpg" alt="Trekta la bluu na rotavata nyekundu shambani" loading="lazy" style="object-position: 60% center"><figcaption>Trekta na rotavata</figcaption></figure>
-        <figure><img src="images/rentals/drone-operator.jpg" alt="Mwendeshaji wa GWAM akiwa na rimoti, akiandaa droni ya kunyunyizia shambani" loading="lazy"><figcaption>Mwendeshaji wetu na droni ya kunyunyizia</figcaption></figure>
-        <figure><img style="object-position: 0% center" src="images/rentals/spray-drone.jpg" alt="Droni ya kilimo ya kunyunyizia tayari kuruka shambani" loading="lazy"><figcaption>Droni ya kunyunyizia tayari kuruka</figcaption></figure>
-        <figure><img src="images/rentals/harvester-in-field.jpg" alt="Mashine ya kuvunia ikimimina mpunga shambani" loading="lazy" style="object-position: 20% center"><figcaption>Mashine ya kuvunia shambani</figcaption></figure>
-        <figure><img src="images/rentals/backhoe-loader.jpg" alt="Backhoe loader JCB 4CX kwenye eneo la kazi" loading="lazy" style="object-position: 40% center"><figcaption>Backhoe loader JCB 4CX</figcaption></figure>
+      <div class="acc-grid">
+        <details class="acc" id="r-buy-a-machine">
+          <summary><img class="acc-thumb" src="images/farming/power-tiller.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Nunua mtambo</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Tunaagiza mitambo wenyewe kutoka nje na tunaweza kukutafutia mtambo wowote kampuni yako inaouhitaji: matrekta, power tiller, loader na mingineyo.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/power-tiller.jpg" alt="Trekta la mkono (power tiller) lenye rotari" loading="lazy" style="object-position: center 55%"><figcaption>Power tiller (trekta la mkono)</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba kununua mtambo." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="r-tractors">
+          <summary><img class="acc-thumb" src="images/rentals/tractor-disc-plough.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Matrekta</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Matrekta ya kulima na kazi za shambani, pamoja na zana kama plau ya diski au rotavata.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/tractor-disc-plough.jpg" alt="Trekta la Swaraj 855 FE 4x4 na plau ya diski shambani" loading="lazy"><figcaption>Trekta na plau ya diski</figcaption></figure>
+              <figure><img src="images/rentals/tractor-rotavator.jpg" alt="Trekta la bluu na rotavata nyekundu shambani" loading="lazy" style="object-position: 60% center"><figcaption>Trekta na rotavata</figcaption></figure>
+              <figure><img src="images/farming/tractor.jpg" alt="Trekta la bluu la Lovol la GWAM likiwa chini ya mti" loading="lazy"><figcaption>Trekta letu</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya kukodisha matrekta." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="r-wheel-loaders">
+          <summary><img class="acc-thumb" src="images/rentals/wheel-loader-clearing.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Wheel loader</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Wheel loader za kuhamisha udongo, mchanga, kokoto na vifaa.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/wheel-loader-clearing.jpg" alt="Wheel loader AOCHEN LT30 ikisafisha vichaka kwenye eneo la kazi" loading="lazy" style="object-position: center 60%"><figcaption>Wheel loader ikisafisha ardhi</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya kukodisha wheel loader." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="r-harvesters">
+          <summary><img class="acc-thumb" src="images/rentals/harvester-in-field.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Mashine za kuvunia</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Mashine za kuvunia mazao yako.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/harvester-in-field.jpg" alt="Mashine ya kuvunia ikimimina mpunga shambani" loading="lazy" style="object-position: 20% center"><figcaption>Mashine ya kuvunia shambani</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya kukodisha mashine za kuvunia." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="r-backhoe-loaders">
+          <summary><img class="acc-thumb" src="images/rentals/backhoe-loader.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Backhoe loader</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Backhoe loader za kuchimba mitaro na misingi, na kupakia.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/backhoe-loader.jpg" alt="Backhoe loader JCB 4CX kwenye eneo la kazi" loading="lazy" style="object-position: 40% center"><figcaption>Backhoe loader JCB 4CX</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya kukodisha backhoe loader." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="r-excavators">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Ekskaveta</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Ekskaveta za kuchimba, kazi za udongo na kusafisha eneo.</p>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya kukodisha ekskaveta." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="r-spray-drones">
+          <summary><img class="acc-thumb" src="images/rentals/drone-operator.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Droni za kunyunyizia</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Droni za kunyunyizia mbolea, viuatilifu na virutubisho.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/drone-operator.jpg" alt="Mwendeshaji wa GWAM akiwa na rimoti, akiandaa droni ya kunyunyizia shambani" loading="lazy"><figcaption>Mwendeshaji wetu na droni ya kunyunyizia</figcaption></figure>
+              <figure><img src="images/rentals/spray-drone.jpg" style="object-position: 0% center" alt="Droni ya kilimo ya kunyunyizia tayari kuruka shambani" loading="lazy"><figcaption>Droni ya kunyunyizia tayari kuruka</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya kukodisha droni za kunyunyizia." href="#contact">Uliza bei</a>
+          </div>
+        </details>
+        <details class="acc" id="r-gnss-equipment">
+          <summary><img class="acc-thumb" src="images/surveying/chcnav-gnss-kit.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Vifaa vya GNSS</span><span class="acc-more">Angalia zaidi &rarr;</span><span class="acc-less">Funga maelezo</span></span></summary>
+          <div class="acc-body">
+            <p>Vifaa vya upimaji vya GNSS / GPS.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/surveying/chcnav-gnss-kit.jpg" alt="Vipokezi vya GNSS vya CHCNAV na kidhibiti chake ndani ya masanduku" loading="lazy"><figcaption>Vipokezi vya GNSS vya CHCNAV</figcaption></figure>
+              <figure><img src="images/surveying/gnss-base-tripod.jpg" alt="Kituo cha GNSS cha CHCNAV juu ya tripodi, kikitazama eneo la ujenzi" loading="lazy" style="object-position: center 30%"><figcaption>Kituo cha GNSS kazini</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Habari GWAM, naomba bei ya kukodisha vifaa vya gnss." href="#contact">Uliza bei</a>
+          </div>
+        </details>
       </div>
       <p class="note"><strong>Inakuja na mwendeshaji:</strong> kila mtambo unakodishwa pamoja na mwendeshaji wetu, na gharama za mwendeshaji hulipwa na mteja. <strong>Inapatikana popote Tanzania.</strong></p>
       <p class="note"><strong>Mafuta, usafiri na amana:</strong> mafuta, pamoja na usafiri wa mtambo kwenda na kurudi kutoka eneo lako, hulipwa na mteja. Amana inahitajika kwa kila mtambo. Hakuna muda wa chini wa kukodisha.</p>
@@ -1867,7 +2043,8 @@
   // Tailoring catalogue: category buttons scroll to their block
   document.querySelectorAll(".cat-nav [data-go]").forEach(b => b.addEventListener("click", () => {
     document.querySelectorAll(".cat-nav [data-go]").forEach(x => x.classList.toggle("on", x === b));
-    document.getElementById(b.dataset.go).scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    const target = document.getElementById(b.dataset.go); target.open = true;
+    target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }));
 
   // Side menu (three lines, top left)

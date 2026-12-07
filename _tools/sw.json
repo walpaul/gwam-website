@@ -406,7 +406,8 @@
     "Drone spraying in Tanzania": "Kunyunyizia kwa droni Tanzania",
     "Sewing machines in Dar es Salaam": "Cherehani Dar es Salaam",
     "More about our drone spraying service &rarr;": "Zaidi kuhusu huduma yetu ya kunyunyizia kwa droni &rarr;",
-    "Sewing machines in Dar es Salaam: warranty, models and FAQ &rarr;": "Cherehani Dar es Salaam: dhamana, modeli na maswali &rarr;"
+    "Sewing machines in Dar es Salaam: warranty, models and FAQ &rarr;": "Cherehani Dar es Salaam: dhamana, modeli na maswali &rarr;",
+    "Close details": "Funga maelezo"
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -490,7 +491,25 @@
     "Hello GWAM Tailoring, I'd like a price for spare parts and overlock knives.": "Habari GWAM Tailoring, naomba bei ya vipuri na visu vya overlock.",
     "Shelves of packed buttons in the GWAM Tailoring shop": "Rafu za vifungo vilivyofungwa dukani GWAM Tailoring",
     "Why buy from GWAM Tailoring": "Kwa nini ununue GWAM Tailoring",
-    "Product categories": "Aina za bidhaa"
+    "Product categories": "Aina za bidhaa",
+    "Hello GWAM, I'd like to book tractor services.": "Habari GWAM, naomba kuagiza huduma ya huduma za trekta.",
+    "Hello GWAM, I'd like to book rice paddy planting.": "Habari GWAM, naomba kuagiza huduma ya kupanda mpunga.",
+    "Hello GWAM, I'd like to book harvesting.": "Habari GWAM, naomba kuagiza huduma ya kuvuna.",
+    "Hello GWAM, I'd like to book drone spraying.": "Habari GWAM, naomba kuagiza huduma ya kunyunyizia kwa droni.",
+    "Hello GWAM, I'd like to book soil testing.": "Habari GWAM, naomba kuagiza huduma ya kupima udongo.",
+    "Hello GWAM, I'd like to book grain moisture testing.": "Habari GWAM, naomba kuagiza huduma ya kupima unyevu wa nafaka.",
+    "Hello GWAM, I'd like a quote for land surveying.": "Habari GWAM, naomba bei ya upimaji ardhi.",
+    "Hello GWAM, I'd like a quote for topographic surveys.": "Habari GWAM, naomba bei ya upimaji wa topografia.",
+    "Hello GWAM, I'd like a quote for engineering.": "Habari GWAM, naomba bei ya uhandisi.",
+    "Hello GWAM, I'd like a quote for environmental impact assessment.": "Habari GWAM, naomba bei ya tathmini ya athari kwa mazingira.",
+    "Hello GWAM, I'd like to buy a machine.": "Habari GWAM, naomba kununua mtambo.",
+    "Hello GWAM, I'd like a price to rent tractors.": "Habari GWAM, naomba bei ya kukodisha matrekta.",
+    "Hello GWAM, I'd like a price to rent wheel loaders.": "Habari GWAM, naomba bei ya kukodisha wheel loader.",
+    "Hello GWAM, I'd like a price to rent harvesters.": "Habari GWAM, naomba bei ya kukodisha mashine za kuvunia.",
+    "Hello GWAM, I'd like a price to rent backhoe loaders.": "Habari GWAM, naomba bei ya kukodisha backhoe loader.",
+    "Hello GWAM, I'd like a price to rent excavators.": "Habari GWAM, naomba bei ya kukodisha ekskaveta.",
+    "Hello GWAM, I'd like a price to rent spray drones.": "Habari GWAM, naomba bei ya kukodisha droni za kunyunyizia.",
+    "Hello GWAM, I'd like a price to rent gnss equipment.": "Habari GWAM, naomba bei ya kukodisha vifaa vya gnss."
   },
   "raw": [
     [

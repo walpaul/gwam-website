@@ -668,6 +668,31 @@
   @media (max-width: 640px) { .chalk-band-inner { grid-template-columns: 1fr; gap: 18px; } .chalk-band-inner img { width: 100%; height: 200px; } }
   #chalk { background: radial-gradient(circle, rgba(195,147,71,.22) 1.5px, transparent 1.6px) 0 0 / 22px 22px, var(--cream); }
 
+  /* Click-to-open cards */
+  .acc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); grid-auto-flow: dense; gap: 14px; margin-bottom: 8px; }
+  .acc { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; scroll-margin-top: 130px; }
+  .acc[open] { grid-column: 1 / -1; box-shadow: 0 10px 26px rgba(46,26,14,.12); border-color: var(--gold); }
+  .acc summary { list-style: none; cursor: pointer; display: block; }
+  .acc summary::-webkit-details-marker { display: none; }
+  .acc-thumb { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+  .acc-thumb.ph { display: grid; place-items: center; background: linear-gradient(135deg, var(--brown-dark), var(--brown)); color: var(--gold); font-size: 3rem; font-weight: 800; }
+  .acc-label { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px 14px; }
+  .acc-title { font-weight: 700; font-size: 1.05rem; color: var(--ink); }
+  .acc-more, .acc-less { font-weight: 700; font-size: .9rem; color: var(--brown); }
+  .acc-less { display: none; }
+  .acc[open] .acc-more { display: none; }
+  .acc[open] .acc-less { display: inline; }
+  .acc[open] summary { display: grid; grid-template-columns: 160px 1fr; align-items: center; border-bottom: 1px solid var(--line); }
+  .acc[open] .acc-thumb { aspect-ratio: 16 / 10; height: 100%; }
+  .acc[open] .acc-thumb.ph { font-size: 2rem; }
+  .acc summary:hover .acc-more, .acc summary:focus-visible .acc-more { text-decoration: underline; }
+  .acc summary:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+  .acc-body { padding: 18px 20px 22px; }
+  .acc-body > p { margin: 0 0 12px; color: var(--muted); }
+  .acc-body .gallery { margin: 14px 0 16px; }
+  .acc-link { color: var(--brown); font-weight: 700; }
+  @media (max-width: 560px) { .acc-grid { grid-template-columns: 1fr 1fr; gap: 10px; } .acc-label { padding: 10px 12px 12px; } .acc-title { font-size: .95rem; } .acc[open] summary { grid-template-columns: 110px 1fr; } }
+
   /* Tailoring catalogue */
   .why { list-style: none; margin: 8px 0 22px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
   .why li { display: flex; align-items: center; gap: 7px; font-weight: 600; font-size: .93rem; color: var(--brown-dark); }
@@ -955,14 +980,15 @@
           <button type="button" data-go="t-parts">Spare parts &amp; overlock knives</button>
         </div>
       </nav>
-      <div class="prods">
-        <article class="prod" id="t-machines">
-          <div class="prod-head">
-            <div>
-              <h3>Sewing machines</h3>
-              <p>Industrial and domestic sewing machines from many brands. We sell new machines only, each with a 6-month warranty, and we can set up your machine and train you or your staff at the customer's cost.</p>
-            </div>
-            <div class="prod-side">
+      <div class="acc-grid prods">
+        <details class="acc" id="t-machines">
+          <summary><img class="acc-thumb" src="images/sewing/juke-8700d.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Sewing machines</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Industrial and domestic sewing machines from many brands. We sell new machines only, each with a 6-month warranty, and we can set up your machine and train you or your staff at the customer's cost.</p>
+              </div>
+              <div class="prod-side">
               <h4>We stock</h4>
               <ul>
               <li>JUKE 8700 and 8700D industrial machines</li>
@@ -974,8 +1000,8 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for sewing machines." href="#contact">Ask for a price</a>
             </div>
-          </div>
-          <div class="gallery portrait five">
+            </div>
+            <div class="gallery portrait five">
             <figure><img src="images/sewing/juke-8700d.jpg" alt="JUKE 8700D industrial sewing machine with digital control panel" loading="lazy"><figcaption>JUKE 8700D</figcaption></figure>
             <figure><img src="images/sewing/juke-8700.jpg" alt="JUKE 8700 industrial sewing machine" loading="lazy"><figcaption>JUKE 8700</figcaption></figure>
             <figure><img src="images/sewing/juke-747-overlock.jpg" alt="JUKE 747 industrial overlock machine" loading="lazy"><figcaption>JUKE 747 overlock</figcaption></figure>
@@ -983,14 +1009,16 @@
             <figure><img src="images/sewing/kingafire-81-overlock.jpg" alt="Kingafire 81 overlock machine in the GWAM Tailoring shop" loading="lazy" style="object-position: center 70%"><figcaption>Kingafire 81 overlock</figcaption></figure>
             <figure><img src="images/sewing/treadle-machine.jpg" alt="Treadle sewing machine on its stand in the GWAM Tailoring shop, with shelves of buttons behind" loading="lazy" style="object-position: center 30%"><figcaption>Treadle sewing machine with stand</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-lace">
-          <div class="prod-head">
-            <div>
-              <h3>Lace &amp; trims</h3>
-              <p>Embroidered lace trims and appliqu&eacute;s to decorate dresses and special-occasion wear.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-lace">
+          <summary><img class="acc-thumb" src="images/sewing/lace-trim.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Lace &amp; trims</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Embroidered lace trims and appliqu&eacute;s to decorate dresses and special-occasion wear.</p>
+              </div>
+              <div class="prod-side">
               <h4>We stock</h4>
               <ul>
               <li>Beaded lace trim</li>
@@ -1001,21 +1029,23 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for lace and trims." href="#contact">Ask for a price</a>
             </div>
-          </div>
-          <div class="gallery four">
+            </div>
+            <div class="gallery four">
             <figure><img src="images/sewing/lace-trim.jpg" alt="Flower lace trims with gold beads in white, gold, black and beige" loading="lazy"><figcaption>Beaded lace trim</figcaption></figure>
             <figure><img src="images/sewing/flower-lace-trim.jpg" alt="3D flower lace trims in black, gold, beige and white" loading="lazy"><figcaption>3D flower lace trim</figcaption></figure>
             <figure><img src="images/sewing/rose-lace-trim.jpg" alt="Rose lace trims in beige, black, gold and white" loading="lazy"><figcaption>Rose lace trim</figcaption></figure>
             <figure><img src="images/sewing/lace-appliques.jpg" alt="Sequinned lace appliques in gold, white, black and silver" loading="lazy"><figcaption>Lace appliqu&eacute;s</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-zippers">
-          <div class="prod-head">
-            <div>
-              <h3>Zippers &amp; buttons</h3>
-              <p>Zippers in many colours for garments and bags, and a wide range of fashion buttons, including our own GWAM brand.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-zippers">
+          <summary><img class="acc-thumb" src="images/sewing/zippers.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Zippers &amp; buttons</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Zippers in many colours for garments and bags, and a wide range of fashion buttons, including our own GWAM brand.</p>
+              </div>
+              <div class="prod-side">
               <h4>We stock</h4>
               <ul>
               <li>Zippers in many colours</li>
@@ -1025,19 +1055,21 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for zippers and buttons." href="#contact">Ask for a price</a>
             </div>
-          </div>
-          <div class="gallery two">
+            </div>
+            <div class="gallery two">
             <figure><img src="images/sewing/zippers.jpg" alt="Zippers in many colours laid out on a table" loading="lazy"><figcaption>Zippers in many colours</figcaption></figure>
             <figure><img src="images/sewing/gwam-buttons-shelves.jpg" alt="Shelves of packed buttons in the GWAM Tailoring shop" loading="lazy"><figcaption>Buttons in our shop</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-pads">
-          <div class="prod-head">
-            <div>
-              <h3>Shoulder pads &amp; interlining</h3>
-              <p>Our own GWAM shoulder pads, and woven interlining to give collars, cuffs and jackets their shape.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-pads">
+          <summary><img class="acc-thumb" src="images/sewing/gwam-shoulder-pads.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Shoulder pads &amp; interlining</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Our own GWAM shoulder pads, and woven interlining to give collars, cuffs and jackets their shape.</p>
+              </div>
+              <div class="prod-side">
               <h4>We stock</h4>
               <ul>
               <li>GWAM shoulder pads, 50 pairs per bag</li>
@@ -1046,19 +1078,21 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for shoulder pads and interlining." href="#contact">Ask for a price</a>
             </div>
-          </div>
-          <div class="gallery two">
+            </div>
+            <div class="gallery two">
             <figure><img src="images/sewing/gwam-shoulder-pads.jpg" alt="Bags of GWAM brand shoulder pads, 50 pairs each, in white, grey and black" loading="lazy"><figcaption>GWAM shoulder pads</figcaption></figure>
             <figure><img src="images/sewing/woven-interlining.jpg" alt="White and black rolls of woven interlining" loading="lazy"><figcaption>Woven interlining</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-threads">
-          <div class="prod-head">
-            <div>
-              <h3>Threads &amp; needles</h3>
-              <p>Sewing threads for everyday tailoring and production work, with machine and hand needles to match.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-threads">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Threads &amp; needles</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Sewing threads for everyday tailoring and production work, with machine and hand needles to match.</p>
+              </div>
+              <div class="prod-side">
               <h4>We stock</h4>
               <ul>
               <li>Sewing threads</li>
@@ -1067,16 +1101,18 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for threads and needles." href="#contact">Ask for a price</a>
             </div>
-          </div>
-        </article>
-        <article class="prod" id="t-tools">
-          <div class="prod-head">
-            <div>
-              <h3>Tailoring tools &amp; chalk</h3>
-              <p>The tools that make a tailor's work accurate and fast, including our own GWAM tailor's chalk.</p>
-              <p class="prod-link">Need chalk for a school? <a href="#chalk">See GWAM dustless school chalk</a></p>
             </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-tools">
+          <summary><img class="acc-thumb" src="images/sewing/pattern-rulers.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Tailoring tools &amp; chalk</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>The tools that make a tailor's work accurate and fast, including our own GWAM tailor's chalk.</p>
+                <p class="prod-link">Need chalk for a school? <a href="#chalk">See GWAM dustless school chalk</a></p>
+              </div>
+              <div class="prod-side">
               <h4>We stock</h4>
               <ul>
               <li>Pattern curve rulers for necklines, armholes, hips, trousers and jackets</li>
@@ -1085,20 +1121,22 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for tailoring tools and chalk." href="#contact">Ask for a price</a>
             </div>
-          </div>
-          <div class="gallery">
+            </div>
+            <div class="gallery">
             <figure><img src="images/sewing/pattern-rulers.jpg" alt="Set of tailor's pattern curve rulers" loading="lazy"><figcaption>Pattern rulers</figcaption></figure>
             <figure><img src="images/sewing/snap-button-press.jpg" alt="Green hand snap button press machine with dies, in the GWAM Tailoring shop" loading="lazy" style="object-position: center 60%"><figcaption>Snap button press</figcaption></figure>
             <figure><img src="images/sewing/gwam-chalk-box.jpg" alt="Box of GWAM brand chalk with the GWAM logo" loading="lazy" style="object-position: center 60%"><figcaption>GWAM chalk</figcaption></figure>
           </div>
-        </article>
-        <article class="prod" id="t-parts">
-          <div class="prod-head">
-            <div>
-              <h3>Spare parts &amp; overlock knives</h3>
-              <p>Keep your machines running. Tell us your machine model and the part you need, and we'll check for you.</p>
-            </div>
-            <div class="prod-side">
+          </div>
+        </details>
+        <details class="acc" id="t-parts">
+          <summary><img class="acc-thumb" src="images/sewing/overlock-knives.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Spare parts &amp; overlock knives</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <div class="prod-head">
+              <div>
+                <p>Keep your machines running. Tell us your machine model and the part you need, and we'll check for you.</p>
+              </div>
+              <div class="prod-side">
               <h4>We stock</h4>
               <ul>
               <li>Sewing machine spare parts</li>
@@ -1107,11 +1145,12 @@
               </ul>
               <a class="btn btn-gold btn-small" data-wa data-wa-number="255769819037" data-msg="Hello GWAM Tailoring, I'd like a price for spare parts and overlock knives." href="#contact">Ask for a price</a>
             </div>
-          </div>
-          <div class="gallery wide1">
+            </div>
+            <div class="gallery wide1">
             <figure><img src="images/sewing/overlock-knives.jpg" alt="Golden Eagle overlock knives KR23 and KR35 with their boxes" loading="lazy" style="object-position: left center"><figcaption>Golden Eagle overlock knives</figcaption></figure>
           </div>
-        </article>
+          </div>
+        </details>
       </div>
       <div class="order-steps">
         <h3>How to order</h3>
@@ -1140,23 +1179,70 @@
     </div>
     <div class="wrap">
       <p class="lead">From testing the soil to harvest day, hire our tractor, planting, drone spraying and testing services when you need them.</p>
-      <div class="grid">
-        <div class="item"><h4>Tractor services</h4><p>We run the tractor on your farm, with our own operator.</p></div>
-        <div class="item"><h4>Rice paddy planting</h4><p>We plant your rice paddy for you.</p></div>
-        <div class="item"><h4>Harvesting</h4><p>We harvest your crop for you.</p></div>
-        <div class="item"><h4>Drone spraying</h4><p>Fertilizers, insecticides and boosters sprayed by drone.</p></div>
-        <div class="item"><h4>Soil testing</h4><p>We test your soil in the field before you plant.</p></div>
-        <div class="item"><h4>Grain moisture testing</h4><p>We check the moisture in your grain at harvest and before storage.</p></div>
-      </div>
-      <div class="gallery">
-        <figure class="wide"><img src="images/farming/rice-harvest.jpg" alt="Rice harvest: the combine harvester unloads paddy while the team fills bags and loads them onto a tractor trailer" loading="lazy" style="object-position: center 65%"><figcaption>Rice harvest day: harvester, team and tractor at work</figcaption></figure>
-        <figure><img src="images/farming/tractor.jpg" alt="GWAM's blue Lovol tractor parked under a tree" loading="lazy"><figcaption>Our tractor</figcaption></figure>
-        <figure><img src="images/farming/watermelon-harvest.jpg" alt="Large pile of harvested watermelons on a tarp" loading="lazy"><figcaption>Watermelon harvest</figcaption></figure>
-        <figure><img src="images/farming/watermelon-measured.jpg" alt="Watermelon measured with a tape measure, over 30 cm long" loading="lazy"><figcaption>Size check at harvest</figcaption></figure>
-        <figure><img src="images/farming/rice-paddy-bags.jpg" alt="Bags of rice paddy in storage" loading="lazy"><figcaption>Rice paddy in storage</figcaption></figure>
-        <figure><img src="images/farming/soil-testing.jpg" alt="Handheld soil meter reading in the field" loading="lazy"><figcaption>Soil testing in the field</figcaption></figure>
-        <figure><img src="images/farming/grain-moisture.jpg" alt="Grain moisture meter showing 7.4% moisture" loading="lazy"><figcaption>Grain moisture check</figcaption></figure>
-        <figure class="wide"><img src="images/farming/power-tiller.jpg" alt="Walking tractor (power tiller) with a rotary tiller" loading="lazy" style="object-position: center 55%"><figcaption>Power tiller</figcaption></figure>
+      <div class="acc-grid">
+        <details class="acc" id="f-tractor-services">
+          <summary><img class="acc-thumb" src="images/farming/tractor.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Tractor services</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>We run the tractor on your farm, with our own operator.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/tractor.jpg" alt="GWAM's blue Lovol tractor parked under a tree" loading="lazy"><figcaption>Our tractor</figcaption></figure>
+              <figure><img src="images/farming/power-tiller.jpg" alt="Walking tractor (power tiller) with a rotary tiller" loading="lazy" style="object-position: center 55%"><figcaption>Power tiller</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like to book tractor services." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="f-rice-paddy-planting">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Rice paddy planting</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>We plant your rice paddy for you.</p>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like to book rice paddy planting." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="f-harvesting">
+          <summary><img class="acc-thumb" src="images/farming/rice-harvest.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Harvesting</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>We harvest your crop for you.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/rice-harvest.jpg" alt="Rice harvest: the combine harvester unloads paddy while the team fills bags and loads them onto a tractor trailer" loading="lazy" style="object-position: center 65%"><figcaption>Rice harvest day: harvester, team and tractor at work</figcaption></figure>
+              <figure><img src="images/farming/watermelon-harvest.jpg" alt="Large pile of harvested watermelons on a tarp" loading="lazy"><figcaption>Watermelon harvest</figcaption></figure>
+              <figure><img src="images/farming/watermelon-measured.jpg" alt="Watermelon measured with a tape measure, over 30 cm long" loading="lazy"><figcaption>Size check at harvest</figcaption></figure>
+              <figure><img src="images/farming/rice-paddy-bags.jpg" alt="Bags of rice paddy in storage" loading="lazy"><figcaption>Rice paddy in storage</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like to book harvesting." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="f-drone-spraying">
+          <summary><img class="acc-thumb" src="images/rentals/drone-operator.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Drone spraying</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>Fertilizers, insecticides and boosters sprayed by drone.</p>
+            <p><a class="acc-link" href="drone-spraying-tanzania.html">More about our drone spraying service &rarr;</a></p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/drone-operator.jpg" alt="GWAM operator with the remote controller, preparing a spray drone in the field" loading="lazy"><figcaption>Our operator with the spray drone</figcaption></figure>
+              <figure><img src="images/rentals/spray-drone.jpg" style="object-position: 0% center" alt="Agricultural spray drone ready for take-off on a farm" loading="lazy"><figcaption>Spray drone ready for take-off</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like to book drone spraying." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="f-soil-testing">
+          <summary><img class="acc-thumb" src="images/farming/soil-testing.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Soil testing</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>We test your soil in the field before you plant.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/soil-testing.jpg" alt="Handheld soil meter reading in the field" loading="lazy"><figcaption>Soil testing in the field</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like to book soil testing." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="f-grain-moisture-testing">
+          <summary><img class="acc-thumb" src="images/farming/grain-moisture.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Grain moisture testing</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>We check the moisture in your grain at harvest and before storage.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/grain-moisture.jpg" alt="Grain moisture meter showing 7.4% moisture" loading="lazy"><figcaption>Grain moisture check</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like to book grain moisture testing." href="#contact">Ask for a price</a>
+          </div>
+        </details>
       </div>
       <p class="note"><strong>Where we work:</strong> our farm services are available anywhere in Tanzania.</p>
       <p class="note"><a href="drone-spraying-tanzania.html"><strong>More about our drone spraying service &rarr;</strong></a></p>
@@ -1177,16 +1263,42 @@
     </div>
     <div class="wrap">
       <p class="lead">With GPS survey equipment, we map your land accurately and support your project from survey to engineering and environmental assessment.</p>
-      <div class="grid">
-        <div class="item"><h4>Land surveying</h4><p>GPS land surveys for plots, farms and projects.</p></div>
-        <div class="item"><h4>Topographic surveys</h4><p>Ground levels and features mapped for planning and design.</p></div>
-        <div class="item"><h4>Engineering</h4><p>Engineering support for your project.</p></div>
-        <div class="item"><h4>Environmental impact assessment</h4><p>EIA for projects that need one.</p></div>
-      </div>
-      <div class="gallery">
-        <figure><img src="images/surveying/chcnav-gnss-kit.jpg" alt="CHCNAV GNSS receivers and field controller in their cases" loading="lazy"><figcaption>CHCNAV GNSS receivers</figcaption></figure>
-        <figure><img src="images/surveying/gnss-kit-field.jpg" alt="GNSS survey kit packed in the vehicle, ready for the field" loading="lazy"><figcaption>Survey kit, ready for the field</figcaption></figure>
-        <figure><img src="images/surveying/gnss-base-tripod.jpg" alt="CHCNAV GNSS base station set up on a tripod, overlooking a construction area" loading="lazy" style="object-position: center 30%"><figcaption>GNSS base station on site</figcaption></figure>
+      <div class="acc-grid">
+        <details class="acc" id="s-land-surveying">
+          <summary><img class="acc-thumb" src="images/surveying/chcnav-gnss-kit.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Land surveying</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>GPS land surveys for plots, farms and projects.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/surveying/chcnav-gnss-kit.jpg" alt="CHCNAV GNSS receivers and field controller in their cases" loading="lazy"><figcaption>CHCNAV GNSS receivers</figcaption></figure>
+              <figure><img src="images/surveying/gnss-kit-field.jpg" alt="GNSS survey kit packed in the vehicle, ready for the field" loading="lazy"><figcaption>Survey kit, ready for the field</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a quote for land surveying." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="s-topographic-surveys">
+          <summary><img class="acc-thumb" src="images/surveying/gnss-base-tripod.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Topographic surveys</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>Ground levels and features mapped for planning and design.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/surveying/gnss-base-tripod.jpg" alt="CHCNAV GNSS base station set up on a tripod, overlooking a construction area" loading="lazy" style="object-position: center 30%"><figcaption>GNSS base station on site</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a quote for topographic surveys." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="s-engineering">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Engineering</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>Engineering support for your project.</p>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a quote for engineering." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="s-environmental-impact-assessment">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Environmental impact assessment</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>EIA for projects that need one.</p>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a quote for environmental impact assessment." href="#contact">Ask for a price</a>
+          </div>
+        </details>
       </div>
       <p class="note"><strong>Where we work:</strong> our surveying and engineering services are available anywhere in Tanzania.</p>
       <p class="note"><strong>Before your survey:</strong> please have the sale agreement, a letter from the village office, and documents showing previous ownership. Our surveyors are certified. How long a survey takes depends on where the site is. We can also help you through the title deed process, at an extra cost.</p>
@@ -1205,24 +1317,88 @@
     </div>
     <div class="wrap">
       <p class="lead">Rent a machine for one season or one project, or buy your own: we import machines and can source any machine your company needs.</p>
-      <div class="grid">
-        <div class="item"><h4>Buy a machine</h4><p>We import machines ourselves and can source any machine your company needs: tractors, power tillers, loaders and more.</p></div>
-        <div class="item"><h4>Tractors</h4><p>Tractors for ploughing and field work, with implements such as a disc plough or rotavator.</p></div>
-        <div class="item"><h4>Wheel loaders</h4><p>Wheel loaders for moving earth, sand, gravel and materials.</p></div>
-        <div class="item"><h4>Harvesters</h4><p>Harvesters for bringing in your crop.</p></div>
-        <div class="item"><h4>Backhoe loaders</h4><p>Backhoe loaders for digging trenches and foundations, and loading.</p></div>
-        <div class="item"><h4>Excavators</h4><p>Excavators for digging, earthworks and site clearing.</p></div>
-        <div class="item"><h4>Spray drones</h4><p>Drones for spraying fertilizers, insecticides and boosters.</p></div>
-        <div class="item"><h4>GNSS equipment</h4><p>GNSS / GPS survey equipment.</p></div>
-      </div>
-      <div class="gallery three">
-        <figure class="wide"><img src="images/rentals/wheel-loader-clearing.jpg" alt="AOCHEN LT30 wheel loader clearing bush on a site" loading="lazy" style="object-position: center 60%"><figcaption>Wheel loader clearing land</figcaption></figure>
-        <figure><img src="images/rentals/tractor-disc-plough.jpg" alt="Swaraj 855 FE 4x4 tractor with a disc plough in the field" loading="lazy"><figcaption>Tractor with disc plough</figcaption></figure>
-        <figure><img src="images/rentals/tractor-rotavator.jpg" alt="Blue tractor with a red rotavator on a field" loading="lazy" style="object-position: 60% center"><figcaption>Tractor with rotavator</figcaption></figure>
-        <figure><img src="images/rentals/drone-operator.jpg" alt="GWAM operator with the remote controller, preparing a spray drone in the field" loading="lazy"><figcaption>Our operator with the spray drone</figcaption></figure>
-        <figure><img style="object-position: 0% center" src="images/rentals/spray-drone.jpg" alt="Agricultural spray drone ready for take-off on a farm" loading="lazy"><figcaption>Spray drone ready for take-off</figcaption></figure>
-        <figure><img src="images/rentals/harvester-in-field.jpg" alt="Combine harvester unloading rice paddy in the field" loading="lazy" style="object-position: 20% center"><figcaption>Combine harvester in the field</figcaption></figure>
-        <figure><img src="images/rentals/backhoe-loader.jpg" alt="JCB 4CX backhoe loader on site" loading="lazy" style="object-position: 40% center"><figcaption>JCB 4CX backhoe loader</figcaption></figure>
+      <div class="acc-grid">
+        <details class="acc" id="r-buy-a-machine">
+          <summary><img class="acc-thumb" src="images/farming/power-tiller.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Buy a machine</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>We import machines ourselves and can source any machine your company needs: tractors, power tillers, loaders and more.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/farming/power-tiller.jpg" alt="Walking tractor (power tiller) with a rotary tiller" loading="lazy" style="object-position: center 55%"><figcaption>Power tiller</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like to buy a machine." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="r-tractors">
+          <summary><img class="acc-thumb" src="images/rentals/tractor-disc-plough.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Tractors</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>Tractors for ploughing and field work, with implements such as a disc plough or rotavator.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/tractor-disc-plough.jpg" alt="Swaraj 855 FE 4x4 tractor with a disc plough in the field" loading="lazy"><figcaption>Tractor with disc plough</figcaption></figure>
+              <figure><img src="images/rentals/tractor-rotavator.jpg" alt="Blue tractor with a red rotavator on a field" loading="lazy" style="object-position: 60% center"><figcaption>Tractor with rotavator</figcaption></figure>
+              <figure><img src="images/farming/tractor.jpg" alt="GWAM's blue Lovol tractor parked under a tree" loading="lazy"><figcaption>Our tractor</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a price to rent tractors." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="r-wheel-loaders">
+          <summary><img class="acc-thumb" src="images/rentals/wheel-loader-clearing.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Wheel loaders</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>Wheel loaders for moving earth, sand, gravel and materials.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/wheel-loader-clearing.jpg" alt="AOCHEN LT30 wheel loader clearing bush on a site" loading="lazy" style="object-position: center 60%"><figcaption>Wheel loader clearing land</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a price to rent wheel loaders." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="r-harvesters">
+          <summary><img class="acc-thumb" src="images/rentals/harvester-in-field.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Harvesters</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>Harvesters for bringing in your crop.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/harvester-in-field.jpg" alt="Combine harvester unloading rice paddy in the field" loading="lazy" style="object-position: 20% center"><figcaption>Combine harvester in the field</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a price to rent harvesters." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="r-backhoe-loaders">
+          <summary><img class="acc-thumb" src="images/rentals/backhoe-loader.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Backhoe loaders</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>Backhoe loaders for digging trenches and foundations, and loading.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/backhoe-loader.jpg" alt="JCB 4CX backhoe loader on site" loading="lazy" style="object-position: 40% center"><figcaption>JCB 4CX backhoe loader</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a price to rent backhoe loaders." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="r-excavators">
+          <summary><span class="acc-thumb ph" aria-hidden="true">G</span><span class="acc-label"><span class="acc-title">Excavators</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>Excavators for digging, earthworks and site clearing.</p>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a price to rent excavators." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="r-spray-drones">
+          <summary><img class="acc-thumb" src="images/rentals/drone-operator.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">Spray drones</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>Drones for spraying fertilizers, insecticides and boosters.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/rentals/drone-operator.jpg" alt="GWAM operator with the remote controller, preparing a spray drone in the field" loading="lazy"><figcaption>Our operator with the spray drone</figcaption></figure>
+              <figure><img src="images/rentals/spray-drone.jpg" style="object-position: 0% center" alt="Agricultural spray drone ready for take-off on a farm" loading="lazy"><figcaption>Spray drone ready for take-off</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a price to rent spray drones." href="#contact">Ask for a price</a>
+          </div>
+        </details>
+        <details class="acc" id="r-gnss-equipment">
+          <summary><img class="acc-thumb" src="images/surveying/chcnav-gnss-kit.jpg" alt="" loading="lazy"><span class="acc-label"><span class="acc-title">GNSS equipment</span><span class="acc-more">View details &rarr;</span><span class="acc-less">Close details</span></span></summary>
+          <div class="acc-body">
+            <p>GNSS / GPS survey equipment.</p>
+            <div class="gallery acc-gal">
+              <figure><img src="images/surveying/chcnav-gnss-kit.jpg" alt="CHCNAV GNSS receivers and field controller in their cases" loading="lazy"><figcaption>CHCNAV GNSS receivers</figcaption></figure>
+              <figure><img src="images/surveying/gnss-base-tripod.jpg" alt="CHCNAV GNSS base station set up on a tripod, overlooking a construction area" loading="lazy" style="object-position: center 30%"><figcaption>GNSS base station on site</figcaption></figure>
+            </div>
+            <a class="btn btn-gold btn-small" data-wa data-msg="Hello GWAM, I'd like a price to rent gnss equipment." href="#contact">Ask for a price</a>
+          </div>
+        </details>
       </div>
       <p class="note"><strong>Comes with an operator:</strong> every machine is rented with our operator, and the operator's cost is paid by the customer. <strong>Available anywhere in Tanzania.</strong></p>
       <p class="note"><strong>Fuel, transport and deposit:</strong> fuel, and transport of the machine to and from your site, are paid for by the customer. A deposit is required for every machine. There is no minimum rental period.</p>
@@ -1866,7 +2042,8 @@
   // Tailoring catalogue: category buttons scroll to their block
   document.querySelectorAll(".cat-nav [data-go]").forEach(b => b.addEventListener("click", () => {
     document.querySelectorAll(".cat-nav [data-go]").forEach(x => x.classList.toggle("on", x === b));
-    document.getElementById(b.dataset.go).scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    const target = document.getElementById(b.dataset.go); target.open = true;
+    target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }));
 
   // Side menu (three lines, top left)
