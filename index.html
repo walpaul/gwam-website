@@ -354,7 +354,12 @@
     "Swahili"
    ]
   }
- ]
+ ],
+ "subOrganization": {
+  "@type": "Store",
+  "name": "GWAM Tailoring",
+  "url": "https://gwamtailoring.com/"
+ }
 }
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232e1a0e'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='%23c39347' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
@@ -863,7 +868,7 @@
     <a href="#top" data-nav="home">Home</a>
     <a href="#about" data-nav="about">About us</a>
     <a href="#companies" data-nav="companies">Our companies</a>
-    <a class="sub" href="tailoring/" data-nav="sewing">Sewing &amp; Tailoring Supplies</a>
+    <a class="sub" href="https://gwamtailoring.com/" data-nav="sewing">Sewing &amp; Tailoring Supplies</a>
     <a class="sub" href="#farming" data-nav="farming">Farm Services</a>
     <a class="sub" href="#surveying" data-nav="surveying">Surveying &amp; Engineering</a>
     <a class="sub" href="#rentals" data-nav="rentals">Machinery &amp; Equipment Rentals</a>
@@ -916,7 +921,7 @@
 
   <div class="wrap divisions" id="services" data-views="home companies">
     <div class="cards">
-      <a class="card" href="tailoring/">
+      <a class="card" href="https://gwamtailoring.com/">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16"/><path d="M6 18V8a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v3h-6v7"/><path d="M15 11v3"/></svg></div>
         <h3>Sewing &amp; Tailoring Supplies</h3>
         <p>Sewing machines, threads, zippers, needles and everything a tailor needs.</p>
@@ -1253,7 +1258,7 @@
       <p class="lead">Prices depend on the product and the job, so ask us for a price using the form below or on WhatsApp.</p>
       <div class="catalog">
       <div class="cat">
-        <h3><a href="tailoring/">Sewing &amp; Tailoring Supplies</a></h3>
+        <h3><a href="https://gwamtailoring.com/">Sewing &amp; Tailoring Supplies</a></h3>
         <ul>
           <li>Sewing machines</li>
           <li>Threads</li>
@@ -1271,7 +1276,7 @@
           <li>GWAM tailor's chalk</li>
           <li>Dustless school chalk</li>
         </ul>
-        <a class="more" href="tailoring/">View details &rarr;</a>
+        <a class="more" href="https://gwamtailoring.com/">View details &rarr;</a>
       </div>
       <div class="cat">
         <h3><a href="#farming">Farm Services</a></h3>
@@ -1404,7 +1409,7 @@
 </section>
 
 <footer>
-  <div class="wrap popular"><span>Popular:</span> <a href="tailoring/">GWAM Tailoring</a> <a href="drone-spraying-tanzania.html">Drone spraying in Tanzania</a> <a href="sewing-machines-dar-es-salaam.html">Sewing machines in Dar es Salaam</a></div>
+  <div class="wrap popular"><span>Popular:</span> <a href="https://gwamtailoring.com/">GWAM Tailoring</a> <a href="drone-spraying-tanzania.html">Drone spraying in Tanzania</a> <a href="sewing-machines-dar-es-salaam.html">Sewing machines in Dar es Salaam</a></div>
   <div class="wrap">
     <span>&copy; <span id="year"></span> GWAM. All rights reserved.</span>
     <span>Sewing Supplies &middot; Farm Services &middot; Surveying &middot; Rentals</span>
@@ -1456,7 +1461,7 @@
       <div data-a>
         <p>GWAM has four businesses:</p>
         <ul>
-          <li><a href="tailoring/">Sewing &amp; Tailoring Supplies</a></li>
+          <li><a href="https://gwamtailoring.com/">Sewing &amp; Tailoring Supplies</a></li>
           <li><a href="#farming">Farm Services</a></li>
           <li><a href="#surveying">Surveying &amp; Engineering</a></li>
           <li><a href="#rentals">Machinery &amp; Equipment Rentals</a></li>
@@ -1504,7 +1509,7 @@
       <div data-a>
         <p>We sell industrial and domestic sewing machines from many brands, including JUKE and Kingafire.</p>
         <p>We also sell threads, zippers, needles, lace, buttons, interlining and our own GWAM shoulder pads.</p>
-        <p><a href="tailoring/">See our sewing supplies</a></p>
+        <p><a href="https://gwamtailoring.com/">See our sewing supplies</a></p>
       </div>
     </div>
     <div data-topic="payment" data-next="delivery,price,contact" data-chip data-weight="2" data-keys="pay,mpesa,m pesa,mixx,yas,tigo,airtel,bank,card,visa,mastercard,pos,cash,lipa,malipo,kulipa,benki,kadi,pesa">
@@ -1850,7 +1855,7 @@
     let current = null;
     const route = () => {
       const id = decodeURIComponent(location.hash.slice(1));
-      if (id === "sewing" || id.startsWith("t-")) { location.replace("tailoring/" + (id.startsWith("t-") ? "#" + id : "")); return; }
+      if (id === "sewing" || id.startsWith("t-")) { location.replace("https://gwamtailoring.com/" + (id.startsWith("t-") ? "#" + id : "")); return; }
       let view = ALIASES[id] ?? id;
       if (!known.has(view)) view = "home";
       blocks.forEach(b => { b.hidden = !b.dataset.views.split(" ").includes(view); });

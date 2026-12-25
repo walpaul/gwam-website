@@ -1,4 +1,4 @@
-"""Build the Swahili pages (sw.html, tailoring/sw.html) from their English pages and _tools/sw.json.
+"""Build sw.html (Swahili) from index.html (English) and _tools/sw.json.
 
 Run from the repository root:  python3 _tools/build_sw.py
 
@@ -77,7 +77,6 @@ def build(src_name, dst_name, raw):
 
 
 build("index.html", "sw.html", RAW)
-build("tailoring/index.html", "tailoring/sw.html", tr.get("raw_tailoring", []))
 if missing:
     print(f"\n{len(set(missing))} piece(s) of text still in English (add them to _tools/sw.json):")
     for m in dict.fromkeys(missing):
