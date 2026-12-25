@@ -407,7 +407,19 @@
     "Sewing machines in Dar es Salaam": "Cherehani Dar es Salaam",
     "More about our drone spraying service &rarr;": "Zaidi kuhusu huduma yetu ya kunyunyizia kwa droni &rarr;",
     "Sewing machines in Dar es Salaam: warranty, models and FAQ &rarr;": "Cherehani Dar es Salaam: dhamana, modeli na maswali &rarr;",
-    "Close details": "Funga maelezo"
+    "Close details": "Funga maelezo",
+    "GWAM Tailoring | Sewing Machines &amp; Tailoring Supplies in Dar es Salaam": "GWAM Tailoring | Cherehani na Vifaa vya Ushonaji Dar es Salaam",
+    "GWAM Tailoring": "GWAM Tailoring",
+    "Products": "Bidhaa",
+    "GWAM Holdings": "GWAM Holdings",
+    "WhatsApp the shop": "WhatsApp dukani",
+    "&larr; GWAM Holdings": "&larr; GWAM Holdings",
+    "Contact GWAM Tailoring": "Wasiliana na GWAM Tailoring",
+    "Message the shop on WhatsApp for the fastest reply, or call us.": "Tuandikie dukani kwa WhatsApp upate jibu haraka, au tupigie simu.",
+    "GWAM Tailoring is part of GWAM.": "GWAM Tailoring ni sehemu ya GWAM.",
+    "Visit GWAM Holdings &rarr;": "Tembelea GWAM Holdings &rarr;",
+    "gwamholdingstz.com": "gwamholdingstz.com",
+    "Sewing &amp; Tailoring Supplies &rarr;": "Vifaa vya Ushonaji &rarr;"
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -509,7 +521,11 @@
     "Hello GWAM, I'd like a price to rent backhoe loaders.": "Habari GWAM, naomba bei ya kukodisha backhoe loader.",
     "Hello GWAM, I'd like a price to rent excavators.": "Habari GWAM, naomba bei ya kukodisha ekskaveta.",
     "Hello GWAM, I'd like a price to rent spray drones.": "Habari GWAM, naomba bei ya kukodisha droni za kunyunyizia.",
-    "Hello GWAM, I'd like a price to rent gnss equipment.": "Habari GWAM, naomba bei ya kukodisha vifaa vya gnss."
+    "Hello GWAM, I'd like a price to rent gnss equipment.": "Habari GWAM, naomba bei ya kukodisha vifaa vya gnss.",
+    "GWAM Tailoring, Dar es Salaam: new sewing machines with a 6-month warranty, lace and trims, zippers, buttons, shoulder pads, interlining, threads, spare parts and GWAM tailor's chalk.": "GWAM Tailoring, Dar es Salaam: cherehani mpya zenye dhamana ya miezi 6, lesi na mapambo, zipu, vifungo, pedi za mabega, interlining, nyuzi, vipuri na chaki ya fundi ya GWAM.",
+    "GWAM Tailoring | Sewing Machines & Tailoring Supplies": "GWAM Tailoring | Cherehani na Vifaa vya Ushonaji",
+    "New sewing machines and tailoring supplies in Dar es Salaam, with delivery to transport agents across Tanzania.": "Cherehani mpya na vifaa vya ushonaji Dar es Salaam, tunafikisha kwa mawakala wa usafirishaji kote Tanzania.",
+    "Chat with the shop on WhatsApp": "Ongea na duka kwa WhatsApp"
   },
   "raw": [
     [
@@ -567,6 +583,48 @@
     [
       "href=\"sewing-machines-dar-es-salaam.html\"",
       "href=\"cherehani-dar-es-salaam.html\""
+    ],
+    [
+      "href=\"tailoring/\"",
+      "href=\"tailoring/sw.html\""
+    ],
+    [
+      "\"tailoring/\"",
+      "\"tailoring/sw.html\""
+    ]
+  ],
+  "raw_tailoring": [
+    [
+      "<html lang=\"en\">",
+      "<html lang=\"sw\">"
+    ],
+    [
+      "<link rel=\"canonical\" href=\"https://gwamholdingstz.com/tailoring/\">",
+      "<link rel=\"canonical\" href=\"https://gwamholdingstz.com/tailoring/sw.html\">"
+    ],
+    [
+      "<meta property=\"og:url\" content=\"https://gwamholdingstz.com/tailoring/\">",
+      "<meta property=\"og:url\" content=\"https://gwamholdingstz.com/tailoring/sw.html\">\n<meta property=\"og:locale\" content=\"sw_TZ\">"
+    ],
+    [
+      "<a class=\"lang-switch\" data-lang-switch href=\"sw.html\" hreflang=\"sw\" lang=\"sw\"><span class=\"lang-long\">Kiswahili</span><span class=\"lang-short\">SW</span></a>",
+      "<a class=\"lang-switch\" data-lang-switch href=\"./\" hreflang=\"en\" lang=\"en\"><span class=\"lang-long\">English</span><span class=\"lang-short\">EN</span></a>"
+    ],
+    [
+      "href=\"../\"",
+      "href=\"../sw.html\""
+    ],
+    [
+      "href=\"../#chalk\"",
+      "href=\"../sw.html#chalk\""
+    ],
+    [
+      "href=\"../sewing-machines-dar-es-salaam.html\"",
+      "href=\"../cherehani-dar-es-salaam.html\""
+    ],
+    [
+      "\"Hello GWAM Tailoring, I'd like to ask about your products.\"",
+      "\"Habari GWAM Tailoring, naomba kuuliza kuhusu bidhaa zenu.\""
     ]
   ]
 }

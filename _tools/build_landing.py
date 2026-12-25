@@ -103,7 +103,7 @@ PAGES = [
             ("How much is a sewing machine?", "Prices depend on the model. Send us the model you want on WhatsApp and we will give you a price."),
         ],
         "wa": SHOP_WA, "wa_msg": "Hello GWAM Tailoring, I'd like a price for a sewing machine.",
-        "cta": "Ask for a sewing machine price", "more": ("./#sewing", "See all GWAM Tailoring products"),
+        "cta": "Ask for a sewing machine price", "more": ("tailoring/", "See all GWAM Tailoring products"),
         "service": "Sewing machine sales",
     },
     {
@@ -132,7 +132,7 @@ PAGES = [
             ("Cherehani ni bei gani?", "Bei inategemea modeli. Tutumie modeli unayotaka kwa WhatsApp nasi tutakupa bei."),
         ],
         "wa": SHOP_WA, "wa_msg": "Habari GWAM Tailoring, naomba bei ya cherehani.",
-        "cta": "Uliza bei ya cherehani", "more": ("sw.html#sewing", "Tazama bidhaa zote za GWAM Tailoring"),
+        "cta": "Uliza bei ya cherehani", "more": ("tailoring/sw.html", "Tazama bidhaa zote za GWAM Tailoring"),
         "service": "Uuzaji wa cherehani",
     },
 ]
