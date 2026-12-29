@@ -425,7 +425,9 @@
     "We are in Dar es Salaam, Tanzania. We are open Monday to Saturday, 8:00 am to 6:00 pm. We are closed on major public holidays, such as Christmas Day.": "Tuko Dar es Salaam, Tanzania. Tunafungua Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni. Tunafunga siku kuu kubwa za mapumziko, kama Sikukuu ya Krismasi.",
     "Some Sundays too: please call first": "Baadhi ya Jumapili pia: tafadhali piga simu kwanza",
     "We are open Monday to Saturday, 8:00 am to 6:00 pm, and on some Sundays (please call first). We are closed on major public holidays, such as Christmas Day.": "Tuko wazi Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni, na baadhi ya Jumapili (tafadhali piga simu kwanza). Tunafunga siku kuu kubwa za mapumziko, kama Sikukuu ya Krismasi.",
-    "We are in Dar es Salaam, Tanzania. We are open Monday to Saturday, 8:00 am to 6:00 pm, and on some Sundays (please call first). We are closed on major public holidays, such as Christmas Day.": "Tuko Dar es Salaam, Tanzania. Tunafungua Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni, na baadhi ya Jumapili (tafadhali piga simu kwanza). Tunafunga siku kuu kubwa za mapumziko, kama Sikukuu ya Krismasi."
+    "We are in Dar es Salaam, Tanzania. We are open Monday to Saturday, 8:00 am to 6:00 pm, and on some Sundays (please call first). We are closed on major public holidays, such as Christmas Day.": "Tuko Dar es Salaam, Tanzania. Tunafungua Jumatatu hadi Jumamosi, saa 2:00 asubuhi hadi saa 12:00 jioni, na baadhi ya Jumapili (tafadhali piga simu kwanza). Tunafunga siku kuu kubwa za mapumziko, kama Sikukuu ya Krismasi.",
+    "We plant your rice paddy for you. Our tractors work the wet paddy fields during planting season, even in deep mud.": "Tunapanda mpunga wako. Trekta zetu hufanya kazi kwenye mashamba ya mpunga yenye maji wakati wa kupanda, hata kwenye matope mengi.",
+    "Tractors in the paddy during rice planting": "Trekta shambani wakati wa kupanda mpunga"
   },
   "attr": {
     "GWAM | Sewing Supplies, Farm Services, Surveying and Machinery Rentals": "GWAM | Vifaa vya Ushonaji, Huduma za Kilimo, Upimaji Ardhi na Ukodishaji wa Mitambo",
@@ -531,7 +533,8 @@
     "GWAM Tailoring, Dar es Salaam: new sewing machines with a 6-month warranty, lace and trims, zippers, buttons, shoulder pads, interlining, threads, spare parts and GWAM tailor's chalk.": "GWAM Tailoring, Dar es Salaam: cherehani mpya zenye dhamana ya miezi 6, lesi na mapambo, zipu, vifungo, pedi za mabega, interlining, nyuzi, vipuri na chaki ya fundi ya GWAM.",
     "GWAM Tailoring | Sewing Machines & Tailoring Supplies": "GWAM Tailoring | Cherehani na Vifaa vya Ushonaji",
     "New sewing machines and tailoring supplies in Dar es Salaam, with delivery to transport agents across Tanzania.": "Cherehani mpya na vifaa vya ushonaji Dar es Salaam, tunafikisha kwa mawakala wa usafirishaji kote Tanzania.",
-    "Chat with the shop on WhatsApp": "Ongea na duka kwa WhatsApp"
+    "Chat with the shop on WhatsApp": "Ongea na duka kwa WhatsApp",
+    "Two GWAM tractors working in a muddy rice paddy field during planting season, with an operator fixing a tow chain": "Trekta mbili za GWAM zikifanya kazi kwenye shamba la mpunga lenye matope wakati wa kupanda, mwendeshaji akifunga mnyororo wa kuvuta"
   },
   "raw": [
     [
